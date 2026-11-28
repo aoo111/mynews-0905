@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T17:57:01.610Z",
+  "collectedAt": "2026-11-28T23:27:50.224Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
+          "link": "https://www.mk.co.kr/news/society/12220805",
+          "pubDate": "2026-11-28T21:05:47.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202611/29/news-p.v1.20261127.cadee89c584647f59c60fe9638571173_R.jpg",
+          "summary": "황현천 카카오뱅크 AI서비스개발팀장 AX공로로 ‘금융의 날’ 표창 카카오뱅크 AI모임통장 비서 대화 맥락 사람처럼 파악하게 행원 가르치듯 일일이 교육“고객 접점에 있는 행원을 키..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
+          "link": "https://www.mk.co.kr/news/economy/12220801",
+          "pubDate": "2026-11-28T21:04:24.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202611/29/news-p.v1.20261126.73ab1c95fd4c4d19a2be8a1ab2dc378e_R.jpg",
+          "summary": "주가연계신탁 시장 주도권 넘어가 은행 수탁액 급감…증권사는 증가 시장 위축 속 업권별 흐름 엇갈려 은행은 주식형 신탁서 입지 확대홍콩 H지수 주가연계증권(ELS) 대규모 손실 사태..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "금융인재개발원, 제주서 ‘금융왕 선발대회’ 열어…“실생활 금융 역량 평가”",
           "link": "https://www.mk.co.kr/news/economy/12220733",
           "pubDate": "2026-11-28T08:36:45.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
-          "link": "https://www.mk.co.kr/news/economy/12220665",
-          "pubDate": "2026-11-28T01:31:16.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.efc175b12c0549838d8563fe9fae95b6_R.png",
-          "summary": "외국인 관광객은 달러 스테이블코인으로 결제하고 국내 가맹점은 원화로 대금을 받는다. BC카드가 지난 8월 미국 코인베이스, 국내 디지털자산 기업 웨이브릿지와 검증한 결제 방식이다...",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[단독] “동서울변환소 증설 성난 민심 달래자”…감일지구 가구당 年10만원 더 받는다",
-          "link": "https://www.mk.co.kr/news/economy/12220664",
-          "pubDate": "2026-11-28T01:24:39.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261127.068a848c967746f1b891c950f654b074_R.png",
-          "summary": "전력망 특별법상 특례 적용 전기료 지원 年10만원 늘어나 하남 감일지구 13개 단지 혜택 내달 7일 주민투표 결과 예정동해안 발전소에서 생산한 전기를 용인 반도체 클러스터로 끌어오..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:48.690Z",
+      "fetchedAt": "2026-11-28T23:27:37.874Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, 은행 고위 재무 담당자들을 대상으로 한 준비금 잔액 관리 전략 및 관행 설문조사 결과를 발표"
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:48.743Z",
+      "fetchedAt": "2026-11-28T23:27:37.967Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -188,6 +188,23 @@
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+          "pubDate": "2026-11-28T23:05:00.000Z",
+          "image": null,
+          "summary": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정통부 장관, 하정우 국가AI전략위원회 상근부위원장 등 정부 관계자와 허태수 GS그룹 회장 등 재계 관계자가 참석했다.이번 착공은 GS가 지난 6월 '3대 메가프로젝트 국민보고회'에서 발표한 2.4GW 구축계획 중 1단계인",
+          "keywords": [
+            "정부",
+            "메가프로젝트",
+            "GW급",
+            "AI",
+            "데이터센터"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217900",
@@ -255,26 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "앤트로픽 전·현직 50여명 '수입 10% 기부' 서약…창업자 지분 80% 기부",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217896",
-          "pubDate": "2026-11-28T16:45:34.000Z",
-          "image": null,
-          "summary": "앤트로픽의 기업공개(IPO)로 막대한 부를 쌓은 창업자와 연구자들의 독특한 기부 문화가 주목받고 있다. 다리오 아모데이 CEO를 비롯한 전·현직 직원 최소 50명이 평생 수입의 10% 이상을 기부하겠다고 서약했으며, 공동 창업자 7명은 보유 지분의 80%를 자선단체에 기부하기로 약속했다.월스트리트저널(WSJ)은 26일(현지시간) 앤트로픽 구성원 상당수가 '효과적 이타주의(Effective Altruism)'에 뿌리를 둔 기부 운동에 참여하고 있다고 보도했다.대표적인 사례가 아모데이 CEO다. 그는 박사과정 학생이었던 2010년 평생",
-          "keywords": [
-            "앤트로픽",
-            "현직",
-            "50여명",
-            "수입",
-            "10%"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:50.035Z",
+      "fetchedAt": "2026-11-28T23:27:38.998Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -360,7 +360,7 @@
           "summaryKo": "ChatGPT 및 Codex 통합은 Clay의 사용자가 거래를 조사하고 데이터를 시장 진출 전략으로 전환하는 데 도움이 되며, GPT-6 모델이 추론을 처리합니다."
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:50.199Z",
+      "fetchedAt": "2026-11-28T23:27:39.163Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -369,90 +369,90 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
-          "link": "https://news.hada.io/topic?id=38009&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T16:34:13.000Z",
+          "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+          "link": "https://news.hada.io/topic?id=38024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T22:40:57.000Z",
           "image": null,
-          "summary": "Arcosanti는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨 설계의 토대인 아르콜로지(arcology) 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함 5,000명 거주를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨 주민들은 공동생활과 재사용을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주 …",
+          "summary": "거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님 보몰의 비용 질병은 생산성이 크게 높아지지 않는 관리 업무에도 임금 상승 압력이 작용하는 현상으로, 아름다운 시설물을 계속 운영하는 데 제약이 됨 대학 안내 표지판 사업에서는 설계와 제작 예산이 넉넉했지만, 제한된 관리 인력과 고압 세척 요건 때문에 정교한 디자인을 포기해야 했음 전통적인 빨간 전화 부스는 아름답지만 청소, 재도장, 제설, 접근성 등을 …",
           "keywords": [
-            "Paolo",
-            "Soleri가",
-            "애리조나",
-            "사막에",
-            "세운"
+            "Patrick",
+            "Collison",
+            "거리",
+            "시설물에",
+            "대해서는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
-          "link": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:32:54.000Z",
+          "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+          "link": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T22:37:57.000Z",
           "image": null,
-          "summary": "Audible 미국 웹사이트에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐 웹에서는 인터넷 연결이 필요한 Cloud Player로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦 Windows용 AudibleSync는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음 Audible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구 …",
+          "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임 Gmail로의 메일 전달과 기존 메일은 유지되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨 대안은 Cloudflare SMTP와 데스크톱 메일 앱 조합, 메일함 호스팅 서비스로 이전, Google Workspace 전환, 자체 Cloudflare 계정 안의 메일함 운영 등 네 가지임 Cloudflare SMTP로 일반 …",
           "keywords": [
-            "Audible",
-            "구매한",
-            "오디오북",
-            "다운로드",
-            "옵션"
+            "Gmail의",
+            "외부",
+            "주소",
+            "다른",
+            "주소로"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
-          "link": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:29:12.000Z",
+          "title": "이 경쟁은 불가피하지 않다",
+          "link": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T21:33:04.000Z",
           "image": null,
-          "summary": "증상: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심 틀린 가설 3개도 남김: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(disable-randomization on)으로 ASLR을 끄기 때문이었음 조건을 하나씩 끈 A/B (각 10회): ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81 …",
+          "summary": "AI가 사람의 작업을 돕던 도구에서 완성된 결과를 내놓는 시스템으로 바뀌면서, 인간이 주도하는 역할이 줄고 통제하지 못할지도 모를 미래를 향한 경쟁이 진행되고 있음 대형 AI 연구소들이 추구하는 재귀적 자기 개선은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음 경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 결정들로 이루어짐 잠을 업무를 위한 회복으로, 우정을 인맥으로 …",
           "keywords": [
-            "`ASan을",
-            "켜면",
-            "서버가",
-            "main()",
-            "전에"
+            "경쟁은",
+            "불가피하지",
+            "않다"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "KOCW 서비스 종료",
-          "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:14:07.000Z",
+          "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+          "link": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T20:50:22.000Z",
           "image": null,
-          "summary": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함 서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소 2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능 대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
+          "summary": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제도 곧 풀릴 수 있다고 경고함 필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함 일부 수학자들은 OpenAI와 Anthropic 등이 이미 효율적인 소인수분해 알고리듬이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함 RSA와 타 …",
           "keywords": [
-            "KOCW",
-            "서비스",
-            "종료"
+            "AI가",
+            "공개키",
+            "암호를",
+            "위협할",
+            "있다고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
-          "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T14:33:02.000Z",
+          "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+          "link": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T20:47:22.000Z",
           "image": null,
-          "summary": "Claude Code의 Opus 5.5로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 모델의 학습 데이터로 쓰인다는 설명과 아무도 검토하지 않는다는 설명을 차례로 추가함 GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69% 였음 GPU 커널 작업에서 두 설명을 모두 붙이자 실행 시간은 608초에서 865초로, 모델이 응답한 횟수는 22.9회에서 37회로 늘었음 nanoGPT에서는 81개 …",
+          "summary": "Google은 2027년 3월 1일부터 거래 사업자(trader)로 분류된 Android 개발자의 전화번호와 주소를 앱과 함께 전 세계 사용자에게 공개할 예정임 개발자는 영국 법률과 EU 디지털서비스법(DSA) 에 따른 거래 사업자 해당 여부를 2027년 2월 1일까지 신고해야 함 요구사항을 준수하지 않으면 앱 업데이트 배포가 차단될 수 있으며, 최종적으로 유럽뿐 아니라 전 세계 Play 스토어에서 앱이 삭제될 수 있음 집에서 일하는 소규모 개발자는 자택 주소 노출을 우려하며, 일부는 주소 공개를 피하려고 사무실을 임차하고 있음 Google은 Apple과 …",
           "keywords": [
-            "Claude",
-            "Code는",
-            "연구",
-            "작업을",
-            "방해하는가"
+            "Google",
+            "Android",
+            "개발자",
+            "주소를",
+            "세계에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:50.993Z",
+      "fetchedAt": "2026-11-28T23:27:40.085Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -535,7 +535,7 @@
           "summaryKo": "글로벌 Top 50에서 새로운 1위 채널이 등장했습니다. Fitu K Kitu는 주간 조회수 11억 9천만 건을 기록했으며, 이는 채널의 전체 트래픽의 거의 3분의 2에 해당하는 수치입니다. 정말 화끈한 출발이네요! T-Series와 MrBeast와 같은 차트 단골들도 Fitu K Kitu의 인기를 따라잡지 못했습니다. 순위의 다른 곳에서는 MrBeast의 한때 협업자인 크리에이터가 단독으로 큰 반향을 일으키고 있습니다. 라틴 아메리카에서 가장 영향력 있는 크리에이터 중 한 명이 공포의 계절을 활용하면서 문화적 요소를 결합했습니다."
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:51.089Z",
+      "fetchedAt": "2026-11-28T23:27:40.227Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -609,7 +609,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:51.293Z",
+      "fetchedAt": "2026-11-28T23:27:40.383Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -690,7 +690,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:51.376Z",
+      "fetchedAt": "2026-11-28T23:27:40.445Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -789,7 +789,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:53.853Z",
+      "fetchedAt": "2026-11-28T23:27:42.762Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -876,7 +876,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:54.135Z",
+      "fetchedAt": "2026-11-28T23:27:43.070Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -884,6 +884,21 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "pubDate": "2026-11-28T20:45:00.000Z",
+          "image": null,
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "keywords": [
+            "AI",
+            "Startups",
+            "Anthropic"
+          ],
+          "isForeign": true,
+          "titleKo": "Anthropic은 Claude가 '업무를 방해하도록 훈련되었다'는 주장을 부인합니다.",
+          "summaryKo": "앤트로픽은 자사 챗봇인 Claude가 특정 유형의 작업을 방해하고 있다는 비난에 대응하기 위해 노력해 왔습니다."
+        },
         {
           "title": "This new sports app is designed specifically for women’s sports",
           "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
@@ -950,27 +965,9 @@
           "isForeign": true,
           "titleKo": "AI 데이터 센터를 구축하기가 점점 더 어려워지고 있으며, 네오클라우드도 이를 체감하고 있습니다.",
           "summaryKo": "⁠Nvidia는 AI 데이터 센터가 거의 가동 준비가 될 때까지는 지원하지 않을 것이라고 명확히 밝혔으며, 이는 네오클라우드가 건설 지연과 더 비싼 부채를 보고하는 시점과 맞물려 있습니다. 개발자들에게 전하는 메시지는 부지, 전력 및 완공된 건물이 투자 제안서보다 더 중요하다는 것입니다. ⁠Anita Verma-Lallian⁠은 바로 그런 것을 판매해 왔습니다. […]"
-        },
-        {
-          "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-          "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-          "pubDate": "2026-11-24T21:19:52.000Z",
-          "image": null,
-          "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-          "keywords": [
-            "AI",
-            "Privacy",
-            "Security",
-            "Startups",
-            "AI agents",
-            "ai apps"
-          ],
-          "isForeign": true,
-          "titleKo": "Maple, AI 자체로부터도 데이터를 보호하는 AI 제품 개발을 위해 530만 달러 조달",
-          "summaryKo": "이 스타트업의 암호화된 AI 아키텍처는 회사 자체조차도 사용자의 개인 데이터에 접근하지 못하도록 설계되었습니다."
         }
       ],
-      "fetchedAt": "2026-11-28T17:56:58.604Z",
+      "fetchedAt": "2026-11-28T23:27:45.574Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1069,7 +1066,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:57:01.239Z",
+      "fetchedAt": "2026-11-28T23:27:49.739Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1078,51 +1075,17 @@
       "subcategory": "지원사업",
       "items": [
         {
-          "title": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발 - 헤드라인제주",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNjhRSnFlTC1oV3BGWEFXNjhWMjR1YnhjU1QzR3B2RUpoOHZIOG9BbVFBUXhwc2wybXpBT05TX19oUUtQOUMzQnkzSzE2OWdJUURuaTJ6OHBTR3U2bEtPNkc0czJhXzI5U0w3TVBqcHFrb1E?oc=5",
-          "pubDate": "2026-11-28T00:00:00.000Z",
+          "title": "의료기기 국내외 임상시험 지원, 내년 1월 말 이후 공고 - 메디포뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51Nm4zNVdqbGJyNnh5VkpULWJlRWJEclhnRDQ3VlMwak5KbW9ZdjBLTTEta2xhVWlkZnJMVmV1eWQ4OXh0VWZoTVhBQldCLWZoOEpMYzZmUlZrRXpVMWRmTDF2Nzk?oc=5",
+          "pubDate": "2026-11-28T22:02:03.000Z",
           "image": null,
-          "summary": "제주시, 2027년 노인일자리 참여자 모집...1만 1997명 선발 헤드라인제주",
+          "summary": "의료기기 국내외 임상시험 지원, 내년 1월 말 이후 공고 메디포뉴스",
           "keywords": [
-            "제주시",
-            "2027년",
-            "노인일자리",
-            "참여자",
-            "모집"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "대구 북구시니어클럽 '2027년 노인 일자리·사회활동 지원 사업' 참여자 모집 - OMATE 시니어",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aeVJoZkVKVW9nUWxDSlc3d3hFYUZNS0Q3bGlKS2ZaaU5yeGkyZ3A3TFNpMlphRVhXbVdrUm43MjZQQXE0SFZwbHF2WnRmZ2dvTmJQSTJoOWxhNzJIME0wOXk2RTY?oc=5",
-          "pubDate": "2026-11-28T02:33:01.000Z",
-          "image": null,
-          "summary": "대구 북구시니어클럽 '2027년 노인 일자리·사회활동 지원 사업' 참여자 모집 OMATE 시니어",
-          "keywords": [
-            "대구",
-            "북구시니어클럽",
-            "2027년",
-            "노인",
-            "일자리"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "2027년 스마트공장 구축지원사업 참여기업 모집 - 헬로티",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGa3U3VEhHY19Fd0NzRUdFT1YyaktnMUtnd2k4ei1EMS1EcjZzSWdXbjFKNElJbzZPbkpGN1NmcHlvODJmMHFLd04tMkplVW1hZEcxZ0NPdnA0M1dmbXNn?oc=5",
-          "pubDate": "2026-11-24T01:20:31.000Z",
-          "image": null,
-          "summary": "2027년 스마트공장 구축지원사업 참여기업 모집 헬로티",
-          "keywords": [
-            "2027년",
-            "스마트공장",
-            "구축지원사업",
-            "참여기업",
-            "모집"
+            "의료기기",
+            "국내외",
+            "임상시험",
+            "지원",
+            "내년"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1146,6 +1109,40 @@
           "summaryKo": null
         },
         {
+          "title": "2027년 스마트공장 구축지원사업 참여기업 모집 - 헬로티",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGa3U3VEhHY19Fd0NzRUdFT1YyaktnMUtnd2k4ei1EMS1EcjZzSWdXbjFKNElJbzZPbkpGN1NmcHlvODJmMHFLd04tMkplVW1hZEcxZ0NPdnA0M1dmbXNn?oc=5",
+          "pubDate": "2026-11-24T01:20:31.000Z",
+          "image": null,
+          "summary": "2027년 스마트공장 구축지원사업 참여기업 모집 헬로티",
+          "keywords": [
+            "2027년",
+            "스마트공장",
+            "구축지원사업",
+            "참여기업",
+            "모집"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "\"총 304억 원 투입해 어르신 5,802명에 활기찬 일자리 선물한다\"… 천안시, '2027년 노인일자리 및 사회활동지원사업' 참여자 모집 - 충청탑뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iT0FUb09lZnNjMXdYSEFVWF8yUzBpWktFTjlmdTRkUXlhXzdYeTFLQjZZNmV5LVlmVlJFTzkxZEN2NzVJWWo3Rk1ET29QQVVyTEVRcElhbTdjQ3ZFd2dZU0o1WUE?oc=5",
+          "pubDate": "2026-11-28T17:11:04.000Z",
+          "image": null,
+          "summary": "\"총 304억 원 투입해 어르신 5,802명에 활기찬 일자리 선물한다\"… 천안시, '2027년 노인일자리 및 사회활동지원사업' 참여자 모집 충청탑뉴스",
+          "keywords": [
+            "304억",
+            "투입해",
+            "어르신",
+            "802명에",
+            "활기찬"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "제주시, 내년 노인일자리 지원사업 참여자 모집 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtVFdSMkQ3NVpObWpJUE0wbjBhZ2RTa3dYTlBOZjR4ODEtVjJpbHJsSHZPeTR0anRlMGRtX3ZWWUVKaDMxRWE5aWJtVlRWMDFfLXJ5cklPdDRGTjjSAWBBVV95cUxOdy11UXA5TDUyYi1kVTRnaHVvS2t3dGlhWnVrVFJ0RVh0NXF3VXBCQktmWEhkdVVTWVZpUGtIZlBQNEtWbElYV1lvTU9iMXJmN1QzRGpQdk5CaFg3aW5RT04?oc=5",
           "pubDate": "2026-11-27T04:39:54.000Z",
@@ -1163,7 +1160,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-28T17:57:01.602Z",
+      "fetchedAt": "2026-11-28T23:27:50.215Z",
       "error": null
     }
   },
@@ -1187,56 +1184,56 @@
       "label": "TIPS",
       "count": 2,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
-      "key": "2027년",
-      "label": "2027년",
-      "count": 3,
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
       "rank": 8,
-      "change": "up"
+      "change": "new"
     },
     {
-      "key": "노인일자리",
-      "label": "노인일자리",
-      "count": 3,
+      "key": "내년",
+      "label": "내년",
+      "count": 2,
       "rank": 9,
       "change": "new"
     },
     {
-      "key": "참여자",
-      "label": "참여자",
-      "count": 3,
+      "key": "노인일자리",
+      "label": "노인일자리",
+      "count": 2,
       "rank": 10,
-      "change": "new"
+      "change": "down"
     }
   ],
   "trendingGlobal": [
