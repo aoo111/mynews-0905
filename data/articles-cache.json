@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T15:05:58.797Z",
+  "collectedAt": "2026-11-29T22:28:45.415Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "매경이 전하는 세상의 지식 (매-세-지, 11월 30일)",
+          "link": "https://www.mk.co.kr/news/economy/12221198",
+          "pubDate": "2026-11-29T22:00:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202611/29/news-p.v1.20261129.5179973cf2454ed58e89c30711141ee4_R.jpg",
+          "summary": "1. 이재명 대통령이 호남 반도체 공장 건설에 대해 “나의 정치적 운명을 걸고 반드시 한다”고 말했습니다. 지역균형발전과 첨단미래산업 육성을 위해 호남팹에 강하게 힘을 실어준 것으..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "독거노인에 “식사하셨죠?” 은둔청년엔 “기분어때요?”…돌봄 AI 뜬다",
+          "link": "https://www.mk.co.kr/news/economy/12221243",
+          "pubDate": "2026-11-29T20:56:52.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261129.418be64933a64d24b3ac848bf265a939_R.png",
+          "summary": "복지부, AI돌봄 210억 투입 은둔청년이 일상 기록하면 AI가 위기신호 실시간 탐지 노인 이상 징후땐 알림 기능정부가 돌봄 사각지대를 줄이고 사회적 고립 문제를 해결하기 위해 인..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "과잉보상 논란 간병인보험 … 쓴 만큼 받는 '실손형' 전환",
           "link": "https://www.mk.co.kr/news/economy/12221184",
           "pubDate": "2026-11-29T08:47:37.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "쇼핑·송금 새판 … 네카오 '원화 코인' 전쟁",
-          "link": "https://www.mk.co.kr/news/economy/12221103",
-          "pubDate": "2026-11-29T08:16:16.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/30/20261130_01160110000001_L00.jpg",
-          "summary": "최근 원화 스테이블코인 정부안이 공개되면서 네이버·카카오를 중심으로 한 동맹 전선 구축이 본격화하고 있다. 양사는 주요 은행을 파트너로 끼고 쇼핑, 송금, 공연에 스테이블코인을 접..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "\"기분 어때요?\" \"식사했어요?\" … 은둔청년·독거노인 살피는 AI",
-          "link": "https://www.mk.co.kr/news/economy/12221102",
-          "pubDate": "2026-11-29T08:16:15.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202611/30/20261130_01160110000002_S00.jpg",
-          "summary": "정부가 돌봄 사각지대를 줄이고 사회적 고립 문제를 해결하기 위해 인공지능(AI) 기술 상용화에 나선다. 고립·은둔 청년이 일상을 기록하면 AI가 위기 징후를 포착하고, 가정 내 센..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:51.750Z",
+      "fetchedAt": "2026-11-29T22:28:31.377Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, 은행 고위 재무 담당자들을 대상으로 한 준비금 잔액 관리 전략 및 관행 설문조사 결과를 발표"
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:51.792Z",
+      "fetchedAt": "2026-11-29T22:28:31.426Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -188,6 +188,40 @@
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+          "pubDate": "2026-11-30T06:23:32.000Z",
+          "image": null,
+          "summary": "삼성전자가 내년 1월 자체 개발한 첫 휴머노이드 로봇을 공개할 것으로 알려졌다. 폴더블폰 제조 과정에서 축적한 초정밀 가공 기술을 로봇 손에 적용하고, 자체 생산 공장을 활용해 상용화를 추진한다는 전략이다.로이터는 29일(현지시간) 소식통을 인용, 삼성전자가 최근 이사회에 휴머노이드 시제품을 시연했으며 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 이를 공개할 계획이라고 보도했다.지난 26일 노태문 대표 등이 참석한 시연에서는 로봇의 전신 제어와 팔·손을 이용해 물체를 정교하게 다루는 기술을 중점적으로 점검한 것으로",
+          "keywords": [
+            "삼성전자",
+            "CES서",
+            "휴머노이드",
+            "공개",
+            "로봇"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+          "pubDate": "2026-11-30T05:51:13.000Z",
+          "image": null,
+          "summary": "AI타임스와 이스트에이드의 11월 넷째 주(11월20일~26일) 이슈 분석 결과, 조희대 대법원장 탄핵 추진과 코스피 급락, 수능 부정행위 논란 등이 상위권을 차지했다.이번 주 검색량 1위는 '조희대 대법원장 탄핵(6.97%)'이 차지했다. 대법원이 한덕수 전 국무총리의 내란 사건 2심 판결을 일부 무죄 취지로 파기환송한 것을 계기로 더불어민주당은 20일 조 대법원장 탄핵 추진을 당론으로 채택했다.민주당은 12·3 비상계엄 2주기인 내달 3일 탄핵소추안을 발의하고, 9일 국회 본회의에 보고하는 방안을 검토 중인 것으로 알려졌다.전국",
+          "keywords": [
+            "AI",
+            "이슈트렌드",
+            "조희대",
+            "탄핵",
+            "논란"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=217913",
@@ -238,43 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217909",
-          "pubDate": "2026-11-29T16:12:49.000Z",
-          "image": null,
-          "summary": "스마트폰에 최적화된 1~2분 분량의 초단편 드라마인 '마이크로드라마(Microdrama)'의 글로벌 시장 규모가 올해 200억달러(약 27조원)에 달할 것으로 전망됐다. AI를 활용한 제작비 절감으로 콘텐츠 공급량이 폭발적으로 늘고 있지만, 실제 시청과 매출에서는 여전히 실사 드라마가 우세한 것으로 나타났다.아시아 미디어 시장조사 전문 미디어 파트너스 아시아(MPA)는 26일 공개한 보고서를 통해 올해 글로벌 마이크로드라마 매출이 전년 대비 24% 증가한 200억달러에 달할 것으로 전망했다. 오는 2031년에는 시장 규모가 320억",
-          "keywords": [
-            "글로벌",
-            "숏드라마",
-            "시장",
-            "27조원",
-            "전망"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
-          "pubDate": "2026-11-29T15:35:00.000Z",
-          "image": null,
-          "summary": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI 모델에 특화된 추론 가속 기술 DFly2를 공개했다고 발표했다.기술 보고서는 앞서 25일 온라인 아카이브에 게재했다. 이 기술은 '딥시크-V4.1-플래시' 'GLM-5.3-플래시' '",
-          "keywords": [
-            "텐센트",
-            "AI",
-            "추론",
-            "가속",
-            "기술"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:53.070Z",
+      "fetchedAt": "2026-11-29T22:28:32.698Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -360,7 +360,7 @@
           "summaryKo": "ChatGPT 및 Codex 통합은 Clay의 사용자가 거래를 조사하고 데이터를 시장 진출 전략으로 전환하는 데 도움이 되며, GPT-6 모델이 추론을 처리합니다."
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:53.208Z",
+      "fetchedAt": "2026-11-29T22:28:32.858Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -369,92 +369,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
-          "link": "https://news.hada.io/topic?id=38062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T14:12:15.000Z",
+          "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
+          "link": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T22:17:29.000Z",
           "image": null,
-          "summary": "안녕하세요, 1인 풀스택으로 구조화 AI 이미지 생성 웹 스튜디오 Quanxs SAIR를 개발해 오픈했습니다. ■ 왜 만들었나요? 기존 줄글 프롬프트 기반 이미지 AI로 캐릭터나 상업 컷을 뽑다 보면, 의상이나 조명 단어 하나만 바꿨을 뿐인데 캐릭터 얼굴·구도·화풍이 통째로 무너지는 문제(구도 상충, 좌표·색상 오매핑, 속성 번짐)가 반복됩니다. 반대로 ComfyUI 같은 로컬 노드 툴은 정밀하지만 고사양 PC와 복잡한 세팅이 필요해 웹에서 가볍게 쓰기 어렵습니다. 그래서 \"긴 영어 문장 프롬프트\" 대신 장면 요소를 12개 독립 축(인물·화 …",
+          "summary": "AI로 내게 맞는 앱을 직접 만드는 시대가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함 Claude Apps로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄 5명 미만이 쓰는 소프트웨어는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임 조직 내부용 기업 소프트웨어에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응 …",
+          "keywords": [
+            "소프트웨어는",
+            "죽었거나",
+            "죽어가거나",
+            "사망",
+            "예고를"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+          "link": "https://news.hada.io/topic?id=38083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T21:32:40.000Z",
+          "image": null,
+          "summary": "비밀번호 보호와 암호화가 없는 데이터베이스에서 약 20억 건의 인증 정보가 발견됨. 제한적으로 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등도 포함된 것으로 보임 인포스틸러 악성코드는 감염된 기기 하나에서 수십~수백 개 계정 정보를 수집할 수 있어, 노출된 정보를 연결하면 한 계정의 침해가 다른 계정 접근으로 이어질 수 있음 데이터베이스의 소유자와 수집 목적은 확인되지 않음. 불법 거래용 집적 저장소나 재판매자의 보관소일 가능성뿐 아니라 합법적인 보안 연구용 데이터셋일 가능성도 있음 …",
+          "keywords": [
+            "공개",
+            "접근",
+            "가능한",
+            "데이터베이스에서",
+            "20억"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Show GN: 연말에 선물 못 받을까 봐 만든 크리스마스 선물 주고받기 사이트",
+          "link": "https://news.hada.io/topic?id=38082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T21:04:00.000Z",
+          "image": null,
+          "summary": "연말이 다가오니까 크리스마스에 혼자일 슬픈 예감에 섭섭함을 달래고자 온라인에서 즐길 수 있는 크리스마스를 만들었습니다. 트리를 만들고 링크를 공유하면, 친구들이 선물이랑 편지를 주고, 내가 선물을 미리 친구한테 보내줄 수도 있습니다. 선물 주는 쪽도 링크 열어서 고르고 편지 쓰면 끝나게 만들어봤습니다. 거창한 서비스는 아니지만, 그냥 연말에 따뜻한 느낌을 서로 공유할 수 있으면 좋겠다는 생각에 만들어봤습니다. 솔직히 제일 바라는 건 제 트리에 선물이 좀 쌓이는 겁니다...ㅎㅎ 써 보시고 이상한 거나 불편한 거 …",
           "keywords": [
             "Show",
             "GN:",
-            "프롬프트",
-            "대신",
-            "12개"
+            "연말에",
+            "선물",
+            "받을까"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰당 할당량 4배 소모",
-          "link": "https://news.hada.io/topic?id=38061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T13:32:44.000Z",
+          "title": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
+          "link": "https://news.hada.io/topic?id=38081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T20:34:29.000Z",
           "image": null,
-          "summary": "Antigravity CLI 1.5.17에서 커스텀 에이전트를 실행하면, 같은 모델의 토큰 사용량으로 정규화한 Gemini 주간/5시간 할당량 소모가 1.5.16 대비 약 4배라는 재현 결과가 올라옴 기본 에이전트는 두 버전에서 같은 소모율을 유지했으며, 도구가 없는 최소 커스텀 에이전트에서도 차이가 발생함 프로젝트 협업자는 이를 회귀 버그가 아닌 의도된 정책으로 확인함. 커스텀 에이전트, 플러그인 에이전트와 그 하위 에이전트에는 더 높은 할당량 소모율이 적용되며 기본/내장 에이전트는 변경되지 않음 표준 소모율을 적용받으려면 --agent 없 …",
+          "summary": "Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 월 1유로 사서함을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함 운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 공개 전자통신 서비스에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨 가장 큰 장벽은 보안 조치 자체가 아니라 국가별 관할권임. 운영자의 해석대로라면 현재 고객이 있는 EU 25개국에 각각 등록하고 정보 갱신과 사고 보고를 해야 함 이런 행정 부담은 법무 조직을 갖춘 대 …",
           "keywords": [
-            "Google",
-            "Antigravity",
-            "ACP",
-            "커스텀",
-            "에이전트"
+            "내가",
+            "1유로짜리",
+            "이메일",
+            "사서함을",
+            "없는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "원하는 것은 FP64, 필요한 것은 INT8, 가진 것은 FP4/6/8",
-          "link": "https://news.hada.io/topic?id=38059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T12:38:55.000Z",
+          "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
+          "link": "https://news.hada.io/topic?id=38080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T19:49:11.000Z",
           "image": null,
-          "summary": "FP64 행렬 곱을 저정밀도 GEMM으로 에뮬레이션하는 Ozaki II 계열을 하나의 최적화 문제로 통합해, 필요한 GEMM 횟수를 최소화하는 방식을 개발함 형식, 누산기, 내부 차원에 맞춰 모듈러스와 나머지 분할 방식, 곱 계산 방식을 함께 선택하며, 주어진 후보 집합 안에서 최소 GEMM 횟수를 정확히 탐색함 최초의 FP6 기반 Ozaki II 방식을 도출했으며, FP8 방식의 GEMM 횟수는 기존 최선인 42회에서 30회로 줄임 FP4 방식은 59회 GEMM을 사용하며, 내부 차원 K = 2¹⁴와 명시된 모듈러스 범위에서는 이보다 적은 GEMM으로 계산할 수 없음을 …",
+          "summary": "페일오버는 장애에 대비해 트래픽을 다른 환경으로 넘기는 절차임. 평소에도 실제 트래픽을 옮겨 보면, 문제가 생겨도 원래 환경으로 되돌릴 여유가 있을 때 결함을 발견할 수 있음 웜 스탠바이는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음 액티브-액티브도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확인해야 함 아키텍처가 지원한다면 배포 전에 …",
           "keywords": [
-            "원하는",
-            "것은",
-            "FP64",
-            "필요한",
-            "INT8"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "“엄청난 공포”: 흠잡을 데 없는 서류 기록에도 ICE에 체포된 과학자의 경험",
-          "link": "https://news.hada.io/topic?id=38058&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T12:35:55.000Z",
-          "image": null,
-          "summary": "Arizona State University(ASU) 화학과 조교수 Di Liu가 비자 갱신과 영주권 신청 절차를 통해 미국에 머물 수 있는 상태였음에도, 학회 참석을 위한 국내선 이동 중 ICE에 체포됐다가 이유 설명 없이 풀려남 H-1B 갱신 처리 지연이 외국인 연구자들을 곤경에 빠뜨리고 있음. 갱신은 만료 6개월 전부터 신청할 수 있지만 해당 범주의 평균 처리 기간은 11.5개월에 달함 DHS는 추방을 요청하는 법원 제출 자료에서 Liu가 허용된 체류 기간을 넘겼다고 주장함. 승인됐던 영주권 신청 서류에는 Liu도 경위를 모르는 “자동 취소” 표시가 있었음 …",
-          "keywords": [
-            "엄청난",
-            "공포",
-            "흠잡을",
-            "없는",
-            "서류"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
-          "link": "https://news.hada.io/topic?id=38056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T11:13:59.000Z",
-          "image": null,
-          "summary": "안녕하세요. 혼자서 만화 번역 서비스를 만들어 9개월째 운영하고 있는 개발자입니다. 해외 만화나 웹툰을 읽으려고 브라우저 번역을 눌러 보면 말풍선 안의 대사는 그대로 남습니다. 글자가 텍스트가 아니라 그림의 일부이기 때문입니다. 스크린샷을 번역 앱에 넣으면 뜻은 나오지만 번역문이 그림 위에 겹쳐서 한 화를 끝까지 읽기가 어렵습니다. 이 불편함을 해결하려고 만들었습니다. 하는 일은 단순합니다. 만화 페이지를 올리면 말풍선을 찾고, 앞뒤 대사를 함께 보고 번역한 다음, 원래 글자를 지우고 번역문을 말풍선 안에 다시 넣어 줍니다. 결과물은 처음부터 그 언어로 그려진 페이지처럼 보이는 것을 목표로 했습니다. …",
-          "keywords": [
-            "Show",
-            "GN:",
-            "AI",
-            "Manga",
-            "Translator"
+            "페일오버가",
+            "작동하길",
+            "원한다면",
+            "자주",
+            "사용하라"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:54.169Z",
+      "fetchedAt": "2026-11-29T22:28:33.851Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -537,7 +537,7 @@
           "summaryKo": "글로벌 Top 50에서 새로운 1위 채널이 등장했습니다. Fitu K Kitu는 주간 조회수 11억 9천만 건을 기록했으며, 이는 채널의 전체 트래픽의 거의 3분의 2에 해당하는 수치입니다. 정말 화끈한 출발이네요! T-Series와 MrBeast와 같은 차트 단골들도 Fitu K Kitu의 인기를 따라잡지 못했습니다. 순위의 다른 곳에서는 MrBeast의 한때 협업자인 크리에이터가 단독으로 큰 반향을 일으키고 있습니다. 라틴 아메리카에서 가장 영향력 있는 크리에이터 중 한 명이 공포의 계절을 활용하면서 문화적 요소를 결합했습니다."
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:54.263Z",
+      "fetchedAt": "2026-11-29T22:28:33.986Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -611,7 +611,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:54.369Z",
+      "fetchedAt": "2026-11-29T22:28:34.155Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -692,7 +692,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:54.426Z",
+      "fetchedAt": "2026-11-29T22:28:34.208Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -791,7 +791,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:56.922Z",
+      "fetchedAt": "2026-11-29T22:28:37.376Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -878,7 +878,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:57.203Z",
+      "fetchedAt": "2026-11-29T22:28:37.650Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -886,6 +886,40 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "Is the newsletter business slowing down?",
+          "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "pubDate": "2026-11-29T20:20:12.000Z",
+          "image": null,
+          "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+          "keywords": [
+            "Media & Entertainment",
+            "Startups",
+            "beehiiv",
+            "Substack"
+          ],
+          "isForeign": true,
+          "titleKo": "뉴스레터 비즈니스가 둔화되고 있나요?",
+          "summaryKo": "Substack 및 Beehiiv와 같은 플랫폼은 과도한 이메일 수신함, 성숙해지는 비즈니스, AI를 다루고 있습니다."
+        },
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "pubDate": "2026-11-29T15:36:00.000Z",
+          "image": null,
+          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "keywords": [
+            "AI",
+            "Startups",
+            "Accel",
+            "rocket",
+            "Salesforce Ventures",
+            "vibe coding"
+          ],
+          "isForeign": true,
+          "titleKo": "Lovable 및 Replit의 인도 경쟁사인 Rocket이 문을 닫습니다.",
+          "summaryKo": "Accel과 Salesforce Ventures의 지원을 받는 Rocket은 투자자들이 계획된 투자 유치 라운드를 취소한 후 몇 달밖에 남지 않았다고 밝혔습니다."
+        },
         {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
           "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -932,44 +966,9 @@
           "isForeign": true,
           "titleKo": "Sakana AI의 CEO는 자사 자체 개발 모델이 일본의 국가 안보 그 이상을 의미한다고 말합니다.",
           "summaryKo": "Sakana AI는 자체 개발한 AI 모델을 통해 일본의 산업 경쟁력을 강화하는 것을 목표로 합니다."
-        },
-        {
-          "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-          "pubDate": "2026-11-25T17:35:58.000Z",
-          "image": null,
-          "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-          "keywords": [
-            "AI",
-            "Privacy",
-            "Startups",
-            "lawsuit",
-            "character.ai"
-          ],
-          "isForeign": true,
-          "titleKo": "Character.AI의 사용자 비공개 채팅 경매 계획에 주 검찰총장들이 이의 제기",
-          "summaryKo": "주 검찰총장들은 제안된 Character.ai 파산 매각에 미성년자로 등록된 210만 건을 포함한 2,100만 건 이상의 미국 계정의 민감한 개인정보가 포함되어 있다고 밝혔습니다."
-        },
-        {
-          "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-          "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-          "pubDate": "2026-11-25T15:41:43.000Z",
-          "image": null,
-          "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. […]",
-          "keywords": [
-            "AI",
-            "Startups",
-            "AI data center",
-            "Chamath Palihapitiya",
-            "Equity podcast",
-            "nvidia"
-          ],
-          "isForeign": true,
-          "titleKo": "AI 데이터 센터를 구축하기가 점점 더 어려워지고 있으며, 네오클라우드도 이를 체감하고 있습니다.",
-          "summaryKo": "⁠Nvidia는 AI 데이터 센터가 거의 가동 준비가 될 때까지는 지원하지 않을 것이라고 명확히 밝혔으며, 이는 네오클라우드가 건설 지연과 더 비싼 부채를 보고하는 시점과 맞물려 있습니다. 개발자들에게 전하는 메시지는 부지, 전력 및 완공된 건물이 투자 제안서보다 더 중요하다는 것입니다. ⁠Anita Verma-Lallian⁠은 바로 그런 것을 판매해 왔습니다. […]"
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:57.239Z",
+      "fetchedAt": "2026-11-29T22:28:42.500Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1068,7 +1067,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:58.427Z",
+      "fetchedAt": "2026-11-29T22:28:44.935Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1076,6 +1075,40 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 - 뉴스21 통신",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WV0xvQ1RJYmFkY3hza2lEdGpsNVM5U1FCNmdUa0hvbTBoWFJpMFJsYnNtTVMtV1c2TlFjN2lRdzFqSlpUWS1FeERxUnpFcjVpTGo0RXNR?oc=5",
+          "pubDate": "2026-11-29T22:01:26.000Z",
+          "image": null,
+          "summary": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 뉴스21 통신",
+          "keywords": [
+            "성남시",
+            "2027년",
+            "노인",
+            "일자리",
+            "사업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "함평군, 2027년 노인 일자리 사업 참여자 모집 - 세계환경신문",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10eGhLdDlXSGpfQVNDNEhOZVRYMnRMOVU0ZUtMNmU4ajh1dFdhZHdpMXc2OFpKWkVjbjN5TlA3aHE0THAzcnJBckp3aFdORS14V3JBWFVjR2pBS0NkaEZz?oc=5",
+          "pubDate": "2026-11-29T11:07:45.000Z",
+          "image": null,
+          "summary": "함평군, 2027년 노인 일자리 사업 참여자 모집 세계환경신문",
+          "keywords": [
+            "함평군",
+            "2027년",
+            "노인",
+            "일자리",
+            "사업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "2027년 노인일자리 지원사업 참여자 모집 - 제주매일",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcEh2XzNNeWx6cm0xZ1dLOWg2Vm9ZdlFmZTJ5djZLakRXUlFMRnh4NGQ1cFJZTU1XYW9iTmVmTXY1a3N0X3FLYVRjYnByTTg3U0V5S1lsSVh2NVFRc18tbkFIb3R1X2RqbFhUQg?oc=5",
@@ -1094,13 +1127,13 @@
           "summaryKo": null
         },
         {
-          "title": "함평군, 2027년 노인 일자리 사업 참여자 모집 - 세계환경신문",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10eGhLdDlXSGpfQVNDNEhOZVRYMnRMOVU0ZUtMNmU4ajh1dFdhZHdpMXc2OFpKWkVjbjN5TlA3aHE0THAzcnJBckp3aFdORS14V3JBWFVjR2pBS0NkaEZz?oc=5",
-          "pubDate": "2026-11-29T11:07:45.000Z",
+          "title": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 - 뉴스파이어",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVkpwbktic1paeWx1MDREQUdFaWFhMFFUMjV0NjhfT09wM243M0tGZmtKRC1qb2hVbU9vQTV2Z1ZiUnhmRldBVkIyeEhaOG1nUG4xVHFaWE5rUjFpSFJHMlBKWHRxZnpLc2x5ck5pSQ?oc=5",
+          "pubDate": "2026-11-29T21:37:09.000Z",
           "image": null,
-          "summary": "함평군, 2027년 노인 일자리 사업 참여자 모집 세계환경신문",
+          "summary": "성남시, 2027년 노인 일자리 사업 참여자 8095명 모집 뉴스파이어",
           "keywords": [
-            "함평군",
+            "성남시",
             "2027년",
             "노인",
             "일자리",
@@ -1126,114 +1159,80 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "원주시 노인일자리·사회활동 지원사업 참여자 모집 - 강원일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENDYwZkRGdndBTElvbXFDd21ZSzhsd0pHUVQ0VzZpMi1oT09GQU1aeDl4UVFUQl9TbWt4NThGY1Yydk1DZ1NUX1o0TmV0UUIxZndhZndXWlozb0k?oc=5",
-          "pubDate": "2026-11-26T01:44:24.000Z",
-          "image": null,
-          "summary": "원주시 노인일자리·사회활동 지원사업 참여자 모집 강원일보",
-          "keywords": [
-            "원주시",
-            "노인일자리",
-            "사회활동",
-            "지원사업",
-            "참여자"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "안성시, ‘2027년 경계선 지능인 평생교육 지원사업’ 운영기관 모집 > 뉴스 - 더코리아",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PLTFicjdZQnJ1YnlUU1lYTGIxM1hzNWY3OTVJUFN6cWJLWFpnV0x1b21VLVNRMVhlcjBOdzVWdXRfSDQwbzd3cEd1QQ?oc=5",
-          "pubDate": "2026-11-29T08:51:20.000Z",
-          "image": null,
-          "summary": "안성시, ‘2027년 경계선 지능인 평생교육 지원사업’ 운영기관 모집 > 뉴스 더코리아",
-          "keywords": [
-            "안성시",
-            "2027년",
-            "경계선",
-            "지능인",
-            "평생교육"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-11-29T15:05:58.785Z",
+      "fetchedAt": "2026-11-29T22:28:45.406Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 4,
-      "rank": 1,
-      "change": "new"
-    },
-    {
       "key": "special post",
       "label": "Special Post",
       "count": 4,
+      "rank": 1,
+      "change": "up"
+    },
+    {
+      "key": "공개",
+      "label": "공개",
+      "count": 2,
       "rank": 2,
-      "change": "down"
+      "change": "new"
+    },
+    {
+      "key": "2027년",
+      "label": "2027년",
+      "count": 5,
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 3,
-      "change": "same"
+      "rank": 4,
+      "change": "down"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 4,
-      "change": "same"
+      "rank": 5,
+      "change": "down"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 6,
+      "change": "down"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 6,
-      "change": "same"
+      "rank": 7,
+      "change": "down"
     },
     {
-      "key": "2027년",
-      "label": "2027년",
+      "key": "노인",
+      "label": "노인",
       "count": 4,
-      "rank": 7,
-      "change": "up"
+      "rank": 8,
+      "change": "new"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
-      "rank": 8,
-      "change": "down"
-    },
-    {
-      "key": "이벤트",
-      "label": "이벤트",
-      "count": 3,
       "rank": 9,
       "change": "down"
     },
     {
-      "key": "gn:",
-      "label": "GN:",
-      "count": 2,
+      "key": "일자리",
+      "label": "일자리",
+      "count": 4,
       "rank": 10,
       "change": "new"
     }
@@ -1264,20 +1263,20 @@
       "labelKo": "스타트업"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 4,
-      "rank": 4,
-      "change": "same",
-      "labelKo": "AI"
-    },
-    {
       "key": "google ads",
       "label": "Google Ads",
       "count": 4,
-      "rank": 5,
-      "change": "same",
+      "rank": 4,
+      "change": "up",
       "labelKo": "다음을 따르세요"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
+      "rank": 5,
+      "change": "down",
+      "labelKo": "AI"
     },
     {
       "key": "banking and consumer regulatory policy",
