@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T12:56:30.752Z",
+  "collectedAt": "2026-12-05T21:43:24.934Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "“월 1000만원 벌어도 저축은 0원”…맞벌이 부부 퇴직 앞두고 어쩌나 [퇴직금 들고 나왔습니다]",
+          "link": "https://www.mk.co.kr/news/economy/12226963",
+          "pubDate": "2026-12-05T21:21:03.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.55d7ba46459847b69a801b3d16d1036c_R.png",
+          "summary": "“부부가 함께 퇴직할 날이 얼마 남지 않았는데 모아놓은 돈이 너무 적습니다. 맞벌이로 매달 천만원 이상 벌고 있는데도 통장에 남는 돈이 거의 없습니다.” 은퇴를 앞둔 5060세대 ..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "세금 혜택에 보조금·신규제도까지...국산 전기차를 왜 지원하는 거죠? [뉴스 쉽게보기]",
+          "link": "https://www.mk.co.kr/news/economy/12226147",
+          "pubDate": "2026-12-05T21:00:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.2144d779bf214fa4972d2adba763ad99_R.png",
+          "summary": "오랫동안 한국 경제를 이끌어 온 자동차 산업. 여전히 우리 경제의 한 축을 담당하고 있지만, 최근 경영환경은 녹록지 않아요. 가격 경쟁력을 내세워 점점 더 공격적으로 세계 시장을 ..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "“괜찮다, 새벽부터 고생 많으셨다”…구급차에 차 긁힌 차주의 훈훈한 배려",
           "link": "https://www.mk.co.kr/news/society/12226937",
           "pubDate": "2026-12-05T11:47:10.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "유제품 빼고 가격 다 떨어졌다…그래도 1년 전보다는 비싸다는데",
-          "link": "https://www.mk.co.kr/news/economy/12226884",
-          "pubDate": "2026-12-05T07:20:51.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20260206.e400a9bc9b52406ba6efed1a1b73cff0_R.jpeg",
-          "summary": "세계식량가격지수 두달 연속 하락 설탕·곡물 전달比 각 9.7% 2.8%↓ 전년 동월로 따졌을땐 설탕 23.6%↑세계식량가격지수가 두 달 연속 하락했다. 설탕 가격지수가 전달보다 9..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "“꼬박꼬박 떼갔는데 연금 한 푼도 못 받나”…국민연금 가입자들 ‘날벼락’ 왜?",
-          "link": "https://www.mk.co.kr/news/society/12226771",
-          "pubDate": "2026-12-04T22:54:39.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.917afc54f4fd43b9bea82f3b031c4c90_R.png",
-          "summary": "사업주 체납에 13만명 국민연금 수급권 위협 맞벌이 부부도 배우자 사망하면 연금액 깎여 초고령사회 진입…연금 수급권 보호 목소리매달 월급에서 국민연금 보험료를 꼬박꼬박 떼고도 회사..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:24.050Z",
+      "fetchedAt": "2026-12-05T21:43:15.085Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "2026년 10월 19일 및 10월 28일 이사회 할인율 회의록"
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:24.149Z",
+      "fetchedAt": "2026-12-05T21:43:15.127Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:25.156Z",
+      "fetchedAt": "2026-12-05T21:43:16.481Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,19 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "pubDate": "2026-12-05T09:00:00.000Z",
+          "image": null,
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "keywords": [
+            "Security"
+          ],
+          "isForeign": true,
+          "titleKo": "암호화 기술의 최근 발전과 관련한 OpenAI와 Anthropic의 공동 성명",
+          "summaryKo": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화 기술의 취약점을 보고하고, 영향을 받지 않는 NIST의 양자 내성 표준의 신속한 도입을 지지합니다."
+        },
         {
           "title": "Expanding AI access for California’s public servants",
           "link": "https://openai.com/index/expanding-ai-access-california-government",
@@ -337,26 +350,9 @@
           "isForeign": true,
           "titleKo": "Intuit와 OpenAI가 복잡한 워크플로를 보호하기 위해 NightFalcon을 구축합니다.",
           "summaryKo": "NightFalcon은 Intuit의 비즈니스 맥락과 OpenAI의 사이버 역량을 결합하여 조사를 자동화하고 문제 해결을 지원합니다."
-        },
-        {
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "link": "https://openai.com/business/customer-stories/pillsbury",
-          "pubDate": "2026-12-03T08:00:00.000Z",
-          "image": null,
-          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-          "keywords": [
-            "Pillsbury",
-            "is",
-            "rethinking",
-            "access",
-            "to"
-          ],
-          "isForeign": true,
-          "titleKo": "Pillsbury는 자사의 집단적 법률 지식에 대한 접근 방식을 재고하고 있습니다.",
-          "summaryKo": "Oz Benamram 최고 AI 책임자가 AI가 어떻게 변호사들이 법적 판단을 스스로 내리면서도 회사의 이전 업무를 활용할 수 있도록 도울 수 있는지 설명합니다."
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:25.329Z",
+      "fetchedAt": "2026-12-05T21:43:19.243Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -365,92 +361,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
-          "link": "https://news.hada.io/topic?id=38414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T10:37:05.000Z",
+          "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+          "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T20:32:55.000Z",
           "image": null,
-          "summary": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+          "summary": "Mistral Vibe는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함 코드베이스 전반의 코드 작성, 테스트, 배포를 지원하며, 비동기 에이전트에 작업을 맡겨 팀이 오프라인인 동안에도 구현과 PR 생성을 진행할 수 있음 서비스, API, 모듈 간 관계와 팀의 개발 규칙을 파악하고, GitHub, GitLab, Jira 등의 맥락을 코딩 작업에 활용함 레거시 코드의 언어와 아키텍처 전환, 데이터베이스 마이그레이션, 의존성 일괄 업데이트를 지원하며, 단계적 전환과 검 …",
           "keywords": [
-            "OpenAI:",
-            "매끄러운",
-            "4차원",
-            "푸앵카레",
-            "추측의"
+            "Mistral",
+            "Vibe:",
+            "대규모",
+            "코드베이스를",
+            "위한"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Google Play Integrity, 대체 운영체제의 앱 이용을 차단",
-          "link": "https://news.hada.io/topic?id=38413&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T10:34:05.000Z",
+          "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+          "link": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T19:40:10.000Z",
           "image": null,
-          "summary": "Play Integrity API의 기기 무결성 인증을 요구하는 앱은 Google이 허용한 운영체제에서만 이용할 수 있어 GrapheneOS와 LineageOS 같은 대체 운영체제를 배제함 Volkswagen 공식 앱과 EU 디지털 신원 지갑에서 대체 운영체제 사용자의 차량 제어 또는 디지털 정부 문서 접근이 막혔다는 사례가 나옴 Google은 Play Integrity를 정식 앱과 인증된 Android 기기를 확인하고, 변조된 앱과 자동화 봇 및 위험한 환경의 접근에 대응하는 도구로 운영함 GrapheneOS는 배제가 보안보다 사업적 결정에 따른 것이라고 반박하며, 표준 Android 하드 …",
+          "summary": "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음 Tailscale 노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음 같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됐지 …",
           "keywords": [
-            "Google",
-            "Play",
-            "Integrity",
-            "대체",
-            "운영체제의"
+            "이름을",
+            "Tailscale",
+            "백도어가",
+            "설치된",
+            "중고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
-          "link": "https://news.hada.io/topic?id=38412&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T09:42:25.000Z",
+          "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+          "link": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T19:37:10.000Z",
           "image": null,
-          "summary": "안녕하세요. 지난번에 Mac용 눈 운동 앱 EyeGym을 소개했던 개발자입니다. EyeGym을 처음 출시했을 때는 Mac에서만 쓸 수 있었습니다. Windows를 사용하는 분들도 작업 중에 잠깐씩 눈을 쉬어갈 수 있으면 좋겠다고 생각해서, 이번에는 EyeChase라는 이름으로 앱을 처음부터 다시 만들었습니다. 운동을 시작하면 지금 쓰고 있는 화면 위에 움직이는 점이 나타납니다. 잠깐 그 점을 눈으로 따라가면 됩니다. Mac과 Windows를 오가며 쓰시는 분은 같은 계정으로 운동 기록을 이어서 볼 수 있습니다. 두 버전 모두 홈페이지에서 받으실 수 …",
+          "summary": "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 존재하던 약점임 발견한 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며, 대중에게 즉각적인 위협이 되지는 않음 양사는 취약점을 미국 정부에 신속히 보고하고 공개 범위와 시점을 긴밀히 협의해 왔으며, 정부의 양자 내성 암호 전환 가속화 요청을 지지함 자체 시스템의 양자 내성 암호 전환을 수년 뒤에서 2027년 상반기로 앞당기고 있으며, 핵심 시스템은 그 …",
+          "keywords": [
+            "최근",
+            "암호학",
+            "발전에",
+            "관한",
+            "Anthropic과"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+          "link": "https://news.hada.io/topic?id=38429&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T18:31:20.000Z",
+          "image": null,
+          "summary": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+          "keywords": [
+            "Git과",
+            "SSH에",
+            "PQC를",
+            "활성화했을",
+            "무엇이"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+          "link": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T17:41:20.000Z",
+          "image": null,
+          "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다. 찾기·목록·세기 → Haiku(읽기 전용) 이동·이름 바꾸기·집계·서식 → Sonnet 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접 …",
           "keywords": [
             "Show",
             "GN:",
-            "EyeChase",
-            "Mac과",
-            "Windows에서"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
-          "link": "https://news.hada.io/topic?id=38411&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T09:39:18.000Z",
-          "image": null,
-          "summary": "Nvidia가 내부통제의 중대한 취약점으로 미국 증권거래위원회(SEC)에 분기 보고서를 기한 내 제출하지 못했다고 밝힘 Jensen Huang CEO와 또 다른 고위 임원의 행위로 내부통제 취약점이 드러남 제출 지연 통지서에서 경영진과 외부 감사인이 작성한 일부 과거 보고서를 더 이상 신뢰해서는 안 된다고 밝힘 해당 외부 감사인은 PricewaterhouseCoopers(PwC) 임 신뢰할 수 없다고 밝힌 보고서는 Nvidia의 내부 회계통제 효과성을 확인한 보고서임 분기 보고서 제출 지연 Nvidia는 내부통제의 중대한 취약점으로 SEC에 분기 보고서를 기한 …",
-          "keywords": [
-            "Nvidia",
-            "내부통제의",
-            "중대한",
-            "취약점으로",
-            "분기"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "코딩과 바이브 코딩 사이의 스펙트럼",
-          "link": "https://news.hada.io/topic?id=38410&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T09:36:18.000Z",
-          "image": null,
-          "summary": "LLM 활용은 사용 여부의 이분법이 아니라 사람이 설계와 코드를 얼마나 이해하고 책임지는지에 따른 연속적인 스펙트럼이며, 프로젝트 안에서도 작업별로 적절한 수준을 선택해야 함 기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 전부 검토하며 설계와 구현을 책임지는 vibetyping 을 권장함 LLM은 코드 생성에는 능숙하지만 잘못된 추상화와 과잉 설계를 선택할 수 있어, 장기간 발전시킬 프로덕션 시스템의 아키텍처를 감독 없이 맡기면 기술 부채가 빠르게 쌓일 수 있음 사람과 LLM이 독립적으로 설계를 구상해 비교하고, 구현 …",
-          "keywords": [
-            "코딩과",
-            "바이브",
-            "코딩",
-            "사이의",
-            "스펙트럼"
+            "thrift",
+            "mode",
+            "Claude"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:26.229Z",
+      "fetchedAt": "2026-12-05T21:43:20.166Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -541,7 +537,7 @@
           "summaryKo": "3년 전, MrBeast는 그의 MrBeast Burger 배달 브랜드를 담당하는 고스트 키친 회사인 Virtual Dining Concepts를 상대로 소송을 제기했습니다. 이번 주에 소송이 마침내 재판에 회부되었고, MrBeast가 증언대에 섰습니다. 지미 도널드슨은 법정에서 \"우리는 전 세계 누구보다도 콘텐츠의 품질에 더 집착한다\"라고 말했습니다(Courthouse […]에 따르면). 더 많은 흥미로운 이야기를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:26.455Z",
+      "fetchedAt": "2026-12-05T21:43:20.234Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -615,7 +611,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:26.613Z",
+      "fetchedAt": "2026-12-05T21:43:20.346Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -696,7 +692,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:26.666Z",
+      "fetchedAt": "2026-12-05T21:43:20.403Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -795,7 +791,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:28.823Z",
+      "fetchedAt": "2026-12-05T21:43:22.979Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -803,6 +799,38 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "AI로만 만든 음악, 유튜브 구독 수익 배분에서 빠진다",
+          "link": "https://platum.kr/archives/300306?utm_source=rss&utm_medium=rss&utm_campaign=ai%25eb%25a1%259c%25eb%25a7%258c-%25eb%25a7%258c%25eb%2593%25a0-%25ec%259d%258c%25ec%2595%2585-%25ec%259c%25a0%25ed%258a%259c%25eb%25b8%258c-%25ea%25b5%25ac%25eb%258f%2585-%25ec%2588%2598%25ec%259d%25b5-%25eb%25b0%25b0%25eb%25b6%2584%25ec%2597%2590%25ec%2584%259c-%25eb%25b9%25a0%25ec%25a7%2584%25eb%258b%25a4",
+          "pubDate": "2026-12-05T05:10:57.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-94-1-1024x737.jpg",
+          "summary": "AI로만 생성한 음악은 앞으로 유튜브 음악 구독 서비스의 수익 배분 대상에서 제외된다. 유튜브는 4일(현지시간) 공식 블로그를 통해 이 같은 정산 방식 변경과 함께, 아티스트의 노래 목소리를 흉내 낸 AI 콘텐츠를 찾아내는 탐지 도구를 내놓는다고 밝혔다. 유튜브는 AI로만 생성한 음원을 구독 수익 배분 대상에서 제외하는 조치를 현재 순차적으로 적용하고 있다. 이용자가 음악 구독에 낸 돈이 음악을 ... 더 읽기",
+          "keywords": [
+            "글로벌",
+            "유튜브"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "‘오픈AI 암호 해독설’ 확산 속 비트코인·양자컴퓨팅주 급락…오픈AI 연구원 부인",
+          "link": "https://platum.kr/archives/300302?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%25a4%25ed%2594%2588ai-%25ec%2595%2594%25ed%2598%25b8-%25ed%2595%25b4%25eb%258f%2585%25ec%2584%25a4-%25ed%2599%2595%25ec%2582%25b0-%25ec%2586%258d-%25eb%25b9%2584%25ed%258a%25b8%25ec%25bd%2594%25ec%259d%25b8%25c2%25b7%25ec%2596%2591%25ec%259e%2590%25ec%25bb%25b4%25ed%2593%25a8%25ed%258c%2585%25ec%25a3%25bc",
+          "pubDate": "2026-12-05T04:13:45.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-93-1024x682.jpg",
+          "summary": "오픈AI가 현재 널리 쓰이는 일부 공개키 암호를 무력화할 수 있는 수학 증명을 확보해 미국 정보기관에 알렸다는 미확인 주장이 4일(현지시간) X에서 퍼졌다. 이미 급락 중이던 비트코인은 이날 저녁 낙폭을 키웠고 주요 양자컴퓨팅 관련주는 10% 넘게 내렸다. 증명이나 논문은 공개되지 않았고, 오픈AI 소속 연구원은 몇 시간 뒤 “그런 결과는 없다”고 부인했다. 주장은 전직 헤지펀드 매니저 마틴 슈크렐리의 ... 더 읽기",
+          "keywords": [
+            "글로벌",
+            "테크 & 과학",
+            "P=BQP",
+            "비트코인",
+            "양자내성암호",
+            "양자컴퓨팅"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[Startup’s Story #551] “근무 조건을 왜 채용 전에 알 수 없을까”…현직 원어민 강사가 창업한 이유",
           "link": "https://platum.kr/archives/300293?utm_source=rss&utm_medium=rss&utm_campaign=startups-story-551-%25ea%25b7%25bc%25eb%25ac%25b4-%25ec%25a1%25b0%25ea%25b1%25b4%25ec%259d%2584-%25ec%2599%259c-%25ec%25b1%2584%25ec%259a%25a9-%25ec%25a0%2584%25ec%2597%2590-%25ec%2595%258c-%25ec%2588%2598-%25ec%2597%2586%25ec%259d%2584%25ea%25b9%258c%25ed%2598%2584",
@@ -852,43 +880,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "창업기획자 제도 10년, 다음 과제로 벤처스튜디오 제시",
-          "link": "https://platum.kr/archives/300273?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ed%259a%258d%25ec%259e%2590-%25ec%25a0%259c%25eb%258f%2584-10%25eb%2585%2584-%25eb%258b%25a4%25ec%259d%258c-%25ea%25b3%25bc%25ec%25a0%259c%25eb%25a1%259c-%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4%25ed%258a%259c%25eb%2594%2594%25ec%2598%25a4-%25ec%25a0%259c%25ec%258b%259c",
-          "pubDate": "2026-12-04T03:22:49.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/43-1024x683.jpg",
-          "summary": "초기 스타트업에 투자하고 보육을 맡는 창업기획자(액셀러레이터) 제도가 법에 들어온 지 10년이 됐다. 정부와 업계는 3일 서울 광진구 파이팩토리에서 기념행사를 열어 지난 10년의 성과를 돌아보고 앞으로의 과제를 논의했다. ‘창업기획자 제도화 10주년 기념행사’는 중소벤처기업부가 주최하고 초기투자액셀러레이터협회와 창업진흥원이 함께 주관했다. 정부와 유관기관, 액셀러레이터, 스타트업, 벤처캐피털 관계자 200여 명이 참석했으며 ‘창업기획자 10년, 다음 10년을 가속하다’를 슬로건으로 걸었다. 창업기획자는 2016년 ... 더 읽기",
-          "keywords": [
-            "이벤트",
-            "투자",
-            "벤처스튜디오",
-            "액셀러레이터",
-            "창업기획자",
-            "창업진흥원"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "플리토, 3년 연속 수출의 탑 기록 경신",
-          "link": "https://platum.kr/archives/300249?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2594%258c%25eb%25a6%25ac%25ed%2586%25a0-3%25eb%2585%2584-%25ec%2597%25b0%25ec%2586%258d-%25ec%2588%2598%25ec%25b6%259c%25ec%259d%2598-%25ed%2583%2591-%25ea%25b8%25b0%25eb%25a1%259d-%25ea%25b2%25bd%25ec%258b%25a0",
-          "pubDate": "2026-12-04T02:34:33.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/ffff-1024x768.jpg",
-          "summary": "AI 데이터·솔루션 기업 플리토가 제63회 무역의 날 기념식에서 ‘1000만불 수출의 탑’을 받았다. 2024년 500만불, 지난해 700만불에 이어 3년 연속으로 수출의 탑 기록을 높였다. 수출의 탑은 한국무역협회가 매년 무역의 날에 해외 시장 개척과 수출 증대에 기여한 기업에 주는 상으로, 100만 달러 이상을 수출한 기업이 자사의 이전 기록을 넘어설 때 받을 수 있다. 플리토의 최근 3년 누적 ... 더 읽기",
-          "keywords": [
-            "스타트업",
-            "무역의 날",
-            "수출의 탑",
-            "플리토"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:29.086Z",
+      "fetchedAt": "2026-12-05T21:43:23.180Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -981,7 +975,7 @@
           "summaryKo": "Google의 지원을 받는 Emergent와 실리콘밸리 스타트업 Replit은 사용자가 고객을 유치할 수 있도록 AI 코딩 플랫폼에 Google Ads를 통합하고 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:29.205Z",
+      "fetchedAt": "2026-12-05T21:43:23.248Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1080,7 +1074,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:30.244Z",
+      "fetchedAt": "2026-12-05T21:43:24.468Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1088,40 +1082,6 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
-        {
-          "title": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 - 강원일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETmppNWg4ZVJnMlVKSkRVVHpna2tyX3NNeHNSMndtTldJYUxnd0tRQkZ5VkprcnppYXFPM1NLcl9GWXZCbF9hWDl0YmZqdl9WX013dkpyVzhOWjA?oc=5",
-          "pubDate": "2026-12-05T06:58:13.000Z",
-          "image": null,
-          "summary": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 강원일보",
-          "keywords": [
-            "양구",
-            "내년",
-            "노인",
-            "일자리",
-            "사회활동"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "에스더블류에스, 2027년 스마트공장 지원사업 연계 PLM 도입 제조기업 모집 - 서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MaG5Yd08tRklqZ2lkT25KeUVickY3Qnh6dXVmTjRMaWtZMWhfazFMZmNSNEdrYXNiQ0QySnlybFh1dEFMdElsUE90TUdRX1NuZ2lOeDlVam51Nl9MSEV2eVIxdFk?oc=5",
-          "pubDate": "2026-12-05T00:00:05.000Z",
-          "image": null,
-          "summary": "에스더블류에스, 2027년 스마트공장 지원사업 연계 PLM 도입 제조기업 모집 서울경제TV",
-          "keywords": [
-            "에스더블류에스",
-            "2027년",
-            "스마트공장",
-            "지원사업",
-            "연계"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
         {
           "title": "2027년 중소기업 계약학과 15기 신입생 모집 공고(단국대학교 경영대학원 글로벌e-SCM학과) - 인천광역시",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmU1ZXl2RG5ONjNjMVZ0Z09jTHBuQ1ptZklZUnpmNExiR3gxeGpBZFpsUm1qdTYteWwxNXE2T0I4STdoaXFjQThER1NaZUNidzlSaEFvLXFYbWZnYnJUaTRNTDYzLTZhaVFXR21JMTFHMUlIZmlmODExOUtBa2RLSU1LWm1mUWsyX3NuSHF2NA?oc=5",
@@ -1172,9 +1132,43 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
+        },
+        {
+          "title": "충북TP, 2027년 스마트공장 구축지원사업 참여기업 모집 - 광역행정신문",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xZEFfSldETTdsYk5oMmNLaEZ5T3gwTVlweG5jdFVCRWRFbFkzaHVwNXZGMTVuZDRRYVVSUlV4cncxWEdX?oc=5",
+          "pubDate": "2026-12-02T23:04:00.000Z",
+          "image": null,
+          "summary": "충북TP, 2027년 스마트공장 구축지원사업 참여기업 모집 광역행정신문",
+          "keywords": [
+            "충북TP",
+            "2027년",
+            "스마트공장",
+            "구축지원사업",
+            "참여기업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "대구 달성군. ‘2027년 노인 일자리 및 사회활동 지원 사업’ 참여자 모집 - 데일리대구경북뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iWWIyVmc4djJqVk1TdGhpNmVrUFQ1YzVMWGpTcnd4NDZxb1hzaWdYcGNySG9Cc1BpZXY3X0R3VWF5NWVWOS10a1QweGpUemh3R1JIam00RkRzRlNHajBLTEhlMFZPZw?oc=5",
+          "pubDate": "2026-12-02T08:17:38.000Z",
+          "image": null,
+          "summary": "대구 달성군. ‘2027년 노인 일자리 및 사회활동 지원 사업’ 참여자 모집 데일리대구경북뉴스",
+          "keywords": [
+            "대구",
+            "달성군",
+            "2027년",
+            "노인",
+            "일자리"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-05T12:56:30.746Z",
+      "fetchedAt": "2026-12-05T21:43:24.925Z",
       "error": null
     }
   },
@@ -1205,49 +1199,49 @@
       "label": "경제",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 8,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "2027년",
       "label": "2027년",
-      "count": 3,
+      "count": 4,
       "rank": 9,
-      "change": "down"
+      "change": "same"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 2,
       "rank": 10,
-      "change": "new"
+      "change": "same"
     }
   ],
   "trendingGlobal": [
