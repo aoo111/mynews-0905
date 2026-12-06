@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T12:54:01.115Z",
+  "collectedAt": "2026-12-06T21:37:51.578Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "한은 4.1%, 노무라 2.9%…내년 경제성장률 전망 엇갈렸다",
+          "link": "https://www.mk.co.kr/news/economy/12227356",
+          "pubDate": "2026-12-06T20:57:05.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261206.bb326f1603b148f99baca3e5335897aa_R.png",
+          "summary": "반도체 호황 지속엔 공감대 고용·내수 파급효과 시각차한국은행이 반도체 경기 활황 등으로 내년 경제성장률 전망치를 2.9%에서 4.1%로 대폭 상향 조정했지만 글로벌 투자은행(IB)..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "연봉 1000만원 올라도 주담대·소득세가 ‘꿀꺽’…승진한 김 씨, 더 쪼들려",
+          "link": "https://www.mk.co.kr/news/economy/12227355",
+          "pubDate": "2026-12-06T20:56:29.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261206.6c119a033c4c4020a5ac9ed6e8083657_R.jpg",
+          "summary": "데이터처 3분기 소득분석 월평균소득 1.7% 찔끔 늘때 보험료 등 고정지출 10% 뛰어 가처분소득 7년만에 첫 감소 내수회복 속도 더 더뎌질듯40대 직장인 김 모씨는 올해 승진하면..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "매경 올해의 금융인상 박상진 산업은행 회장",
           "link": "https://www.mk.co.kr/news/economy/12227314",
           "pubDate": "2026-12-06T08:40:29.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "10억이상 금융자산가 50만명 첫 돌파",
-          "link": "https://www.mk.co.kr/news/economy/12227277",
-          "pubDate": "2026-12-06T08:33:35.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/07/20261207_01160110000004_L00.jpg",
-          "summary": "국내에서 금융자산 10억원 이상을 보유한 한국 부자가 지난해 처음으로 50만명을 넘어섰다. 전체 인구에서 차지하는 비중도 처음으로 1%를 돌파했다. 주식시장이 급등하며 투자 수익..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개",
-          "link": "https://www.mk.co.kr/news/economy/12227276",
-          "pubDate": "2026-12-06T08:33:29.000Z",
-          "image": null,
-          "summary": "한국과 남미 최대 경제권인 메르코수르가 5년 만에 무역협정(TA) 협상을 재개한다. 협정이 체결되면 미국과 중국에 편중된 수출시장을 다변화하고 핵심광물 공급망을 강화하는 데 도움이..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:54.342Z",
+      "fetchedAt": "2026-12-06T21:37:40.553Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "2026년 10월 19일 및 10월 28일 이사회 할인율 회의록"
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:54.470Z",
+      "fetchedAt": "2026-12-06T21:37:40.621Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:55.519Z",
+      "fetchedAt": "2026-12-06T21:37:41.887Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "NightFalcon은 Intuit의 비즈니스 맥락과 OpenAI의 사이버 역량을 결합하여 조사를 자동화하고 문제 해결을 지원합니다."
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:55.740Z",
+      "fetchedAt": "2026-12-06T21:37:42.072Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,92 +361,90 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "OpenSSH, ML-DSA 87 / ECDSA p384 복합 서명 지원 추가",
-          "link": "https://news.hada.io/topic?id=38460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-06T11:32:12.000Z",
+          "title": "집중 공격받는 전자건강기록 플랫폼 OpenEMR",
+          "link": "https://news.hada.io/topic?id=38489&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-06T20:40:50.000Z",
           "image": null,
-          "summary": "OpenSSH에 ML-DSA 87과 ECDSA p384를 결합한 복합 서명 지원이 추가됐으며, 아직 기본으로 활성화되지는 않음 draft-ietf-sshm-composite-sigs-01을 기반으로 서명 유형 ssh-mldsa87-p384와 인증서 유형 ssh-mldsa87-p384-cert를 지원함 ssh-keygen과 ssh-keyscan에 새 키 유형을 추가하고, 에이전트 키 등록과 클라이언트/서버의 호스트 키 처리에도 연결함 새 키 구현 등록과 호스트 키 일괄 생성은 USE_MLDSA와 WITH_OPENSSL 빌드 조건에 따라 포함됨 기존 ML-DSA 44 / Ed25519 구현의 복합 서명 메시지 구성 함수를 공용화하고, 입력 …",
+          "summary": "VulnCheck의 OpenEMR 카나리 인스턴스에서 데이터베이스 자격 증명 탈취, 웹셸 배포, 지속성 확보와 SSH 백도어를 갖춘 악성 프로그램 실행이 관측됨 2026년 11월 8일 CVE가 할당된 취약점 가운데 5개는 24시간 안에 악용되기 시작했으며, 전체 관측에서는 12개 IP가 8개 CVE를 겨냥해 1,000건 넘는 공격을 수행함 공격자는 임의 파일 읽기/쓰기와 SQL 삽입으로 데이터베이스 접속 정보와 사용자 자격 증명을 노렸으며, 한 공격에서는 자격 증명 탈취부터 웹셸 배포 확인까지 4분도 걸리지 않음 명령어 삽입 공격에 사용된 드로퍼는 6개 …",
           "keywords": [
-            "OpenSSH",
-            "ML",
-            "DSA",
-            "87",
-            "ECDSA"
+            "집중",
+            "공격받는",
+            "전자건강기록",
+            "플랫폼",
+            "OpenEMR"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
-          "link": "https://news.hada.io/topic?id=38459&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-06T10:44:17.000Z",
+          "title": "Mt. Gox, 12년이 지나도 채권자 상환을 끝내지 못함",
+          "link": "https://news.hada.io/topic?id=38488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-06T20:37:50.000Z",
           "image": null,
-          "summary": "AI 코딩 에이전트로 HTML 프로토타입이나 대시보드, 리포트를 만들다가 원치 않는 문장, 글, UI를 발견하면 어떻게 하나요? 클로드라면 아티팩트의 코멘트로 금세 해결할 수 있지만, 그렇지 않은 경우도 많죠. 특히 브라우저에서 미세한 레이아웃 깨짐을 발견할 때마다 스크린샷을 붙여 넣고 설명을 남기는 게 몹시 번거롭습니다. 이 흐름을 줄이려고 macOS / Windows용 오픈소스 메뉴바 유틸리티 HTML Review Bridge를 만들었습니다. 핵심 설계 포인트 브라우저를 바꾸지 않는 2-Tier 하이브리드 캡처 화면 오버레이 모드(기본): 평소 쓰 …",
+          "summary": "Mt. Gox의 상환 기한이 네 번째로 연장돼 2027년 10월 31일로 바뀜. 거래소가 출금을 중단한 지 13년 이상 지난 시점까지 절차가 이어지게 됨 2024년 7월 비트코인 상환이 시작된 뒤 1년 안에 보유 비트코인의 약 4분의 3이 지급됐지만, 나머지 자산은 이후 거의 움직이지 않음 남은 상환은 거래소 계정 등록 미완료, 신원 확인 실패, 이체 문제 등으로 지연되고 있음. 필요한 서류 절차를 마친 채권자 대부분은 일찍 지급받음 상환 재원은 도난당한 코인을 회수한 것이 아니라, 주로 잊혀 있던 지갑에서 찾은 비트코인과 이전 매각 대금 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "HTML",
-            "Review",
-            "Bridge"
+            "Mt",
+            "Gox",
+            "12년이",
+            "지나도",
+            "채권자"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
-          "link": "https://news.hada.io/topic?id=38458&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-06T10:33:06.000Z",
+          "title": "Rust(게임), C#으로 재작성 중",
+          "link": "https://news.hada.io/topic?id=38487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-06T19:50:55.000Z",
           "image": null,
-          "summary": "Claude와 Ryze Tello 드론을 연결해, 참조 이미지로 주어진 벽의 그림을 찾아 카메라 중앙에 맞추도록 하는 기초적인 개념 증명을 진행함 Claude는 직접 명령을 보내지 않고 도구를 호출하며, 하네스(harness) 가 깊이 추정과 충돌 방지 검사를 거쳐 이동 허용 여부를 판단함 영상에서 판단까지 6초가 조금 넘게 걸리고 실제 이동까지 합치면 단계당 약 9초가 필요했으며, Claude의 판단 시간 5.6초가 가장 큰 비중을 차지함 드론에는 실시간 제어와 크기/무게/전력 제약이 있어, 범용 로보틱스 모델을 활용하더라도 배포 과정에서는 더 …",
+          "summary": "Facepunch가 Rust를 자체 개발 전용 엔진으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함 일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음 새 렌더러는 GPU 주도 방식으로 설계됐으며, Vulkan만 지원하고 셰이더를 전면 재작성함. 거의 모든 부분에 .NET 11을 사용하고 적합한 곳에는 NativeAOT를 적용함 별도의 네트워크 개선으로 RakNet의 수용 한계를 약 2배 높이고, 하드코딩된 1,024명 제 …",
           "keywords": [
-            "Claude에게",
-            "100달러짜리",
-            "드론과",
-            "가지",
-            "지시를"
+            "Rust(게임)",
+            "C#으로",
+            "재작성"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트",
-          "link": "https://news.hada.io/topic?id=38457&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-06T10:21:45.000Z",
+          "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
+          "link": "https://news.hada.io/topic?id=38486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-06T19:47:55.000Z",
           "image": null,
-          "summary": "갤럭시 폴드로 서버 tmux에 붙어 코딩 에이전트를 지켜볼 일이 많은데, 기존 SSH 앱은 접고 펴는 걸 고려하지 않아서 커버 화면에선 글자가 너무 작고 펼치면 배치가 어긋났어요. 그래서 폴드에 맞춘 tmux 클라이언트를 만들었어요. 접으면: 보고 있는 pane을 tmux에서 확대해 커버 화면 너비를 다 씁니다. 스와이프로 다음 창. 펼치면: tmux 배치 그대로 모든 pane이 실시간으로 보이고, 경계를 끌어 크기를 바꿉니다. tmux control mode로 붙어서 화면 캡처가 아니라 pane마다 진짜 터미널로 그립니다. 직접 SSH(비밀번호·키·Tailscale …",
+          "summary": "온라인 사기는 빠르게 증가하며 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도임 AI는 사기를 만들고 실행하기 쉽게 만드는 동시에 정교함과 규모를 높임 소비자 취약성은 악의적 설득에 넘어갈 가능성을 높일 수 있으며, 사기 피해의 결과로 새롭게 발생하거나 심화될 수도 있음 규제와 자율규제를 보완하려면 소비자가 사기에 대응할 수 있도록 역량 강화가 필요함 대응 역량은 악의적 설득의 인식과 저항, 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성에 초점을 맞춤 AI가 바꾸는 온라인 사 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "foldmux",
-            "접으면",
-            "pane"
+            "AI",
+            "주도",
+            "사기",
+            "경제:",
+            "설득"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: Git Graph Plus - VS Code 안에서 쓰는 Git GUI",
-          "link": "https://news.hada.io/topic?id=38456&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-06T09:52:05.000Z",
+          "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
+          "link": "https://news.hada.io/topic?id=38485&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-06T19:44:54.000Z",
           "image": null,
-          "summary": "VS Code에서 Git 기록을 볼 때 많이 쓰던 Git Graph 확장은 2021년 이후 업데이트가 멈춰 있습니다. 커밋·푸시 이상의 Git 작업을 하려면 결국 별도 Git 클라이언트를 열어야 해서, 그래프 보기에 실제 Git 작업까지 할 수 있는 Git GUI를 VS Code 안에 만들었습니다. 주요 기능 브랜치·태그·stash 배지가 표시되는 커밋 그래프, 검색, 복잡한 merge 기록을 접어 주는 Simplify 보기 대형 저장소 대응: 처음 열 때만 시간이 조금 걸리고, 그동안 Git의 commit-graph 인덱스를 백그라운드에서 만들어 둡니다. 이후에는 기록이 긴 저장소도 …",
+          "summary": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
           "keywords": [
-            "Show",
-            "GN:",
-            "Git",
-            "Graph",
-            "Plus"
+            "Dario",
+            "Amodei의",
+            "아내에",
+            "관한",
+            "정보"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:56.275Z",
+      "fetchedAt": "2026-12-06T21:37:42.904Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -537,7 +535,7 @@
           "summaryKo": "3년 전, MrBeast는 그의 MrBeast Burger 배달 브랜드를 담당하는 고스트 키친 회사인 Virtual Dining Concepts를 상대로 소송을 제기했습니다. 이번 주에 소송이 마침내 재판에 회부되었고, MrBeast가 증언대에 섰습니다. 지미 도널드슨은 법정에서 \"우리는 전 세계 누구보다도 콘텐츠의 품질에 더 집착한다\"라고 말했습니다(Courthouse […]에 따르면). 더 많은 흥미로운 이야기를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:56.417Z",
+      "fetchedAt": "2026-12-06T21:37:43.028Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -611,7 +609,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:56.579Z",
+      "fetchedAt": "2026-12-06T21:37:43.247Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -692,7 +690,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:56.622Z",
+      "fetchedAt": "2026-12-06T21:37:43.327Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -791,7 +789,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:58.936Z",
+      "fetchedAt": "2026-12-06T21:37:45.630Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -882,7 +880,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:59.233Z",
+      "fetchedAt": "2026-12-06T21:37:45.910Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -890,6 +888,21 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "pubDate": "2026-12-06T16:32:36.000Z",
+          "image": null,
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "keywords": [
+            "AI",
+            "Media & Entertainment",
+            "Startups"
+          ],
+          "isForeign": true,
+          "titleKo": "Pangram CEO, \"당사 AI 탐지기가 '완벽하다'고 '허위 주장'해서는 안 된다\"고 밝혀",
+          "summaryKo": "Pangram의 CEO인 맥스 스페로(Max Spero)조차도 스타트업의 AI 탐지 도구를 \"완벽한\" 것으로 간주하는 것이 실수라고 생각합니다."
+        },
         {
           "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
           "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
@@ -955,27 +968,9 @@
           "isForeign": true,
           "titleKo": "추론 스타트업 Baseten, 기업 가치 300억 달러로 30억 달러 조달",
           "summaryKo": "이번 최신 자금 조달은 지난번 대규모 자금 조달 이후 불과 6개월 만에 이루어진 것으로, 기업 가치가 두 배 이상 상승했음을 의미합니다."
-        },
-        {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-          "pubDate": "2026-12-03T22:22:38.000Z",
-          "image": null,
-          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-          "keywords": [
-            "AI",
-            "Startups",
-            "emergent",
-            "Google",
-            "Google Ads",
-            "Replit"
-          ],
-          "isForeign": true,
-          "titleKo": "바이브 코딩 스타트업은 성장을 위해 광고를 찾지만 스팸 위험이 도사리고 있습니다.",
-          "summaryKo": "Google의 지원을 받는 Emergent와 실리콘밸리 스타트업 Replit은 사용자가 고객을 유치할 수 있도록 AI 코딩 플랫폼에 Google Ads를 통합하고 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-06T12:53:59.348Z",
+      "fetchedAt": "2026-12-06T21:37:48.651Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1074,7 +1069,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:54:00.635Z",
+      "fetchedAt": "2026-12-06T21:37:50.569Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1082,6 +1077,23 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 - 강원일보",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWGZWX1d1WHd1M3F2T0NIUl82Y3p1LUgyRGU1UzN4WnhYTE9RNHpfZG40dnhEN3UtWjNDOUMxdmkwcEIwYmtUdHRycUtFbk1nZU16dXJHNU0?oc=5",
+          "pubDate": "2026-12-06T15:25:00.000Z",
+          "image": null,
+          "summary": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 강원일보",
+          "keywords": [
+            "양구",
+            "내년",
+            "노인",
+            "일자리",
+            "사회활동"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "내년 노인 일자리·사회활동 지원사업 1830명 모집 - 시사일보",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yTWRJNkhlN2hlNHpybC1rdVhaQkhOb3FEbTNKVUJqaHlYWV9DX1A4MEdJOUY5a3BWcmJId0ZkTlJPci1jYlAxMUkydlM?oc=5",
@@ -1100,34 +1112,17 @@
           "summaryKo": null
         },
         {
-          "title": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 - 강원일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZM3RzNE1DZVJ2Y2Ewa2xleEhqRVJIaTI0ZUVKeGlvSmxnY2NDZzdQcVh2RzJpWWVRVV9samJGbXBhRXA5MHh1TElIN1J1YVh3eUpvT3JZbTc5WEE?oc=5",
-          "pubDate": "2026-12-06T01:29:37.000Z",
+          "title": "경기테크노파크, 경기남부 스마트공장 모집…기업별로 최대 6억원 지원 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVQzRFUnhmVkhXcXo2SGRQTEstejkwajhGVVF4ZVB0Z2tqbEdqbVJZYTJoNHZlY282RWR4UzY1ODRrdHZNSERzTFE4WEh6UQ?oc=5",
+          "pubDate": "2026-12-06T12:34:38.000Z",
           "image": null,
-          "summary": "양구 내년 노인 일자리·사회활동 지원사업 1,830명 모집 강원일보",
+          "summary": "경기테크노파크, 경기남부 스마트공장 모집…기업별로 최대 6억원 지원 전자신문",
           "keywords": [
-            "양구",
-            "내년",
-            "노인",
-            "일자리",
-            "사회활동"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "광명시, 장애인 AI·디지털 역량 사업 1억원 공고 - 디지털포용뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyU1JDX3FpSlBqSUpNNE5IZlZpazNXd28yLURTQkFDZ1N4RGtXUHk3V2RzYlhSRmgyY05faHZsWE1HbS0xdTFRcmx6ekF2Zw?oc=5",
-          "pubDate": "2026-12-05T23:23:19.000Z",
-          "image": null,
-          "summary": "광명시, 장애인 AI·디지털 역량 사업 1억원 공고 디지털포용뉴스",
-          "keywords": [
-            "광명시",
-            "장애인",
-            "AI",
-            "디지털",
-            "역량"
+            "경기테크노파크",
+            "경기남부",
+            "스마트공장",
+            "모집",
+            "기업별로"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1151,24 +1146,24 @@
           "summaryKo": null
         },
         {
-          "title": "산청군, 노인 일자리 및사회활동 지원사업 참여자 모집 - 메트로신문",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JNFE2eDdxdmtfMkg3Vzc2Nld2WXlnNWNIVTBPYThiU2htMGZzZlpaa2xRWm8xOGxWcG1zb21fYkZ1djJCVXdTbEUxME9SbEdjS0tocjRkT2VVR21Nc3lEYg?oc=5",
-          "pubDate": "2026-12-06T01:42:57.000Z",
+          "title": "광명시, 장애인 AI·디지털 역량 사업 1억원 공고 - 디지털포용뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyU1JDX3FpSlBqSUpNNE5IZlZpazNXd28yLURTQkFDZ1N4RGtXUHk3V2RzYlhSRmgyY05faHZsWE1HbS0xdTFRcmx6ekF2Zw?oc=5",
+          "pubDate": "2026-12-05T23:23:19.000Z",
           "image": null,
-          "summary": "산청군, 노인 일자리 및사회활동 지원사업 참여자 모집 메트로신문",
+          "summary": "광명시, 장애인 AI·디지털 역량 사업 1억원 공고 디지털포용뉴스",
           "keywords": [
-            "산청군",
-            "노인",
-            "일자리",
-            "및사회활동",
-            "지원사업"
+            "광명시",
+            "장애인",
+            "AI",
+            "디지털",
+            "역량"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-06T12:54:01.106Z",
+      "fetchedAt": "2026-12-06T21:37:51.078Z",
       "error": null
     }
   },
@@ -1176,7 +1171,7 @@
     {
       "key": "ai",
       "label": "AI",
-      "count": 6,
+      "count": 7,
       "rank": 1,
       "change": "same"
     },
@@ -1185,145 +1180,145 @@
       "label": "TIPS",
       "count": 2,
       "rank": 2,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 5,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 8,
-      "change": "up"
+      "change": "same"
     },
     {
-      "key": "gn:",
-      "label": "GN:",
-      "count": 3,
+      "key": "글로벌",
+      "label": "글로벌",
+      "count": 2,
       "rank": 9,
       "change": "new"
     },
     {
-      "key": "show",
-      "label": "Show",
-      "count": 3,
+      "key": "내년",
+      "label": "내년",
+      "count": 2,
       "rank": 10,
       "change": "new"
     }
   ],
   "trendingGlobal": [
     {
-      "key": "google ads",
-      "label": "Google Ads",
-      "count": 5,
-      "rank": 1,
-      "change": "same",
-      "labelKo": "다음을 따르세요"
-    },
-    {
-      "key": "google",
-      "label": "google",
-      "count": 2,
-      "rank": 2,
-      "change": "same",
-      "labelKo": "Google"
-    },
-    {
       "key": "ads (deprecated)",
       "label": "Ads (DEPRECATED)",
       "count": 5,
-      "rank": 3,
-      "change": "same",
+      "rank": 1,
+      "change": "up",
       "labelKo": "광고 (더 이상 사용되지 않음)"
     },
     {
       "key": "adsense",
       "label": "AdSense",
       "count": 5,
-      "rank": 4,
-      "change": "same",
+      "rank": 2,
+      "change": "up",
       "labelKo": "애드 센스"
     },
     {
       "key": "startups",
       "label": "Startups",
       "count": 5,
-      "rank": 5,
-      "change": "same",
+      "rank": 3,
+      "change": "up",
       "labelKo": "스타트업"
+    },
+    {
+      "key": "google ads",
+      "label": "Google Ads",
+      "count": 4,
+      "rank": 4,
+      "change": "down",
+      "labelKo": "다음을 따르세요"
     },
     {
       "key": "platforms",
       "label": "Platforms",
       "count": 3,
-      "rank": 6,
-      "change": "same",
+      "rank": 5,
+      "change": "up",
       "labelKo": "플랫폼"
     },
     {
       "key": "banking and consumer regulatory policy",
       "label": "Banking and Consumer Regulatory Policy",
       "count": 2,
-      "rank": 7,
-      "change": "same",
+      "rank": 6,
+      "change": "up",
       "labelKo": "은행 및 소비자 규제 정책"
     },
     {
       "key": "creators",
       "label": "Creators",
       "count": 2,
-      "rank": 8,
-      "change": "same",
+      "rank": 7,
+      "change": "up",
       "labelKo": "작성자"
     },
     {
       "key": "fundraising",
       "label": "Fundraising",
       "count": 2,
-      "rank": 9,
-      "change": "same",
+      "rank": 8,
+      "change": "up",
       "labelKo": "모금 활동"
     },
     {
       "key": "in brief",
       "label": "In Brief",
       "count": 2,
-      "rank": 10,
-      "change": "same",
+      "rank": 9,
+      "change": "up",
       "labelKo": "  요  약 "
+    },
+    {
+      "key": "tiktok",
+      "label": "tiktok",
+      "count": 2,
+      "rank": 10,
+      "change": "new",
+      "labelKo": "Tik의 톡"
     }
   ]
 }
