@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-16T13:13:37.023Z",
+  "collectedAt": "2026-12-16T22:03:23.128Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -107,7 +107,7 @@
         }
       ],
       "fetchedAt": "2026-12-16T13:12:51.438Z",
-      "error": null
+      "error": "fetch failed"
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
       "name": "미 연준 보도자료 RSS",
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, First Bancorp의 신청 승인 발표"
         }
       ],
-      "fetchedAt": "2026-12-16T13:12:51.476Z",
+      "fetchedAt": "2026-12-16T22:02:59.225Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -188,6 +188,23 @@
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+          "pubDate": "2026-12-17T05:48:04.000Z",
+          "image": null,
+          "summary": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으며, 악용 가능성을 고려해 검증된 파트너에게만 제공하기로 했다.구글 딥마인드는 16일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 '제미나이 티타늄(Gemini Titanium)'을 출시했다고 밝혔다.티타늄은 AI 에이전트를 활용한 사이버 공격에 대응하기 위해 기존 범용 모델이 안전하게 제공할 수 있는 수준을 넘어서는 보안 능력을",
+          "keywords": [
+            "구글",
+            "사이버",
+            "보안",
+            "모델",
+            "제미나이"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218503",
@@ -255,26 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-          "pubDate": "2026-12-16T17:13:48.000Z",
-          "image": null,
-          "summary": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다. AI의 사이버 공격 능력이 취약점 발견과 공격 코드 작성을 넘어 실제 공격 환경에 적응하는 단계로 발전하고 있다는 연구 결과다.오픈AI는 15일(현지시간) NGINX 웹 서버의 보안 취약점인 'CVE-2026-123007'을 대상으로 진행한 실험 결과를 공개했다. 일본 보안 연구업체 이코타스 랩스가 코덱스를 활용해 발견한 이 취약점은 원격 코드 실행으로 이어질 수",
-          "keywords": [
-            "오픈AI",
-            "GPT",
-            "사이버",
-            "기존",
-            "공격"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:12:52.567Z",
+      "fetchedAt": "2026-12-16T22:03:00.019Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -298,6 +298,23 @@
           "isForeign": true,
           "titleKo": "Deutsche Telekom이 대화를 연결으로 전환하는 방법",
           "summaryKo": "도이치 텔레콤이 OpenAI 모델과 Codex를 사용하여 전화 통화에 실시간 AI 번역을 구축하고 언어 장벽을 허물며 혁신을 가속화하는 방법을 알아보세요."
+        },
+        {
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "pubDate": "2026-12-16T00:00:00.000Z",
+          "image": null,
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "keywords": [
+            "How",
+            "Brex",
+            "is",
+            "testing",
+            "Daybreak"
+          ],
+          "isForeign": true,
+          "titleKo": "Brex가 보안 검토 속도를 높이기 위해 Daybreak를 테스트하는 방법",
+          "summaryKo": "Brex는 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다. Brex의 신뢰 책임자가 초기 검토 과정에서 엔지니어들이 경보 우선순위 지정에 대해 배운 내용을 공유합니다."
         },
         {
           "title": "Dynamic Weird Machine Programming",
@@ -337,26 +354,9 @@
           "isForeign": true,
           "titleKo": "AI 사용이 가속화되고 있습니다. 기업 간 격차도 마찬가지입니다.",
           "summaryKo": "2026년 기업의 AI 사용이 2배 이상 증가했으며, 에이전트가 다양한 산업에 걸쳐 확산되었습니다. 선도 기업들이 AI를 어떻게 활용하고 있는지, 그리고 2027년 에이전트 기반 기업에 대비하는 방법을 알아보세요."
-        },
-        {
-          "title": "How Meesho lets AI clear low-risk pull requests",
-          "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "pubDate": "2026-12-15T08:00:00.000Z",
-          "image": null,
-          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-          "keywords": [
-            "How",
-            "Meesho",
-            "lets",
-            "AI",
-            "clear"
-          ],
-          "isForeign": true,
-          "titleKo": "Meesho가 AI를 통해 저위험 풀 요청을 승인하는 방법",
-          "summaryKo": "GPT‑6.1 Sol과 Codex SDK를 기반으로 구축된 Meesho의 코드 검토 시스템은 검증된 버그를 확인하고 위험도가 높은 변경 사항을 표시하여 사람이 검토하도록 합니다."
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:04.356Z",
+      "fetchedAt": "2026-12-16T22:03:03.816Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -365,92 +365,89 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "“영상의학과 의사 양성을 중단하라”는 발언 10년 후, 범용 AI가 작성한 CT 종합 판독문의 81~93%에서 중...",
-          "link": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T12:33:56.000Z",
+          "title": "절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마",
+          "link": "https://news.hada.io/topic?id=39138&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T21:02:19.000Z",
           "image": null,
-          "summary": "RadAIBench가 AI 모델 8종을 의료 영상 356건으로 평가한 결과, 특정 이상 소견을 탐지하는 능력과 실제 임상에서 필요한 종합 판독 능력 사이에 큰 격차가 나타남 상위 모델의 팔다리 X선 골절 탐지율은 약 90% 였지만, 흉부와 복부 CT 70건에서 가장 성적이 좋은 GPT-6.3 Astra조차 중대 오류가 없는 판독문은 13건에 그침 모델 5종은 CT 한 건당 체크리스트에 없지만 임상적 조치가 필요한 소견을 평균 1.4~1.9건 놓쳤고, 실제로 없는 이상 소견도 평균 0.9~2.1건 만들어냄 추론 강도를 높여도 성능 개선은 미미했으며, 전체 3D 영상을 …",
+          "summary": "정확성을 형식적으로 증명한 TLS 구현을 쓰고 싶지만, 사실상 극소수만 다시 빌드할 수 있다는 점에서 자유 소프트웨어의 앞날이 걱정됨 어셈블리 코드와 증명은 사람이 작성하지 않았으며, 명세에 담긴 증명된 정리가 실질적인 소스 코드 역할을 함 명세를 변경한 뒤 코드를 다시 생성하고 증명을 갱신하려면 거의 무한한 자원을 보유한 소수의 주체에 의존해야 함 기존에 쓰던 TLS 구현은 유지보수가 끊겼다가 바이브 코딩으로 다시 관리되기 시작했고, LLM으로 출처를 알아보기 어렵게 만든 코드의 라이선스 문제까지 불거짐 오픈소스 …",
           "keywords": [
-            "영상의학과",
-            "의사",
-            "양성을",
-            "중단하라",
-            "발언"
+            "절대반지",
+            "형식",
+            "검증을",
+            "마친",
+            "TLS"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: BtoB-GoGo - 글로벌 100개 항로 표준 운임·오차 범위 비교 및 체화료·디텐션 계산기",
-          "link": "https://news.hada.io/topic?id=39107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T09:27:57.000Z",
+          "title": "이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기",
+          "link": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T20:54:03.000Z",
           "image": null,
-          "summary": "수출입 화주와 물류 실무자가 포워더 견적을 받기 전에 기준 운임과 체화료(Demurrage·Detention) 리스크를 먼저 가늠할 수 있도록 만든 B2B 복합물류 데이터 플랫폼입니다. [주요 기능 (2026년 12월 10일 기준판)] 100개 글로벌 항로(해상 86·항공 7·철도 7) 기준 운임 계산기 및 대체 출발항·도착항, 해상↔항공·철도 전환 비교 150개 글로벌 선사·항공사·포워더·철도 운영사 디렉터리 및 얼라이언스·정시율 정보 체화료·디텐션 계산 콕핏(Demurrage Sentinel™): 선사 150곳·항만 100곳의 무료기간(Free Time)·구간 요율 시뮬레이션, …",
+          "summary": "삭제 튜닝(Deletion Tuning)은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델의 동작을 미세 조정하는 기법임 Lu 등의 연구에서는 전체 가중치의 0.05% 미만을 삭제해 기존 미세 조정 방식보다 작은 어댑터로 기반 모델의 기존 능력을 더 잘 보존함 Liquid의 LFM3-1.7B로 진행한 Wordle 실험에서 삭제 튜닝은 정답률 81%, 전체 미세 조정은 69%, LoRA는 68%를 기록했지만, 학습 데이터에 포함된 단어에만 효과가 있었음 권장 학습률에서는 세 방식 모두 기존 벤치마크 성능을 유지했으나, 학습률을 높이면 삭제 튜닝도 성능이 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "BtoB",
-            "GoGo",
-            "글로벌"
+            "가중치는",
+            "나를",
+            "설레게",
+            "하지",
+            "않는다"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "apfmt: 표현력이 풍부한 Rust 포매터",
-          "link": "https://news.hada.io/topic?id=39106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T09:06:50.000Z",
+          "title": "RTX 4090 두 장으로 샤워용 물을 데우고 AI를 실행하는 월 799달러짜리 온수기",
+          "link": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T20:51:03.000Z",
           "image": null,
-          "summary": "apfmt는 코드의 각 부분을 순서대로 포매팅하는 대신, 여러 레이아웃의 전체 비용을 비교해 더 나은 배치를 선택하는 실험적 Rust 포매터임 Rust 포매팅 규칙과 레이아웃 선택을 분리하고, 중간 언어 Doc과 파레토 프런티어를 활용해 기하급수적으로 늘어나는 후보를 효율적으로 처리함 rustfmt가 경고 없이 삭제하는 주석을 보존하고, 포매팅을 포기하는 경우도 적으며 지원하지 않는 구문은 경고로 알림 개발자의 16코어 노트북에서 cargo apfmt는 병렬 처리로 cargo fmt보다 2~4배 빨랐지만, 단일 스레드에서 실제 포매팅 작업은 1.3~ …",
+          "summary": "Superheat가 AI 연산 과정에서 발생하는 GPU 폐열로 가정용 온수를 만드는 I2C 시제품을 공개함 RTX 4090 두 장에서 발생하는 열이 냉각수와 열교환기를 거쳐 50갤런 물탱크로 전달돼 수온이 최대 60°C까지 올라감 사용자는 자체 AI 모델을 로컬에서 실행하거나 Superheat의 GPU 임대 마켓플레이스를 통해 수익을 얻을 수 있음 회사는 GPU 임대로 월 최대 600달러를 벌어 실질 임대료를 월 199달러까지 낮출 수 있다고 추산하지만, 수익은 보장되지 않음 매달 최대 수익을 올려도 임대료로 연간 2,388달러를 부담해야 하며, 전기요금은 별 …",
           "keywords": [
-            "apfmt:",
-            "표현력이",
-            "풍부한",
-            "Rust",
-            "포매터"
+            "RTX",
+            "4090",
+            "장으로",
+            "샤워용",
+            "물을"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
-          "link": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T08:39:31.000Z",
+          "title": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
+          "link": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T20:48:03.000Z",
           "image": null,
-          "summary": "AI 기반 자율 공격 도구가 제로데이 취약점을 새로 찾기보다 조직이 오랫동안 방치한 보안 허점을 빠르게 찾아내면서 미국 기업과 정부 기관에서 데이터 유출과 서비스 장애가 잇따르고 있음 ARTEX 같은 도구는 여러 AI 에이전트가 사소한 설정 오류, 알려진 취약점, 노출된 인증 정보를 찾아 서로 연결하는 방식으로 관리자 권한까지 확보함 취약점 탐색과 악용이 자동화되면서 자금과 인력이 부족한 공격 조직도 과거에는 불가능했던 규모로 여러 침투 작전을 동시에 수행할 수 있게 됨 Hunt Intelligence에 따르면 ARTEX 공격 대상의 …",
+          "summary": "DeepSeek V4.1 Flash 1214가 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 공동 4위를 기록함 해결한 작업당 비용은 0.13달러로 상위 10개 모델 중 가장 저렴하며, 1~3위 모델은 같은 기준으로 7.7~30배 비쌈 이전 버전인 1017보다 해결률이 약 15%p 상승했으며, 특히 xhard 난이도에서는 46.7%에서 83.3%로 크게 개선됨 1214는 파일을 읽거나 계획을 세우는 횟수를 줄이고 명령어를 43% 더 많이 실행했으며, 두 버전 모두 해결한 작업의 턴 수 중앙값은 26회에서 22회로 줄 …",
           "keywords": [
-            "AI",
-            "공격",
-            "도구",
-            "기술",
-            "부채에"
+            "신형",
+            "DeepSeek",
+            "Flash",
+            "Requesty",
+            "코딩"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "자랑하려는 건 아니지만, 교실에서 휴대폰 문제를 해결했습니다",
-          "link": "https://news.hada.io/topic?id=39104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T08:36:31.000Z",
+          "title": "Anna&#039;s Archive의 끝",
+          "link": "https://news.hada.io/topic?id=39134&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T20:45:03.000Z",
           "image": null,
-          "summary": "한 중학교 교사가 자기 휴대폰부터 교실 앞 보관함에 넣고 학생들에게도 함께 해보자고 권하자 자발적으로 휴대폰을 맡기는 학생이 크게 늘어남 휴대폰 사용을 학생 자율에 맡기거나 보관함 이용을 강제하려는 시도는 효과가 없었고, 뇌와 중독에 관한 설명을 몇 년간 반복해도 마찬가지였음 교사는 “휴대폰을 몸에서 멀리 둘 때 우리 뇌가 가장 잘 작동한다”고 큰 소리로 말하며 자기 휴대폰을 보관함에 넣는 일을 수업 일과로 삼음 이제 많은 학생이 교실에 들어서면서 휴대폰을 맡기고, 몰래 화면을 보는 학생이 있으면 친구들이 교 …",
+          "summary": "Anna's Archive 운영팀이 서버와 데이터에 접근할 수 없게 돼 서비스가 종료될 가능성이 큼 자원봉사자와 소수 기업이 데이터 대부분을 백업해 뒀으며, 운영팀은 장기 보존 방안을 모색할 예정임 기부금 대부분에도 접근할 수 없어 기부금 환불은 불가능하며, 남은 소액의 자금은 데이터 장기 보존에 투입할 계획임 향후 공식 메시지의 진위를 확인할 수 있도록 Anna의 PGP 공개키와 역대 공식 도메인 간의 인증 기록을 공개함 소스 코드의 마지막 전체 Git 트리를 공개했으며, 코드나 데이터를 호스팅하더라도 Anna's Archive라는 이름은 …",
           "keywords": [
-            "자랑하려는",
-            "아니지만",
-            "교실에서",
-            "휴대폰",
-            "문제를"
+            "Anna&#039;s",
+            "Archive의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:05.214Z",
+      "fetchedAt": "2026-12-16T22:03:04.506Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -458,6 +455,23 @@
       "category": "유튜브·크리에이터",
       "subcategory": "크리에이터 경제",
       "items": [
+        {
+          "title": "Podcasts like Rotten Mango and Kill Tony are taking YouTube’s TV audience beyond live events",
+          "link": "https://www.tubefilter.com/2026/12/16/youtube-tv-recap-2026-podcasts-live-events/",
+          "pubDate": "2026-12-16T21:23:01.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/rotten-mango.jpg",
+          "summary": "After sharing its annual recap earlier in December, YouTube is drilling down to analyze its performance on TV screens. A blog post credited to YouTube execs Kurt Wilms and Steve McLendon discusses the trends that gained traction on TVs throughout the 2026 calendar year. YouTube, like other streaming platforms, gets a lot of its TV viewership from live events. Its […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Platforms",
+            "Kill Tony",
+            "podcasts",
+            "Stephanie Soo",
+            "YouTube"
+          ],
+          "isForeign": true,
+          "titleKo": "Rotten Mango와 Kill Tony와 같은 팟캐스트는 YouTube의 TV 시청자를 라이브 이벤트 너머로 이끌고 있습니다.",
+          "summaryKo": "12월 초에 연간 요약을 공유한 YouTube는 TV 화면에서의 성과를 분석하기 위해 심층 분석을 진행하고 있습니다. YouTube 임원인 커트 윌름스(Kurt Wilms)와 스티브 맥렌던(Steve McLendon)이 작성한 블로그 게시물에서는 2026년 한 해 동안 TV에서 인기를 얻은 트렌드에 대해 논의합니다. YouTube는 다른 스트리밍 플랫폼과 마찬가지로 라이브 이벤트에서 많은 TV 시청자를 확보합니다. […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
+        },
         {
           "title": "YouTube’s latest ecom move: putting instant-buy product cards next to ads",
           "link": "https://www.tubefilter.com/2026/12/15/youtube-ads-universal-commerce-protocol-buying-from-videos/",
@@ -475,6 +489,21 @@
           "isForeign": true,
           "titleKo": "YouTube의 최신 이커머스 전략: 광고 옆에 즉시 구매 제품 카드 배치",
           "summaryKo": "Google은 YouTube 시청자로부터 더 많은 전자상거래 매출을 올리고자 합니다. 따라서 제품을 보고 '구매'를 클릭하는 과정에서 시청자가 겪는 장애물을 최대한 줄이고 있습니다. 이 기술 대기업은 자사의 범용 상거래 프로토콜(UCP) 결제 기능을 YouTube의 미국 광고 인벤토리에 추가하고 있습니다. AI를 적극 활용하는 Google은 전반적으로 UCP를 \"AI 상호작용을 […]로 전환할 수 있도록 지원하는\" 도구로 홍보하고 있습니다. 더 많은 흥미로운 스토리를 보려면 Tubefilter를 방문하세요."
+        },
+        {
+          "title": "YouTube Shorts campaign data shows that brands should strike while the iron is hot",
+          "link": "https://www.tubefilter.com/2026/12/15/youtube-shorts-ad-campaigns-agentio-report/",
+          "pubDate": "2026-12-16T00:50:56.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/youtube-shorts.jpg",
+          "summary": "As the advertising ecosystem on YouTube Shorts continues to mature, one thing is becoming clear: The same campaign strategies that work best on the long-form side on YouTube don’t necessarily pay off in the same way on Shorts. Agentio‘s latest report argues that advertisers should use Shorts-specific tactics if they want to maximize their returns from that format. […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Brands & Marketing",
+            "Agentio",
+            "YouTube Shorts"
+          ],
+          "isForeign": true,
+          "titleKo": "YouTube Shorts 캠페인 데이터에 따르면 브랜드는 기회를 놓치지 말고 바로 행동에 나서야 합니다.",
+          "summaryKo": "YouTube Shorts의 광고 생태계가 계속 성숙해짐에 따라 한 가지가 명확해지고 있습니다. YouTube의 장편 콘텐츠에서 가장 효과적인 캠페인 전략이 Shorts에서도 반드시 동일한 효과를 내는 것은 아닙니다. Agentio의 최근 보고서에 따르면 광고주가 Shorts 형식에서 수익을 극대화하려면 Shorts에 특화된 전략을 사용해야 한다고 합니다. […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         },
         {
           "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -511,40 +540,9 @@
           "isForeign": true,
           "titleKo": "2026년은 성인 Roblox 플레이어, 브랜드 의상, 대중문화 하이라이트의 해였습니다.",
           "summaryKo": "연례 플랫폼 연말 결산 시즌이 여전히 한창입니다. Spotify Wrapped, YouTube Recap, Twitch Recap, Year on TikTok은 이미 지나갔지만, 2026 Roblox Replay가 이제 막 공개되었습니다. 그리고 다른 모든 연말 결산과 마찬가지로 Roblox의 결산에도 몇 가지 큰 수치가 포함되어 있습니다. 플랫폼의 24페이지 분량 보고서에 따르면, Roblox는 1억 3천만 명 이상의 […] 더 많은 흥미로운 스토리를 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
-          "link": "https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/",
-          "pubDate": "2026-12-15T23:12:57.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/google-ai.jpg",
-          "summary": "The battle for chatbot referrals was a hot-button topic in the generative AI world in 2026. Emboldened by the growing field of answer engine optimization (AEO), marketers increased spend on campaigns that were designed to manipulate chatbot responses. The idea was to tweak those answers to shift a brand’s reputation within AI models — and, […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Platforms",
-            "AI chatbot",
-            "AI overview",
-            "profound"
-          ],
-          "isForeign": true,
-          "titleKo": "Google이 소규모 크리에이터(다수)를 인용하여 AI 추천 방식을 바꾸고 있습니다.",
-          "summaryKo": "챗봇 추천을 위한 경쟁은 2026년 생성형 AI 업계에서 뜨거운 화두였습니다. 성장하는 답변 엔진 최적화(AEO) 분야에 힘입어 마케터들은 챗봇 응답을 조작하도록 설계된 캠페인에 지출을 늘렸습니다. 그 아이디어는 AI 모델 내에서 브랜드의 평판을 바꾸기 위해 해당 답변을 조정하는 것이었습니다. […] 더 많은 훌륭한 스토리를 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "Will you be my valentine? Snapchat says February 14 was its busiest day of 2026 (and 2025)",
-          "link": "https://www.tubefilter.com/2026/12/15/snapchat-2026-snap-recap-valentines-day-spotlight/",
-          "pubDate": "2026-12-15T21:34:32.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/snapchat-recap.jpg",
-          "summary": "Snapchat is adding its name to the list of platforms that are aping Spotify’s Wrapped format. That’s the gist of the Snap Recap, a rundown of the titular app’s major topics and trends over the past 12 months. As with other versions of the same format, the Snap Recap is split into two sections. A personalized section […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Platforms",
-            "snap recap",
-            "Snapchat"
-          ],
-          "isForeign": true,
-          "titleKo": "제 밸런타인데이 파트너가 되어주시겠어요? Snapchat에 따르면 2월 14일은 2026년(및 2025년) 중 가장 바쁜 날이었다고 합니다.",
-          "summaryKo": "Snapchat이 Spotify의 Wrapped 포맷을 모방하는 플랫폼 목록에 이름을 올리고 있습니다. 이것이 바로 Snap Recap의 핵심입니다. Snap Recap은 지난 12개월 동안 해당 앱의 주요 주제와 트렌드를 요약한 것입니다. 동일한 형식의 다른 버전과 마찬가지로, Snap Recap은 두 섹션으로 나뉩니다. 맞춤형 섹션 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:18.350Z",
+      "fetchedAt": "2026-12-16T22:03:09.436Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -618,7 +616,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:18.478Z",
+      "fetchedAt": "2026-12-16T22:03:09.645Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -699,7 +697,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:18.564Z",
+      "fetchedAt": "2026-12-16T22:03:09.715Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -708,97 +706,97 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "위플로, 피지컬 AI의 ‘감각과 신경계’를 제조 현장으로…김의정 대표 국회의원 표창",
-          "link": "https://www.venturesquare.net/1137807/",
-          "pubDate": "2026-12-16T13:10:59.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/WE-6-784x522.jpg",
-          "summary": "김의정 위플로 대표가 피지컬 AI 기술 고도화와 전북 지역 산업 생태계 조성에 기여한 공로로 국회의원 표창을 수상했다. 위플로는 멀티모달 센싱과 엣지 AI, 산업 특화 데이터 플랫폼을 기반으로 로봇·드론·전기모빌리티의 상태를 진단하는 기술을 개발해 왔다. 최근 제조업 ... The post 위플로, 피지컬 AI의 ‘감각과 신경계’를 제조 현장으로…김의정 대표 국회의원 표창 appeared first on 벤처스퀘어.",
+          "title": "메가존클라우드, 양자컴퓨팅을 연구실에서 산업 현장으로…美 싱귤래리티 퀀텀과 실증 인프라 구축",
+          "link": "https://www.venturesquare.net/1137988/",
+          "pubDate": "2026-12-16T14:14:24.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MRGA-789x324.jpg",
+          "summary": "메가존클라우드가 미국 양자기술 기업 싱귤래리티 퀀텀과 국내 기업의 양자컴퓨팅 실증 환경을 조성하기 위한 업무협약을 체결했다. 양사는 양자처리장치와 양자 에뮬레이터 인프라 공동 구축, 양자 알고리즘 및 양자 AI 연구개발, 전문인력 양성 등에 협력한다. 메가존클라우드는 ... The post 메가존클라우드, 양자컴퓨팅을 연구실에서 산업 현장으로…美 싱귤래리티 퀀텀과 실증 인프라 구축 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "MAX",
-            "국회의원표창",
-            "김의정"
+            "QPU",
+            "SingularityQuantum",
+            "WAVE"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "알바천국, 겨울방학에도 일자리 두 개 찾는 학생들…29.8% ‘N잡’ 계획 있다",
-          "link": "https://www.venturesquare.net/1137776/",
-          "pubDate": "2026-12-16T13:03:08.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/N-783x522.jpg",
-          "summary": "알바천국의 설문조사 결과 겨울방학 아르바이트를 계획한 고등학생과 대학생 가운데 29.8%가 복수의 일자리를 구할 예정인 것으로 나타났다. 구직 목적은 용돈·생활비 마련이 78.7%로 가장 높았으며, 등록금과 여행 경비 등 목돈 마련이 뒤를 이었다. 희망 근무 기간은 1... The post 알바천국, 겨울방학에도 일자리 두 개 찾는 학생들…29.8% ‘N잡’ 계획 있다 appeared first on 벤처스퀘어.",
+          "title": "뷰런테크놀로지, 현장 데이터에서 인지 AI까지…CES 2027서 ‘AI 파운더리’ 공개",
+          "link": "https://www.venturesquare.net/1137974/",
+          "pubDate": "2026-12-16T14:12:47.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/VIEW-3-783x522.jpg",
+          "summary": "AI 기반 인지 솔루션 전문기업 뷰런테크놀로지가 CES 2027에서 데이터 수집부터 인지 AI 모델 개발과 현장 적용까지 연결하는 ‘AI 파운더리’를 공개한다. 데이터 구축 플랫폼 ‘프로스펙터’, 클라우드 기반 AI 개발 플랫폼 ‘엑스 팩토리’, 가상 데이터 생성 모델... The post 뷰런테크놀로지, 현장 데이터에서 인지 AI까지…CES 2027서 ‘AI 파운더리’ 공개 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "N잡",
-            "겨울방학알바",
-            "고등학생알바"
+            "AIFoundry",
+            "AI자동라벨링",
+            "AI파운더리"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "가민, 한국 사용자 야외 러닝 세계 1위…운동량에 못 미치는 수면·회복 지표",
-          "link": "https://www.venturesquare.net/1137786/",
-          "pubDate": "2026-12-16T13:00:53.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/GM-789x520.jpg",
-          "summary": "가민이 전 세계 웨어러블 기기 사용자의 운동 및 건강 데이터를 분석한 ‘2026 가민 커넥트 데이터 보고서’를 공개했다. 한국 사용자는 1인당 야외 러닝 활동 기록에서 세계 1위를 차지했으며 일평균 걸음 수는 1만16보로 2년 연속 세계 2위를 기록했다. 반면 평균 수... The post 가민, 한국 사용자 야외 러닝 세계 1위…운동량에 못 미치는 수면·회복 지표 appeared first on 벤처스퀘어.",
+          "title": "마이리얼트립, 일본 소도시 여행 수요 잡는다…마쓰야마 항공권 발권 인원 72% 증가",
+          "link": "https://www.venturesquare.net/1137970/",
+          "pubDate": "2026-12-16T14:10:25.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MY-2-696x522.jpg",
+          "summary": "마이리얼트립이 일본 에히메현과 협력해 2027년 1월 15일까지 마쓰야마 겨울 여행 프로모션을 진행한다. 인천·부산발 마쓰야마 직항 항공권은 1인당 약 1만원, 에히메현 내 숙박 상품은 최대 8만원의 할인 혜택을 제공한다. 올해 1~11월 마이리얼트립의 마쓰야마행 항공... The post 마이리얼트립, 일본 소도시 여행 수요 잡는다…마쓰야마 항공권 발권 인원 72% 증가 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "Garmin",
-            "가민",
-            "가민커넥트"
+            "관광산업",
+            "도고온천",
+            "마쓰야마"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "디에스엠퍼메니쉬, 지속가능한 영양의 조건을 다시 설계하다…저탄소 원료부터 섭취 경험까지",
-          "link": "https://www.venturesquare.net/1137765/",
-          "pubDate": "2026-12-16T11:55:14.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/KBCSD-789x429.jpg",
-          "summary": "디에스엠퍼메니쉬가 제18회 KBCSD 리더스 포럼에서 원료 생산 방식과 소비자의 섭취 경험을 함께 고려한 지속가능한 영양 혁신 방향을 제시했다. 미세조류 기반 오메가-3와 저탄소 비타민 C 생산 공정을 통해 해양 자원 의존도와 제조 과정의 환경 부담을 낮추는 사례를 소... The post 디에스엠퍼메니쉬, 지속가능한 영양의 조건을 다시 설계하다…저탄소 원료부터 섭취 경험까지 appeared first on 벤처스퀘어.",
+          "title": "데이블, AI 검색이 언론사에 가져온 트래픽은 얼마나 될까…‘GEO 대시보드’ 출시",
+          "link": "https://www.venturesquare.net/1137964/",
+          "pubDate": "2026-12-16T14:08:58.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/D-789x444.png",
+          "summary": "광고 AI 플랫폼 기업 데이블이 생성형 AI 답변을 통해 언론사 기사로 유입된 실제 방문 데이터를 분석하는 ‘GEO 대시보드’를 출시했다. 언론사는 챗GPT, 제미나이, 퍼플렉시티 등 AI 서비스별 유입 현황과 기사별 방문 데이터를 확인할 수 있다. 동종 업계의 AI ... The post 데이블, AI 검색이 언론사에 가져온 트래픽은 얼마나 될까…‘GEO 대시보드’ 출시 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "dsmfirmenich",
-            "KBCSD",
-            "녹색대전환"
+            "AI검색",
+            "AI트래픽",
+            "dable"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "비링커, 제조업에 팹리스 모델을 입히다…프리 시리즈A 투자 유치",
-          "link": "https://www.venturesquare.net/1137757/",
-          "pubDate": "2026-12-16T09:34:39.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/b-2-789x444.jpg",
-          "summary": "글로벌 제조 기술 스타트업 비링커가 삼천리인베스트먼트 주도로 프리 시리즈A 투자를 유치했으며 기존 투자사인 스트롱벤처스와 신용보증기금도 후속 투자에 참여했다. 기계부품 제조에 팹리스 모델을 적용한 비링커는 자체 제조 운영체제 ‘Manufacturing OS’를 기반으로... The post 비링커, 제조업에 팹리스 모델을 입히다…프리 시리즈A 투자 유치 appeared first on 벤처스퀘어.",
+          "title": "오렌지스퀘어, 외국인 여행 리뷰에서 발견한 한류의 영향력…‘좋아요’·‘맛있어’ 가장 많이 사용",
+          "link": "https://www.venturesquare.net/1137943/",
+          "pubDate": "2026-12-16T14:04:21.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/K-2-569x522.png",
+          "summary": "외국인 관광객 대상 플랫폼 와우패스를 운영하는 오렌지스퀘어가 일본어, 영어, 중국어 번체 및 간체 리뷰를 분석한 결과를 공개했다. 한국어가 포함된 리뷰에서는 ‘좋아요’와 ‘맛있어’가 각각 약 18%로 가장 높은 비중을 차지했다. 일본어 리뷰에서는 한국어 발음을 가타카나... The post 오렌지스퀘어, 외국인 여행 리뷰에서 발견한 한류의 영향력…‘좋아요’·‘맛있어’ 가장 많이 사용 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "BELINKER",
-            "ManufacturingOS",
-            "글로벌공급망"
+            "K콘텐츠",
+            "WOWPASS",
+            "관광데이터"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:20.873Z",
+      "fetchedAt": "2026-12-16T22:03:13.838Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -884,7 +882,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:21.106Z",
+      "fetchedAt": "2026-12-16T22:03:14.130Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -893,6 +891,38 @@
       "subcategory": "글로벌 스타트업",
       "items": [
         {
+          "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+          "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+          "pubDate": "2026-12-16T21:51:20.000Z",
+          "image": null,
+          "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+          "keywords": [
+            "Startups",
+            "Venture",
+            "Alphabet",
+            "Astro Teller",
+            "StrictlyVC Mountain View"
+          ],
+          "isForeign": true,
+          "titleKo": "혁신적인 아이디어, 자금, 그리고 실리콘밸리 최대의 도전을 이끄는 사람들: Google X의 StrictlyVC",
+          "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
+        },
+        {
+          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+          "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+          "pubDate": "2026-12-16T20:40:08.000Z",
+          "image": null,
+          "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+          "keywords": [
+            "Fundraising",
+            "Startups",
+            "TC"
+          ],
+          "isForeign": true,
+          "titleKo": "UC 버클리 대학교 교수가 AI 시대에 학자들이 자신의 연구물을 보호하고 발표할 수 있도록 돕는 플랫폼을 출시했습니다.",
+          "summaryKo": "천문학 교수인 조시 블룸(Josh Bloom)은 AI 연구소가 자신의 연구를 염탐할까 봐 걱정할 필요 없이 학자들이 더 많은 논문을 더 빠르게 출판할 수 있는 AI 친화적 플랫폼을 구축했습니다."
+        },
+        {
           "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
           "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
           "pubDate": "2026-12-16T06:45:18.000Z",
@@ -900,6 +930,7 @@
           "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
           "keywords": [
             "Startups",
+            "In Brief",
             "Layoffs",
             "Vanta"
           ],
@@ -940,41 +971,9 @@
           "isForeign": true,
           "titleKo": "Freebuff, 광고가 무료 AI 도구를 지원할 수 있다는 데 베팅하며 1,500만 달러 조달",
           "summaryKo": "Y 콤비네이터(Y Combinator)의 지원을 받는 이 스타트업은 사용자 수가 100만 명이며 연간 예상 매출이 750만 달러에 달한다고 밝혔습니다."
-        },
-        {
-          "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-          "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-          "pubDate": "2026-12-14T19:20:57.000Z",
-          "image": null,
-          "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-          "keywords": [
-            "Startups",
-            "Fundraising",
-            "ClickHouse",
-            "In Brief"
-          ],
-          "isForeign": true,
-          "titleKo": "ClickHouse, 골드만삭스로부터 기업 가치 250억 달러 평가를 받아 5억 달러 투자 유치",
-          "summaryKo": "에이전트용 데이터베이스 스타트업인 ClickHouse는 이번 최신 투자 유치로 약 1년 만에 기업 가치가 150억 달러에서 250억 달러로 급증했습니다."
-        },
-        {
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "pubDate": "2026-12-14T17:00:00.000Z",
-          "image": null,
-          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-          "keywords": [
-            "Startups",
-            "AI",
-            "chips",
-            "data centers"
-          ],
-          "isForeign": true,
-          "titleKo": "Kara, 실험실에서 배양한 다이아몬드로 AI 칩을 냉각하기 위한 자금 820만 달러 조달",
-          "summaryKo": "AI 칩을 냉각하는 것은 업계에서 가장 해결하기 어렵고 비용이 많이 드는 병목 현상 중 하나가 되었습니다."
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:32.365Z",
+      "fetchedAt": "2026-12-16T22:03:20.162Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -983,97 +982,97 @@
       "subcategory": "창업 노하우",
       "items": [
         {
-          "title": "더브이씨, 초기 스타트업 투자 회복의 이면…AI·로봇에 자금 몰리고 비딥테크·비수도권 소외",
-          "link": "https://www.venturesquare.net/1137795/",
-          "pubDate": "2026-12-16T13:08:06.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/THE-6-651x522.jpg",
-          "summary": "더브이씨에 따르면 2026년 1~11월 국내 초기 라운드 투자금은 2조9574억원으로 전년 동기 대비 36.9% 증가했지만 투자 건수는 36.3% 감소했다. 업력 3년 미만 초기 창업 기업의 투자금은 전년 동기의 2.2배로 늘었으나 상위 10개 투자 라운드에 57.4%... The post 더브이씨, 초기 스타트업 투자 회복의 이면…AI·로봇에 자금 몰리고 비딥테크·비수도권 소외 appeared first on 벤처스퀘어.",
+          "title": "이노비즈협회, 민간 기술기업과 방산 투자기관 연결…K-방산 스타트업 11개사 IR 개최",
+          "link": "https://www.venturesquare.net/1137952/",
+          "pubDate": "2026-12-16T14:06:52.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/KKK-2-789x423.jpg",
+          "summary": "이노비즈협회가 서울 서초구 엘타워에서 ‘2026년 K-방산 스타트업 1단계 육성사업 기업설명회’를 개최했다. 디토닉과 퀀텀에어로 등 11개 기술기업이 참여해 핵심 기술 경쟁력과 국방 분야 적용 가능성을 발표했으며, 한국성장금융투자운용과 기술보증기금 등 24개 투자기관이... The post 이노비즈협회, 민간 기술기업과 방산 투자기관 연결…K-방산 스타트업 11개사 IR 개최 appeared first on 벤처스퀘어.",
           "keywords": [
             "스타트업 가이드",
-            "AI스타트업",
-            "thevc",
-            "더브이씨",
+            "K방산",
+            "국방기술",
+            "국방기술진흥연구소",
+            "기술보증기금",
+            "기술혁신형중소기업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "크릿벤처스, 수학 풀이 과정까지 분석하는 AI에 투자…올마이티캠퍼스 시리즈A 참여",
+          "link": "https://www.venturesquare.net/1137923/",
+          "pubDate": "2026-12-16T13:55:28.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ALL-2-789x444.jpg",
+          "summary": "크릿벤처스가 교육 유튜브 채널 ‘서울대쌍둥이’를 운영하는 여호원·여호용 공동대표가 설립한 올마이티캠퍼스에 시리즈A 투자를 집행했다. 올마이티캠퍼스는 학생의 태블릿 필기를 인식해 문제풀이 과정을 단계별로 첨삭하고 맞춤형 학습 자료를 제공하는 AI 교육 솔루션을 개발했다.... The post 크릿벤처스, 수학 풀이 과정까지 분석하는 AI에 투자…올마이티캠퍼스 시리즈A 참여 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "AI교육",
+            "교육스타트업",
+            "맞춤형학습",
+            "서울대쌍둥이",
+            "송재준"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "시리즈벤처스, 해조류에서 찾은 비동물성 PDRN 소재에 투자…해양바이오 스타트업 더마레",
+          "link": "https://www.venturesquare.net/1137905/",
+          "pubDate": "2026-12-16T13:51:32.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MARE-2-789x450.jpg",
+          "summary": "동남권 특화 액셀러레이터 시리즈벤처스가 해조류 기반 비동물성 PDRN 소재를 개발하는 해양바이오 스타트업 더마레에 초기 투자를 완료했다. 더마레는 김 등 해조류에서 PDRN을 추출·정제하고 분자량을 제어하는 독자 기술을 개발했다. 현재 해조류 유래 PDRN을 화장품 원... The post 시리즈벤처스, 해조류에서 찾은 비동물성 PDRN 소재에 투자…해양바이오 스타트업 더마레 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "K뷰티",
+            "PDRN",
+            "곽성욱",
+            "더마레",
+            "더마코스메틱"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "부산창조경제혁신센터, 창업 아이디어를 시장으로…‘모두의 MARKET:ON DAY’ 개최",
+          "link": "https://www.venturesquare.net/1137902/",
+          "pubDate": "2026-12-16T13:48:25.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/BS-2-783x522.jpg",
+          "summary": "부산창조경제혁신센터가 ‘모두의 창업 2차’ 프로젝트 선정자를 대상으로 마케팅 역량 강화 프로그램 ‘모두의 MARKET:ON DAY’를 개최했다. 창업자와 전문가 등 약 40명이 참여해 생성형 AI 기반 홍보 콘텐츠 제작과 타깃 고객 분석, 시장 진입 전략 수립 등을 실... The post 부산창조경제혁신센터, 창업 아이디어를 시장으로…‘모두의 MARKET:ON DAY’ 개최 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "AI마케팅",
+            "MARKETONDAY",
+            "고객검증",
+            "김용우",
+            "모두의창업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "창업진흥원, 대기업과 스타트업이 함께 설계한 산업 혁신…‘초격차 이노웨이브 리그’ 개최",
+          "link": "https://www.venturesquare.net/1137889/",
+          "pubDate": "2026-12-16T13:40:27.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/INO-789x385.jpg",
+          "summary": "창업진흥원이 초격차 스타트업과 수요기업의 공동 실증 및 사업화 성과를 공유하는 ‘2026년 초격차 이노웨이브 리그’를 개최했다. 올해는 지원 규모를 전년 대비 5배 늘린 50개 컨소시엄으로 구성하고 팀별 최대 1억원의 협업 자금을 지원했다. 본선에 진출한 10개 컨소시... The post 창업진흥원, 대기업과 스타트업이 함께 설계한 산업 혁신…‘초격차 이노웨이브 리그’ 개최 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "POC",
+            "개방형혁신",
+            "기술실증",
             "딥테크",
-            "로봇스타트업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "IBK창공, CES 2027에 스타트업 12개사 출격…최고혁신상 포함 4개사 혁신상 수상",
-          "link": "https://www.venturesquare.net/1137770/",
-          "pubDate": "2026-12-16T11:58:18.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/IBK-789x395.jpg",
-          "summary": "IBK기업은행의 창업육성플랫폼 IBK창공이 CES 2027 참가기업 12개사를 선발하고 킥오프데이를 개최했다. 참가기업 가운데 모디전스비전이 공급망·물류 부문 최고혁신상을 수상했으며 업사이트, 에이드올, 플렉셀스페이스도 각 부문 혁신상을 받았다. 참가기업들은 2027년... The post IBK창공, CES 2027에 스타트업 12개사 출격…최고혁신상 포함 4개사 혁신상 수상 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "CES2027",
-            "CES혁신상",
-            "IBK기업은행",
-            "IBK창공",
-            "글로벌진출"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "KAIA, 투자자가 책으로 풀어낸 창업의 조건…COMEUP 2026 액셀러레이터 북토크 열었다",
-          "link": "https://www.venturesquare.net/1137764/",
-          "pubDate": "2026-12-16T11:52:16.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/KAIA-4-696x522.jpg",
-          "summary": "초기투자액셀러레이터협회(KAIA)가 COMEUP 2026에서 ‘스타트업 액셀러레이터 북토크’를 개최했다. 오라클벤처투자 배준학 사장과 페이스메이커스 김경락·조기환 대표가 저서를 중심으로 초기투자 현장의 경험과 고객 중심 브랜드 마케팅 전략을 공유했다. 행사에서는 민간투... The post KAIA, 투자자가 책으로 풀어낸 창업의 조건…COMEUP 2026 액셀러레이터 북토크 열었다 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "COMEUP2026",
-            "KAIA",
-            "LIPS",
-            "SIAS2027",
-            "김경락"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[Deep Tech Insight] 기술 혁신을 지속하는 힘…스타트업의 모델 기반 엔지니어링",
-          "link": "https://www.venturesquare.net/1137723/",
-          "pubDate": "2026-12-16T08:00:17.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/DEEP-TECH-INSIGHT-789x414.jpg",
-          "summary": "제품의 복잡성이 증가하면서 제한된 인력과 자원으로 기술적 불확실성을 줄여야 하는 스타트업의 엔지니어링 역량이 중요해지고 있다. 이웅재 매스웍스코리아 이사는 모델 기반 설계(MBD)와 모델 기반 시스템 엔지니어링(MBSE)을 연결한 통합 개발 방식에 주목한다. 오토메이티... The post [Deep Tech Insight] 기술 혁신을 지속하는 힘…스타트업의 모델 기반 엔지니어링 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "Special Post",
-            "스타트업 가이드",
-            "칼럼",
-            "DeepTechInsight",
-            "MBD",
-            "MBSE"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "제주창조경제혁신센터, 일·가정 양립 조직문화 인정…가족친화인증기관 선정",
-          "link": "https://www.venturesquare.net/1137650/",
-          "pubDate": "2026-12-16T06:26:54.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/JE-696x522.jpeg",
-          "summary": "제주창조경제혁신센터가 성평등가족부 가족친화인증기관에 선정돼 지난 11일 인증 현판을 받았다. 유연근무제와 육아휴직, 배우자 출산휴가 등 일·가정 양립을 지원하는 근무제도와 수평적 조직문화 운영 성과를 인정받았다. 제주센터는 구성원의 일과 삶의 균형을 지원하는 가족친화적... The post 제주창조경제혁신센터, 일·가정 양립 조직문화 인정…가족친화인증기관 선정 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "가족친화경영",
-            "가족친화인증",
-            "가족친화인증기관",
-            "근무환경",
-            "배우자출산휴가"
+            "서울경제진흥원"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:34.277Z",
+      "fetchedAt": "2026-12-16T22:03:22.790Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1081,6 +1080,23 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건 - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iMFpINmt1dEcwNHo0R1dvMzNlMVlzNUZvSFNYRUhuWVZjNkhtZHFua1gxb0F1QlQ5bTBzT2lBVHJVSUI3TW00TlVBdUdDamx4X2hNWUhuYl9xUlU3aWU4aEpB?oc=5",
+          "pubDate": "2026-12-16T06:25:06.000Z",
+          "image": null,
+          "summary": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건 CEO Economy",
+          "keywords": [
+            "지원사업",
+            "공고",
+            "12월",
+            "14~16일",
+            "정부"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
@@ -1093,23 +1109,6 @@
             "기업",
             "기술지원사업",
             "공고"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 - 경인미래신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSmV6ZWdRNzdLbUJNTGF3a1k2bDBfMTFrZHVESExONE9aX2R6cHg0NmpLRzQ1bGZLUVVBTTdVN2RMckhneDVYaWtwdC1TTGIzUFAxbzNLbW1Lcl9ib0NsdG5B?oc=5",
-          "pubDate": "2026-12-16T09:46:19.000Z",
-          "image": null,
-          "summary": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 경인미래신문",
-          "keywords": [
-            "안성시",
-            "2027년",
-            "상반기",
-            "영농부산물",
-            "안전처리"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1133,196 +1132,195 @@
           "summaryKo": null
         },
         {
-          "title": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 - CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BU3BERjRLZEp1dDZGLXUtQ3ROa252a2d5TndtLUFFbUZ6Qi1PSHlreEVPamQycHFUNm1HRGI3akJmM2hGbFItV1V6ZmppSWxoUkJqZnFzb3ZvbTEwLWhBdDRR?oc=5",
-          "pubDate": "2026-12-14T07:23:26.000Z",
+          "title": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 - 경인미래신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSmV6ZWdRNzdLbUJNTGF3a1k2bDBfMTFrZHVESExONE9aX2R6cHg0NmpLRzQ1bGZLUVVBTTdVN2RMckhneDVYaWtwdC1TTGIzUFAxbzNLbW1Lcl9ib0NsdG5B?oc=5",
+          "pubDate": "2026-12-16T09:46:19.000Z",
           "image": null,
-          "summary": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 CEO Economy",
+          "summary": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 경인미래신문",
           "keywords": [
-            "지원사업",
-            "공고",
-            "12월",
-            "11~14일",
-            "정부"
+            "안성시",
+            "2027년",
+            "상반기",
+            "영농부산물",
+            "안전처리"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "교육부, 2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내 - 미디어투데이",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHNFp0UFgtbkpIck16ZTlSbFNlcm5TX3hXMjY3SGNjQXdvaUUwcHV6Q2h1X2hwcTAzSXZ1bGZSeTF5MlBfM1FBaHhn?oc=5",
-          "pubDate": "2026-12-16T04:38:00.000Z",
+          "title": "강남구 주민센터 > 도곡2동 - 강남구청",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdVphZkNGYkV1aVh4WHhHc21rdEVpQmZQOUpqa1Vua1doclBGeTFLM0xER2Vsc3puNTVfc0JDbGZFSE5KNjA5VGNSY3Q4S3M1M3B4UjQ2Tlg3ODhNOFJ1WHNZTFAtbUF5VWRzcWtEWDlFSjhHXzcwM0pXZTdhaHh2dEFnWlRjYWd3ZHFDbmEzbk4zTDZGMHZVSlFwTkxxNVotSU92MG5CZjk4dXhrTjJnSWUtcU96QkdYS3IxOUpkWQ?oc=5",
+          "pubDate": "2026-12-15T11:59:41.000Z",
           "image": null,
-          "summary": "교육부, 2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내 미디어투데이",
+          "summary": "강남구 주민센터 > 도곡2동 강남구청",
           "keywords": [
-            "교육부",
-            "2027년",
-            "대학",
-            "인공지능(AI)",
-            "기본교육과정"
+            "강남구",
+            "주민센터",
+            "도곡2동",
+            "강남구청"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-16T13:13:34.677Z",
+      "fetchedAt": "2026-12-16T22:03:23.119Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 2,
-      "rank": 1,
-      "change": "same"
-    },
-    {
-      "key": "공격",
-      "label": "공격",
-      "count": 2,
-      "rank": 2,
-      "change": "new"
-    },
-    {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 3,
-      "change": "same"
+      "rank": 1,
+      "change": "up"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 4,
-      "change": "same"
+      "rank": 2,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 6,
-      "change": "same"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 7,
-      "change": "same"
-    },
-    {
-      "key": "2027년",
-      "label": "2027년",
-      "count": 3,
-      "rank": 8,
-      "change": "new"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "공고",
       "label": "공고",
       "count": 3,
-      "rank": 9,
-      "change": "same"
+      "rank": 6,
+      "change": "up"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 3,
+      "rank": 7,
+      "change": "up"
+    },
+    {
+      "key": "이벤트",
+      "label": "이벤트",
+      "count": 3,
+      "rank": 8,
+      "change": "new"
+    },
+    {
+      "key": "2027년",
+      "label": "2027년",
+      "count": 2,
+      "rank": 9,
+      "change": "down"
+    },
+    {
+      "key": "구글",
+      "label": "구글",
+      "count": 2,
       "rank": 10,
-      "change": "same"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 4,
-      "rank": 1,
-      "change": "same",
-      "labelKo": "AI"
-    },
-    {
       "key": "ads (deprecated)",
       "label": "Ads (DEPRECATED)",
       "count": 5,
-      "rank": 2,
-      "change": "same",
+      "rank": 1,
+      "change": "up",
       "labelKo": "광고 (더 이상 사용되지 않음)"
     },
     {
       "key": "adsense",
       "label": "AdSense",
       "count": 5,
-      "rank": 3,
-      "change": "same",
-      "labelKo": "애드 센스"
-    },
-    {
-      "key": "platforms",
-      "label": "Platforms",
-      "count": 5,
-      "rank": 4,
+      "rank": 2,
       "change": "up",
-      "labelKo": "플랫폼"
+      "labelKo": "애드 센스"
     },
     {
       "key": "startups",
       "label": "Startups",
       "count": 5,
-      "rank": 5,
-      "change": "down",
+      "rank": 3,
+      "change": "up",
       "labelKo": "스타트업"
     },
     {
       "key": "google ads",
       "label": "Google Ads",
       "count": 4,
-      "rank": 6,
-      "change": "down",
+      "rank": 4,
+      "change": "up",
       "labelKo": "다음을 따르세요"
+    },
+    {
+      "key": "platforms",
+      "label": "Platforms",
+      "count": 4,
+      "rank": 5,
+      "change": "down",
+      "labelKo": "플랫폼"
     },
     {
       "key": "fundraising",
       "label": "Fundraising",
       "count": 3,
-      "rank": 7,
-      "change": "same",
+      "rank": 6,
+      "change": "up",
       "labelKo": "모금 활동"
+    },
+    {
+      "key": "youtube",
+      "label": "YouTube",
+      "count": 3,
+      "rank": 7,
+      "change": "up",
+      "labelKo": "유튜브"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
+      "rank": 8,
+      "change": "down",
+      "labelKo": "AI"
     },
     {
       "key": "how",
       "label": "How",
       "count": 2,
-      "rank": 8,
-      "change": "new",
+      "rank": 9,
+      "change": "down",
       "labelKo": "방법"
     },
     {
       "key": "monetary policy",
       "label": "Monetary Policy",
       "count": 2,
-      "rank": 9,
+      "rank": 10,
       "change": "down",
       "labelKo": "통화정책"
-    },
-    {
-      "key": "youtube",
-      "label": "YouTube",
-      "count": 2,
-      "rank": 10,
-      "change": "new",
-      "labelKo": "유튜브"
     }
   ]
 }
