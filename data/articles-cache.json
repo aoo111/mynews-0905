@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T12:25:21.580Z",
+  "collectedAt": "2026-12-17T18:50:16.439Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:04.865Z",
+      "fetchedAt": "2026-12-17T18:50:02.139Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -114,6 +114,32 @@
       "category": "증권·기업정보",
       "subcategory": "중앙은행",
       "items": [
+        {
+          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "pubDate": "2026-12-17T16:00:00.000Z",
+          "image": null,
+          "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "keywords": [
+            "Enforcement Actions"
+          ],
+          "isForeign": true,
+          "titleKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전직 직원에게 집행 조치 발령",
+          "summaryKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전 직원에게 집행 조치 발령"
+        },
+        {
+          "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+          "pubDate": "2026-12-17T16:00:00.000Z",
+          "image": null,
+          "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "keywords": [
+            "Enforcement Actions"
+          ],
+          "isForeign": true,
+          "titleKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표",
+          "summaryKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표"
+        },
         {
           "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
           "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
@@ -152,35 +178,9 @@
           "isForeign": true,
           "titleKo": "연방준비제도이사회(FOMC) 성명 발표",
           "summaryKo": "연방준비제도이사회(FOMC) 성명 발표"
-        },
-        {
-          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-          "pubDate": "2026-12-09T19:00:00.000Z",
-          "image": null,
-          "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-          "keywords": [
-            "Monetary Policy"
-          ],
-          "isForeign": true,
-          "titleKo": "연방준비제도이사회(FRB)와 연방공개시장위원회(FOMC)가 12월 8~9일 FOMC 회의에서 경제 전망을 발표합니다.",
-          "summaryKo": "연방준비제도이사회(FRB)와 연방공개시장위원회(FOMC)가 12월 8~9일 FOMC 회의에서 경제 전망을 발표합니다."
-        },
-        {
-          "title": "Federal Reserve Board announces approval of application by First Bancorp",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-          "pubDate": "2026-12-04T21:30:00.000Z",
-          "image": null,
-          "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-          "keywords": [
-            "Orders on Banking Applications"
-          ],
-          "isForeign": true,
-          "titleKo": "연방준비제도이사회, First Bancorp의 신청 승인 발표",
-          "summaryKo": "연방준비제도이사회, First Bancorp의 신청 승인 발표"
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:04.921Z",
+      "fetchedAt": "2026-12-17T18:50:06.682Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:06.212Z",
+      "fetchedAt": "2026-12-17T18:50:07.855Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,19 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "Global post-election report",
+          "link": "https://openai.com/index/global-post-election-report",
+          "pubDate": "2026-12-17T17:00:00.000Z",
+          "image": null,
+          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+          "keywords": [
+            "Global Affairs"
+          ],
+          "isForeign": true,
+          "titleKo": "글로벌 선거 후 보고서",
+          "summaryKo": "OpenAI는 2026년에 ChatGPT가 유권자들이 신뢰할 수 있는 정보를 찾는 데 어떻게 도움이 되었는지 살펴봅니다. 이 보고서는 AI 오용을 방지하고 선거 시스템을 보호하기 위한 노력을 다룹니다."
+        },
         {
           "title": "PerfectTed is making AI everyone’s advantage",
           "link": "https://openai.com/business/customer-stories/perfectted",
@@ -345,22 +358,9 @@
           "isForeign": true,
           "titleKo": "판단 거품",
           "summaryKo": "헤만스 아시르바탐(Hemanth Asirvatham)과 엘리엇 모크스키(Elliott Mokski)가 초지능 AI를 사용하는 경우에도 조언을 따르는 데 드는 비용이 인간의 판단에 여지를 남기는 이유를 살펴봅니다."
-        },
-        {
-          "title": "Dynamic Weird Machine Programming",
-          "link": "https://openai.com/index/dynamic-weird-machine-programming",
-          "pubDate": "2026-12-15T18:00:00.000Z",
-          "image": null,
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-          "keywords": [
-            "Research"
-          ],
-          "isForeign": true,
-          "titleKo": "동적 위어드 머신 프로그래밍",
-          "summaryKo": "OpenAI는 GPT-6 Cyber와 동적 위어드 머신(Weird Machine) 프로그래밍을 사용하여 NGINX HTTP/2 취약점을 평가했습니다. 일부 취약점은 이전에 생각했던 것보다 더 확실하게 공격 대상이 될 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:09.010Z",
+      "fetchedAt": "2026-12-17T18:50:09.795Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -369,92 +369,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Show GN: 갈비스 - 결제 버튼 앞에서 멈추는 AI 에이전트",
-          "link": "https://news.hada.io/topic?id=39163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-17T09:32:04.000Z",
+          "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+          "link": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T17:38:55.000Z",
           "image": null,
-          "summary": "AI 에이전트 실사용 후기에서 제일 많이 보이는 불만이 「시키지 않은 걸 했다」였습니다. 그래서 갈비스는 「어디서 멈추나」부터 정하고 만들었습니다. [멈추는 선] 결제·예매·전송처럼 되돌리기 어려운 건 무조건 묻고, 금액이 바뀌면 다시 묻습니다 그 직전까지는 끝까지 갑니다. 최저가는 쿠폰·배송비 넣은 실결제가 비교 → 장바구니까지, 기차표·숙소는 결제 화면 직전까지 [그런데 이것만으론 아무도 매일 안 열더라고요] 그래서 매일 열 이유를 붙였습니다. 요즘 뜨는 거·이번 주말 뭐 하지를 먼저 물어다 줌 친구를 맺으면 내 …",
+          "summary": "X.Org X 서버 26.1.0이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨 macOS용 XQuartz에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨 Rootless 모드의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함 보안 정책을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음 Xorg 서버의 일부 버그 수정에 새 API가 필요해 li …",
           "keywords": [
-            "Show",
-            "GN:",
-            "갈비스",
-            "결제",
-            "버튼"
+            "Xorg",
+            "Server",
+            "26",
+            "5년",
+            "만의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
-          "link": "https://news.hada.io/topic?id=39160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-17T08:29:01.000Z",
+          "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+          "link": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T17:35:55.000Z",
           "image": null,
-          "summary": "A Tiny Cup은 펠트로 만든 가상 카페에서 드립 커피를 내리고 주고받는 웹 서비스입니다. https://atinycup.app 에 접속해 테이블을 열면 바리스타가 되고, 열린 테이블에 앉으면 손님이 됩니다. 로그인이나 설치는 필요 없습니다. 손님이 메뉴판에서 원두를 고르면, 바리스타가 필터를 놓고 원두를 담고 물을 부어 커피를 내립니다. 내린 커피는 잔에 나누어 손님에게 건넵니다. 테이블을 열고 공유하기 버튼으로 초대장을 보내면, 받는 사람은 설치나 가입 없이 바로 참여할 수 있습니다. 테이블 하나에는 바리스타 한 명과 손님 두 명까지 앉을 수 있고, 초대한 손님만 들어오는 비공개 테이블도 열 수 있습니다. 만든 이유 …",
+          "summary": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐 무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버에 가입해야 하는 일에 지친 탓이 큰 듯함 주제별 포럼과 IRC 채널은 대체로 로그인 없이도 내용을 볼 수 있었고, 소셜 미디어 피드를 직접 가꾸는 것보다 관심사가 같은 사람을 찾기 쉬웠음 검색엔진이 포럼 게시물을 색인할 수 있어 포럼이 남아 있다면 10년이나 15년 뒤 같은 문제를 겪는 사람에게도 도움이 됨 지 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "Tiny",
-            "Cup",
-            "로그인"
+            "xkcd의",
+            "Internet",
+            "Friends",
+            "읽고",
+            "생각"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: AI를 활용해 1인 개발로 만든 iOS 게임 &#039;워딩&#039;을 소개합니다. 지난 12월 15일 출시했습니다.",
-          "link": "https://news.hada.io/topic?id=39159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-17T08:03:37.000Z",
+          "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+          "link": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T16:40:13.000Z",
           "image": null,
-          "summary": "규칙은 한 줄입니다. 보드에 놓인 상대 단어를 향해 뜻이 가까운 단어를 입력해 쏘면, 그 단어를 내 것으로 뺏어옵니다. 예를 들어 상대의 '얼음' 옆에 '빙하'를 치면 얼음과 눈까지 한 번에 넘어오는 식이라, 9대5로 지고 있다가 마지막 한 수로 판이 뒤집히기도 합니다. 꼬맨틀처럼 임베딩으로 의미 유사도를 재는 방식을 1대1 대전으로 만들면 어떨까 해서 시작했습니다. 만들면서 제일 오래 걸린 건 판정의 납득 가능성이었습니다. 임베딩 계산으로는 가까운데 사람 직관으로는 먼 단어가 있고, '눈'처럼 뜻이 여러 개인 단어는 …",
+          "summary": "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune으로 전환해 브라우저에서도 같은 앱을 사용할 수 있음 OpenCode 측 측정 결과 속도는 최대 100배 빨라졌으며, Windows 작업 관리자에 표시된 메모리 사용량은 CPU 측 최저 40MB, GPU 측 최저 90MB임 앱 시작 시 Chromium을 실행하지 않으며 설치 파일은 최대 40% 작아졌지만, 내장 브라우저를 활성화하면 약 134~186MB의 브라우저 엔진을 별도로 다운로드함 GUI 플러그인 런타임이 Psychoscript로 바뀌어 별도 빌드 없이 JavaScript로 개발할 수 있 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "AI를",
-            "활용해",
-            "1인"
+            "OpenCode",
+            "Electron에서",
+            "Rust",
+            "네이티브",
+            "앱으로"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
-          "link": "https://news.hada.io/topic?id=39157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-17T06:17:23.000Z",
+          "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+          "link": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T16:37:13.000Z",
           "image": null,
-          "summary": "리치 서튼의 ‘쓰라린 교훈’은 인간이 설계한 정교한 알고리즘보다 더 많은 연산량을 활용하는 범용적 접근법이 결국 승리한다는 것 저자는 이를 확장하여 머신러닝의 중요도를 올바른 과제 선택 > 데이터 > 연산량 > 알고리즘 순으로 제시하며, 과제가 잘못 설정되면 아무리 성공적으로 학습하더라도 모델은 쓸모없을 수 있다고 주장 InstructGPT 개발 과정에서 GPT-3보다 100배 이상 작은 모델도 올바른 과제와 데이터, 단순한 알고리즘, 적은 연산량만으로 GPT-3의 지시 수행 성능을 압도했음 올바른 과제를 선택하려면 머신러닝의 영 …",
+          "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정이 갑자기 비활성화돼 해결 방법을 찾고 있음 SMS 인증이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함 Google One에 전화로 문의하고 BBB에 민원도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음 OAuth로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음 Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정과 이런 문제가 연관되는지 궁금함 계정 …",
           "keywords": [
-            "가장",
-            "쓰라린",
-            "교훈",
-            "(The",
-            "Bitterest"
+            "Ask",
+            "HN:",
+            "Google이",
+            "저희",
+            "회사의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
-          "link": "https://news.hada.io/topic?id=39156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-17T04:48:34.000Z",
+          "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
+          "link": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T15:33:43.000Z",
           "image": null,
-          "summary": "원버튼 드리프트 레이싱 게임을 직접 만들었습니다. 누르고 있으면 차가 돌고, 떼면 직진하는 게 조작 전부이고, 한 판에 10초 정도 걸립니다. 가입이나 설치 없이 PC·모바일 브라우저에서 바로 해보실 수 있습니다. 한 판 끝나고 '도전장 보내기'를 누르면 링크가 하나 만들어지고, 받은 사람은 같은 트랙에서 보낸 사람의 주행을 고스트로 보면서 겨룹니다. 받은 사람이 기록 깨고 다시 보내면 링크에 데이터가 계속 붙어서, 단톡방 안에서 10명까지 순위표가 만들어집니다. 서버나 계정 없이 링크 하나로만 돌아갑니다. 친구한테 기록 자랑을 링크로 하고 싶었는데 서버까지 붙이기는 귀찮아서 그냥 링크 안에 기록을 다 박아 넣었습니다. 정확히는 기록 시간 대신 '몇 번째 프레임에 눌렀다 뗐는지'만 들어가고, 링크를 연 사람이 그 입력으로 시뮬레이션을 다시 돌려서 시간을 계산하는 방식입니다. 그게 그대로 고스트가 되고요. 그래서 URL 숫자만 살짝 바꿔서 주작하는 건 안 됩니다. (물론 매크로 짜서 ",
+          "summary": "캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음 공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업자는 명령 사실을 이용자에게 알릴 수 없음 정부는 범죄 혐의 여부와 관계없이 사업자에게 모든 이용자의 위치와 통신 내역 등 메타데이터를 최대 6개월간 보관하도록 강제할 수 있음 사업자가 서비스 보안을 위협하는 명령에 이의를 제기하기는 쉬워졌으나 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "드리프트",
-            "도전장",
-            "링크"
+            "캐나다",
+            "22",
+            "법안",
+            "통과는",
+            "세대에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:09.537Z",
+      "fetchedAt": "2026-12-17T18:50:10.564Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -551,7 +551,7 @@
           "summaryKo": "12월 초에 연간 요약을 공유한 YouTube는 TV 화면에서의 성과를 분석하기 위해 심층 분석을 진행하고 있습니다. YouTube 임원인 커트 윌름스(Kurt Wilms)와 스티브 맥렌던(Steve McLendon)이 작성한 블로그 게시물에서는 2026년 한 해 동안 TV에서 인기를 얻은 트렌드에 대해 논의합니다. YouTube는 다른 스트리밍 플랫폼과 마찬가지로 라이브 이벤트에서 많은 TV 시청자를 확보합니다. […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:09.684Z",
+      "fetchedAt": "2026-12-17T18:50:10.737Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -625,7 +625,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:09.822Z",
+      "fetchedAt": "2026-12-17T18:50:10.880Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -706,7 +706,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:09.862Z",
+      "fetchedAt": "2026-12-17T18:50:10.957Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -805,7 +805,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:14.818Z",
+      "fetchedAt": "2026-12-17T18:50:13.089Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -897,7 +897,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:15.136Z",
+      "fetchedAt": "2026-12-17T18:50:13.291Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -985,7 +985,7 @@
           "summaryKo": "2024년에 설립된 Goodfire는 OpenAI가 개발하는 강력한 모델을 더 잘 이해(및 제어)하기 위해 최근 영입한 소수의 기업 중 하나입니다."
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:17.732Z",
+      "fetchedAt": "2026-12-17T18:50:13.365Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1084,7 +1084,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:20.388Z",
+      "fetchedAt": "2026-12-17T18:50:14.405Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1092,23 +1092,6 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
-        {
-          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
-          "pubDate": "2026-12-17T07:54:55.000Z",
-          "image": null,
-          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
-          "keywords": [
-            "27년",
-            "스마트공장",
-            "구축지원사업",
-            "참여기업",
-            "모집"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
         {
           "title": "2026 고성문화예술지원사업 공고 > 통합공지 - 고성문화재단",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWGlMWE50NDFRRFF2Zkp5QVJVZGk5SzNlLUtMNDM3Rmlnekk4dEhsaTQwY0NhamthUjR6NjM4bUFFTUl6TFpwXzA1cWptSzcxNmtn?oc=5",
@@ -1144,23 +1127,6 @@
           "summaryKo": null
         },
         {
-          "title": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 - CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BU3BERjRLZEp1dDZGLXUtQ3ROa252a2d5TndtLUFFbUZ6Qi1PSHlreEVPamQycHFUNm1HRGI3akJmM2hGbFItV1V6ZmppSWxoUkJqZnFzb3ZvbTEwLWhBdDRR?oc=5",
-          "pubDate": "2026-12-14T07:23:26.000Z",
-          "image": null,
-          "summary": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 CEO Economy",
-          "keywords": [
-            "지원사업",
-            "공고",
-            "12월",
-            "11~14일",
-            "정부"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
           "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
           "pubDate": "2026-12-16T04:50:00.000Z",
@@ -1176,9 +1142,42 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
+        },
+        {
+          "title": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건 - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iMFpINmt1dEcwNHo0R1dvMzNlMVlzNUZvSFNYRUhuWVZjNkhtZHFua1gxb0F1QlQ5bTBzT2lBVHJVSUI3TW00TlVBdUdDamx4X2hNWUhuYl9xUlU3aWU4aEpB?oc=5",
+          "pubDate": "2026-12-16T06:25:06.000Z",
+          "image": null,
+          "summary": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건 CEO Economy",
+          "keywords": [
+            "지원사업",
+            "공고",
+            "12월",
+            "14~16일",
+            "정부"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "강남구 주민센터 > 도곡2동 - 강남구청",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdVphZkNGYkV1aVh4WHhHc21rdEVpQmZQOUpqa1Vua1doclBGeTFLM0xER2Vsc3puNTVfc0JDbGZFSE5KNjA5VGNSY3Q4S3M1M3B4UjQ2Tlg3ODhNOFJ1WHNZTFAtbUF5VWRzcWtEWDlFSjhHXzcwM0pXZTdhaHh2dEFnWlRjYWd3ZHFDbmEzbk4zTDZGMHZVSlFwTkxxNVotSU92MG5CZjk4dXhrTjJnSWUtcU96QkdYS3IxOUpkWQ?oc=5",
+          "pubDate": "2026-12-15T11:59:41.000Z",
+          "image": null,
+          "summary": "강남구 주민센터 > 도곡2동 강남구청",
+          "keywords": [
+            "강남구",
+            "주민센터",
+            "도곡2동",
+            "강남구청"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-17T12:25:20.893Z",
+      "fetchedAt": "2026-12-17T18:50:14.925Z",
       "error": null
     }
   },
@@ -1188,67 +1187,67 @@
       "label": "경제",
       "count": 5,
       "rank": 1,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 2,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 5,
       "rank": 5,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 6,
-      "change": "up"
-    },
-    {
-      "key": "gn:",
-      "label": "GN:",
-      "count": 4,
-      "rank": 7,
-      "change": "new"
-    },
-    {
-      "key": "show",
-      "label": "Show",
-      "count": 4,
-      "rank": 8,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "공고",
       "label": "공고",
       "count": 3,
-      "rank": 9,
+      "rank": 7,
       "change": "up"
     },
     {
       "key": "모델",
       "label": "모델",
+      "count": 2,
+      "rank": 8,
+      "change": "up"
+    },
+    {
+      "key": "생성",
+      "label": "생성",
+      "count": 2,
+      "rank": 9,
+      "change": "new"
+    },
+    {
+      "key": "실시간",
+      "label": "실시간",
       "count": 2,
       "rank": 10,
       "change": "new"
@@ -1260,7 +1259,7 @@
       "label": "AI",
       "count": 3,
       "rank": 1,
-      "change": "up",
+      "change": "same",
       "labelKo": "AI"
     },
     {
@@ -1268,7 +1267,7 @@
       "label": "Ads (DEPRECATED)",
       "count": 5,
       "rank": 2,
-      "change": "down",
+      "change": "same",
       "labelKo": "광고 (더 이상 사용되지 않음)"
     },
     {
@@ -1276,7 +1275,7 @@
       "label": "AdSense",
       "count": 5,
       "rank": 3,
-      "change": "down",
+      "change": "same",
       "labelKo": "애드 센스"
     },
     {
@@ -1284,7 +1283,7 @@
       "label": "Startups",
       "count": 5,
       "rank": 4,
-      "change": "down",
+      "change": "same",
       "labelKo": "스타트업"
     },
     {
@@ -1292,14 +1291,22 @@
       "label": "Google Ads",
       "count": 4,
       "rank": 5,
-      "change": "down",
+      "change": "same",
       "labelKo": "다음을 따르세요"
+    },
+    {
+      "key": "enforcement actions",
+      "label": "Enforcement Actions",
+      "count": 3,
+      "rank": 6,
+      "change": "new",
+      "labelKo": "시정 조치"
     },
     {
       "key": "fundraising",
       "label": "Fundraising",
       "count": 2,
-      "rank": 6,
+      "rank": 7,
       "change": "down",
       "labelKo": "모금 활동"
     },
@@ -1307,33 +1314,25 @@
       "key": "how",
       "label": "How",
       "count": 2,
-      "rank": 7,
-      "change": "same",
+      "rank": 8,
+      "change": "down",
       "labelKo": "방법"
     },
     {
       "key": "industry",
       "label": "Industry",
       "count": 2,
-      "rank": 8,
-      "change": "same",
+      "rank": 9,
+      "change": "down",
       "labelKo": "업계"
     },
     {
       "key": "is",
       "label": "is",
       "count": 2,
-      "rank": 9,
-      "change": "new",
-      "labelKo": "  "
-    },
-    {
-      "key": "monetary policy",
-      "label": "Monetary Policy",
-      "count": 2,
       "rank": 10,
       "change": "down",
-      "labelKo": "통화정책"
+      "labelKo": "  "
     }
   ]
 }
