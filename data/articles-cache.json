@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T17:25:15.910Z",
+  "collectedAt": "2026-12-18T21:37:38.402Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
+          "link": "https://www.mk.co.kr/news/economy/12238243",
+          "pubDate": "2026-12-18T21:30:08.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/19/rcv.YNA.20261218.PYH2026121802790001300_R.jpg",
+          "summary": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 ..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“갑자기 통장에 49만원 들어왔어요”…110만가구 받았다는 ‘이 지원금’",
+          "link": "https://www.mk.co.kr/news/economy/12238079",
+          "pubDate": "2026-12-18T10:49:01.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.61071289d3af4ae6b8c2525a318d957e_R.png",
+          "summary": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다. 근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다. 근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "나랏빚 1년새 156조 급증…부채비율도 53% ‘역대 최고’",
           "link": "https://www.mk.co.kr/news/economy/12238065",
           "pubDate": "2026-12-18T09:32:33.000Z",
@@ -70,34 +96,8 @@
           "title": "반도체벨트 소비 훈풍 … 서울보다 2배 뛰어",
           "link": "https://www.mk.co.kr/news/economy/12238049",
           "pubDate": "2026-12-18T08:57:02.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/19/20261219_01110101000003_S00.jpg",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/19/20261219_01160101000003_S00.jpg",
           "summary": "반도체 호황이 전국 소비지도를 바꾸고 있다. 반도체 생산라인이 들어선 지역의 올 3분기 소비 증가율이 전국 평균은 물론 서울·수도권을 크게 웃돌았다. 수억 원대 성과급을 받게 될 ..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "달라지는 물가지수 품목 … AI구독료·마라탕 넣는다",
-          "link": "https://www.mk.co.kr/news/economy/12238044",
-          "pubDate": "2026-12-18T08:54:21.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/19/20261219_01110108000010_S00.jpg",
-          "summary": "올해 챗GPT 등 인공지능(AI) 구독료와 스마트워치, 밀키트 등이 소비자물가지수 조사 대상에 새롭게 포함된다. 달라진 국민 지출 성향을 반영해 전월세 가중치도 확대돼 집세가 전체..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[금융 라운지] AI비서 전화 폭증에 … 은행들 AI상담원 앉힌다",
-          "link": "https://www.mk.co.kr/news/economy/12238042",
-          "pubDate": "2026-12-18T08:54:20.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/19/20261219_01160108000002_M00.jpg",
-          "summary": "은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권도 대응책 마련에 나섰다. 금융당국이 최근 은행권을 대상으로 실태조사에 착수한 가운데 은행들은 AI 비서..",
           "keywords": [
             "경제"
           ],
@@ -106,8 +106,8 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:29.873Z",
-      "error": "fetch failed"
+      "fetchedAt": "2026-12-18T21:37:15.528Z",
+      "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
       "name": "미 연준 보도자료 RSS",
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T17:24:58.300Z",
+      "fetchedAt": "2026-12-18T21:37:15.605Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -188,6 +188,23 @@
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "pubDate": "2026-12-19T06:07:52.000Z",
+          "image": null,
+          "summary": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 블로그를 통해 대규모 업무 처리와 코딩, AI 에이전트 실행에 특화한 최신 모델 '제미나이 헬륨(Gemini Helium)'을 출시했다고 밝혔다.지난달 출시한 경량 모델 '제미나이 4 하이드로젠'을 불과 한 달여 만에 대",
+          "keywords": [
+            "구글",
+            "제미나이",
+            "헬륨",
+            "출시",
+            "오퍼스"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218593",
@@ -223,7 +240,7 @@
           "summaryKo": null
         },
         {
-          "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
+          "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218603",
           "pubDate": "2026-12-18T16:38:31.000Z",
           "image": null,
@@ -255,26 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218614",
-          "pubDate": "2026-12-18T16:22:43.000Z",
-          "image": null,
-          "summary": "오픈AI의 첫 AI 하드웨어 기기 출시가 당초 내년 2월에서 빨라야 3~4월로 늦춰진 것으로 알려졌다. 개인용으로 기획한 제품에 기업 고객을 위한 기능도 추가하기로 했다.디 인포메이션은 17일(현지시간) 소식통을 인용, 오픈AI가 당초 내년 2월로 예정했던 첫 하드웨어 기기 출시를 빨라야 3~4월로 늦췄다고 전했다.오픈AI는 한때 올해 안에 제품을 공개하는 방안까지 검토했다. 정확한 출시 지연 이유는 알려지지 않았으나, 소식통 중 한명은 공급망 문제를 꼽았다.이에 샘 알트먼 CEO와 그렉 브록먼 사장은 소비자 반응을 하루빨리 확인하",
-          "keywords": [
-            "오픈AI",
-            "AI",
-            "스피커",
-            "출시",
-            "내년"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:24:59.093Z",
+      "fetchedAt": "2026-12-18T21:37:16.894Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,19 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "pubDate": "2026-12-18T11:30:00.000Z",
+          "image": null,
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "keywords": [
+            "Research"
+          ],
+          "isForeign": true,
+          "titleKo": "정보 파악 유지: 에이전트 매개형 AI 연구에 대한 인간의 감독 측정",
+          "summaryKo": "OpenAI는 AI 연구에서 인간의 감독을 측정하고, 실험을 설계할 때 Codex가 내리는 결정과 연구원이 이를 식별할 수 있는 빈도를 추적합니다."
+        },
         {
           "title": "How we built Intelligent UI in ChatGPT",
           "link": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -333,26 +346,9 @@
           "isForeign": true,
           "titleKo": "글로벌 선거 후 보고서",
           "summaryKo": "OpenAI는 2026년에 ChatGPT가 유권자들이 신뢰할 수 있는 정보를 찾는 데 어떻게 도움이 되었는지 살펴봅니다. 이 보고서는 AI 오용을 방지하고 선거 시스템을 보호하기 위한 노력을 다룹니다."
-        },
-        {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "link": "https://openai.com/business/customer-stories/perfectted",
-          "pubDate": "2026-12-17T00:00:00.000Z",
-          "image": null,
-          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-          "keywords": [
-            "PerfectTed",
-            "is",
-            "making",
-            "AI",
-            "everyone"
-          ],
-          "isForeign": true,
-          "titleKo": "PerfectTed는 AI를 모두에게 유용한 것으로 만들고 있습니다.",
-          "summaryKo": "PerfectTed가 ChatGPT, Codex 및 OpenAI API를 사용하여 창의성을 발휘하고, 워크플로를 자동화하고, 팀이 글로벌 말차 브랜드를 확장할 수 있도록 지원하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:05.949Z",
+      "fetchedAt": "2026-12-18T21:37:19.821Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,89 +357,91 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Bun의 AOT 컴파일러는 어떻게 작동하는가",
-          "link": "https://news.hada.io/topic?id=39240&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T17:16:28.000Z",
+          "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+          "link": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T19:45:52.000Z",
           "image": null,
-          "summary": "실험적 기능인 bun compile 은 npm 패키지를 포함한 TypeScript/JavaScript 프로그램 전체를 기계어로 컴파일하고, JIT를 제외한 JavaScriptCore 기반 Bun 런타임과 함께 실행 파일로 만듦 실행 프로파일 없이 프로그램 전체의 타입을 분석하며, TypeScript 타입 선언은 검사를 생략할 근거가 아니라 최적화에 어떤 타입을 가정할지 결정하는 데만 사용함 실행 중 타입 검사가 실패하면 인터프리터로 돌아가는 대신 미리 컴파일한 대체 코드로 분기하며, 루프에서는 조건에 따라 현재 반복을 처음부터 다시 실행함 객체 필드와 함수 인자 …",
+          "summary": "meet.hn이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음 AI 붐으로 아이디어가 그 어느 때보다 중요해졌고, 좋은 아이디어를 찾으려면 다른 사람과 교류하며 받는 자극이 핵심이라고 봄 새롭고 흥미로운 사람들을 만나는 것도 그 과정의 일부이며, HN에 /meet이 없다는 이유만으로 세상이 많은 기회를 놓치고 있다고 생각함 Zapier 공동 창업자들은 meet.hn과 비슷한 웹사이트를 통해 서로 만났다 …",
           "keywords": [
-            "Bun의",
-            "AOT",
-            "컴파일러는",
-            "어떻게",
-            "작동하는가"
+            "Ask",
+            "HN:",
+            "HN에도",
+            "자체",
+            "/meet"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "타원곡선 암호",
-          "link": "https://news.hada.io/topic?id=39239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T17:11:01.000Z",
+          "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+          "link": "https://news.hada.io/topic?id=39255&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T19:42:52.000Z",
           "image": null,
-          "summary": "타원곡선 암호를 이용하면 두 사람이 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 동일한 공유 비밀을 생성할 수 있음 X25519의 보안은 타원곡선 위의 점에 큰 수를 곱하는 연산은 빠르지만, 결과에서 원래 수를 역산하기는 극도로 어렵다는 데 기반함 키 교환만으로는 상대방의 신원을 확인할 수 없어 Ed25519 같은 전자서명으로 메시지의 발신자를 검증해야 함 공유 비밀을 생성하고 상대방의 신원을 확인한 뒤에는 처리 효율이 높은 AES 같은 대칭키 암호로 통신을 이어감 AI 기업들이 일부 암호 체계가 예상보다 취약하다는 발 …",
+          "summary": "호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함 포렌식 조사 완료를 선언한 지 3주 뒤 공격자가 이용했을 수 있는 추가 접근 경로를 발견했다고 알렸지만, 공개 사고 페이지는 여전히 [Resolved] 상태임 해당 고객의 Object Storage 접근 키는 침입이 시작된 무렵부터 작동하지 않아 35일 연속 백업에 실패했으며, 침입과의 연관성은 확인되지 않음 관리 화면에는 기존 버킷 6개가 보이지 않는데도 고객 지원 챗봇 ContaBro는 증상이 다른 …",
           "keywords": [
-            "타원곡선",
-            "암호"
+            "Contabo가",
+            "털렸다",
+            "피해가",
+            "얼마나",
+            "크냐고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "컴파일러 오류 메시지의 두 독자, 코딩 에이전트와 리뷰어",
-          "link": "https://news.hada.io/topic?id=39238&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T17:08:32.000Z",
+          "title": "Anna&#039;s Archive 토렌트 스웜 상태 진단 및 분류",
+          "link": "https://news.hada.io/topic?id=39254&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T19:39:52.000Z",
           "image": null,
-          "summary": "코딩 에이전트에는 오류를 고칠 정보가, 패치를 검토하는 리뷰어에게는 왜 수정이 필요했는지 확인할 근거가 필요함 Axiom이 한 줄에 하나씩 출력하는 JSON 진단 기록으로 에이전트는 오류를 고치고 리뷰어는 어떤 검사에 실패했는지 확인할 수 있음 루프 조건만으로 인덱스가 범위 안에 있음을 증명할 수 있다면, 항목을 읽을 때 중복 범위 검사를 생략할 수 있음 범위를 벗어난 접근을 막으려고 루프를 한 항목 일찍 끝내면, 읽기는 안전해져도 모든 항목을 방문한다는 요구사항을 어길 수 있음 증명과 함께 작은 테스트 입력을 남겨 두 …",
+          "summary": "ATor는 Anna's Archive의 토렌트별 스웜 상태와 조각(fragments) 수를 한눈에 확인할 수 있는 대시보드임 목록에 나온 토렌트 300개 모두 상태가 dead로 표시됨 잡지 컬렉션(aa_magazines)은 111개 토렌트로 구성되며, 토렌트별 조각 수는 2~22개임 Academia.edu 컬렉션(academia_edu)은 189개 토렌트로 구성되며, 토렌트별 조각 수는 1~25개임 각 .torrent 파일명에는 컬렉션 식별자와 초 단위 UTC 타임스탬프가 포함됨 토렌트 스웜 상태 ATor는 토렌트별 스웜 상태와 조각 수, 수치 변동 내역을 컬렉션 이름, 파일명과 함께 표시함 두 …",
           "keywords": [
-            "컴파일러",
-            "오류",
-            "메시지의",
-            "독자",
-            "코딩"
+            "Anna&#039;s",
+            "Archive",
+            "토렌트",
+            "스웜",
+            "상태"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "젤다의 전설 시간의 오카리나로 살펴보는 퍼징",
-          "link": "https://news.hada.io/topic?id=39237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T17:07:30.000Z",
+          "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+          "link": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T18:50:44.000Z",
           "image": null,
-          "summary": "피드백과 분기를 활용한 퍼즈 테스트는 특정 순서로 입력해야 도달할 수 있어 무작위 탐색만으로는 찾기 어려운 동작을 체계적으로 탐색함 젤다의 퍼즐을 변형한 실험에서 퍼저는 게임 규칙을 모른 채 “이 게임은 이길 수 없다”라는 속성을 반박하는 입력 순서를 찾음 새 방에 도달할 때마다 입력 순서를 저장하고, 방문 횟수가 가장 적은 방까지 입력을 재생한 뒤 무작위 탐색을 이어감 2,000개 난수 시드로 실험한 결과, 승리까지 필요한 게임 수가 평균 19,395회에서 112회로 줄었고, 입력 재생 비용을 포함한 총 타격 횟수도 약 99 …",
+          "summary": "GPT-Live-1.2는 사용자의 말을 듣고 응답하는 동시에 카메라 영상이나 공유 중인 휴대폰 화면을 실시간으로 처리할 수 있음 화면과 주변 상황의 변화를 파악해 사용자가 요청하기 전에도 단계별 안내와 피드백을 제공하며, 기기 문제 해결이나 실시간 번역 등에 활용할 수 있음 Plus, Pro, Business, Enterprise 사용자의 ChatGPT와 Codex 기본 음성 모델로 제공되며, iOS와 Android용 ChatGPT에서 실시간 비디오와 화면 공유를 지원함 개발자는 OpenAI API로 사용자의 작업을 실시간으로 파악하는 시청각 에이전트를 구축하고, speech_e …",
           "keywords": [
-            "젤다의",
-            "전설",
-            "시간의",
-            "오카리나로",
-            "살펴보는"
+            "전이중",
+            "비디오를",
+            "지원하는",
+            "GPT",
+            "Live"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
-          "link": "https://news.hada.io/topic?id=39234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T16:01:09.000Z",
+          "title": "Anna’s Archive 폐쇄의 아이러니",
+          "link": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T18:47:44.000Z",
           "image": null,
-          "summary": "터미널을 벗어나지 않고 웹, Gemini, Gopher를 탐색하고 오프라인에서도 콘텐츠를 읽을 수 있음 오프라인 브라우징을 위한 기본 동기화와 커맨드라인 동기화를 지원함 북마크를 여러 목록과 아카이브로 관리하고, 목록을 동결해 콘텐츠 업데이트를 막을 수 있음 RSS 피드, 블로그, 젬로그(gemlog) 구독을 관리할 수 있음 내장 도구인 netcache, ansicat, openk는 다른 프로젝트에서도 각각 독립적으로 사용할 수 있음 온라인 및 오프라인 브라우징 터미널에서 웹, Gemini, Gopher를 탐색할 수 있으며 온라인과 오프라인 사용을 모두 지원 …",
+          "summary": "Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음 학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음 Meta는 Llama 학습을 위해 Anna’s Archive에서만 81TB가 넘는 자료를 내려받았으며, 법원은 해당 소송에서 원고 측 논거의 한계를 들어 공정 이용을 인정함 Anthropic은 LibGen 자료 이용과 관련해 15억 달러에 합의했지만, 해당 데이터로 학습한 모델은 여 …",
           "keywords": [
-            "Offpunk",
-            "오프라인",
-            "우선",
-            "커맨드라인",
-            "브라우저"
+            "Anna",
+            "Archive",
+            "폐쇄의",
+            "아이러니"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:06.969Z",
+      "fetchedAt": "2026-12-18T21:37:20.737Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -451,6 +449,22 @@
       "category": "유튜브·크리에이터",
       "subcategory": "크리에이터 경제",
       "items": [
+        {
+          "title": "Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world",
+          "link": "https://www.tubefilter.com/2026/12/18/nathan-fielder-chipotle-you-can-see-everything-gift-card/",
+          "pubDate": "2026-12-18T19:52:29.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/chipotle-you-can-see-everything.jpg",
+          "summary": "He graduated from one of Canada’s top business schools with really good grades. He delivered one of the year’s top films. Now, Nathan Fielder is helping Chipotle put together an unconventional holiday campaign. The fast-casual Tex-Mex chain is launching “You Can See Every Gift Card,” a campaign inspired by Fielder’s innovative documentary feature You Can See Everything. This time, however, […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Brands & Marketing",
+            "Chipotle",
+            "Nathan Fielder",
+            "you can see everything"
+          ],
+          "isForeign": true,
+          "titleKo": "나탄이 선보이는 부리토: 'You Can See Everything'의 스타가 치폴레가 경쟁이 치열한 세상에서 성공할 수 있도록 돕고 있습니다.",
+          "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
+        },
         {
           "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
           "link": "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/",
@@ -520,25 +534,9 @@
           "isForeign": true,
           "titleKo": "유럽연합(EU)이 틱톡에 20억 달러의 벌금을 부과했습니다. TikTok은 이번 조치를 \"정치적 결정\"이라고 말합니다.",
           "summaryKo": "TikTok에게는 힘든 한 주였습니다. 플랫폼의 미국 버전이 중국과의 (의혹이 제기된) 연관성에 대해 의회의 질문을 받고 있는 가운데, ByteDance가 소유한 TikTok 측은 대서양 건너편에서 20억 달러의 벌금을 부과받았습니다. 목요일, EU 집행위원회는 TikTok에 \" […] \"에 대해 19억 1,000만 유로의 벌금을 부과했다고 발표했습니다. 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "More ads are coming to Roblox, and measurement technology is coming with them",
-          "link": "https://www.tubefilter.com/2026/12/17/more-ads-are-coming-to-roblox-and-measurement-technology-is-coming-with-them/",
-          "pubDate": "2026-12-17T23:13:30.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/roblox-pre-roll-ads.jpg",
-          "summary": "In its official recap for 2026, Roblox touted the power of its branded experiences. The sandbox gaming platform reported that 83% of surveyed Gen Z players in Latin America believe that “a positive brand experience on Roblox makes them more interested in the brand in real life.” As the calendar turns over into 2027, Roblox is introducing […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Brands & Marketing",
-            "Roblox",
-            "Roblox ads",
-            "VideoAmp"
-          ],
-          "isForeign": true,
-          "titleKo": "Roblox에 더 많은 광고가 도입되고 있으며, 측정 기술도 함께 도입되고 있습니다.",
-          "summaryKo": "Roblox는 2026년 공식 요약에서 자사 브랜드 경험의 힘을 강조했습니다. 샌드박스 게임 플랫폼은 라틴 아메리카에서 설문에 참여한 Z세대 플레이어의 83%가 \"Roblox에서의 긍정적인 브랜드 경험이 실제 생활에서 해당 브랜드에 더 관심을 갖게 한다\"고 답했다고 밝혔습니다. 2027년이 시작되면서 Roblox는 […] 더 많은 흥미로운 이야기를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:07.159Z",
+      "fetchedAt": "2026-12-18T21:37:23.061Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -612,7 +610,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:07.301Z",
+      "fetchedAt": "2026-12-18T21:37:23.238Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -693,7 +691,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:07.371Z",
+      "fetchedAt": "2026-12-18T21:37:23.290Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -792,7 +790,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:11.002Z",
+      "fetchedAt": "2026-12-18T21:37:29.620Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -880,7 +878,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:11.280Z",
+      "fetchedAt": "2026-12-18T21:37:30.189Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -888,6 +886,23 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+          "pubDate": "2026-12-18T19:29:10.000Z",
+          "image": null,
+          "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200",
+            "StrictlyVC Mountain View",
+            "TechCrunch Disrupt",
+            "TechCrunch Founder Summit"
+          ],
+          "isForeign": true,
+          "titleKo": "TechCrunch의 2027년 이벤트 일정에는 Disrupt를 향한 여정에서 오스틴, 마이애미, 뉴욕 등이 포함됩니다.",
+          "summaryKo": "2027년에는 창업자, 혁신가, 투자자들이 그 어느 때보다 더 많은 도시에서 모여들면서 모든 길이 Disrupt로 이어질 것입니다."
+        },
         {
           "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
           "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -910,12 +925,12 @@
           "image": null,
           "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
           "keywords": [
-            "AI",
             "Startups",
-            "Anthropic",
+            "AI",
             "Google",
-            "Mercor",
-            "OpenAI"
+            "OpenAI",
+            "Anthropic",
+            "Mercor"
           ],
           "isForeign": true,
           "titleKo": "Mercor, 보안 사고 이후 고객이 프로젝트를 일시 중지한 사실 인정",
@@ -953,23 +968,9 @@
           "isForeign": true,
           "titleKo": "혁신적인 아이디어, 자금, 그리고 실리콘밸리 최대의 도전을 이끄는 사람들: Google X의 StrictlyVC",
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
-        },
-        {
-          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-          "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-          "pubDate": "2026-12-16T20:40:08.000Z",
-          "image": null,
-          "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-          "keywords": [
-            "Fundraising",
-            "Startups"
-          ],
-          "isForeign": true,
-          "titleKo": "UC 버클리 대학교 교수가 AI 시대에 학자들이 자신의 연구물을 보호하고 발표할 수 있도록 돕는 플랫폼을 출시했습니다.",
-          "summaryKo": "천문학 교수인 조시 블룸(Josh Bloom)은 AI 연구소가 자신의 연구를 염탐할까 봐 걱정할 필요 없이 학자들이 더 많은 논문을 더 빠르게 출판할 수 있는 AI 친화적 플랫폼을 구축했습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:11.356Z",
+      "fetchedAt": "2026-12-18T21:37:32.672Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1068,7 +1069,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:13.386Z",
+      "fetchedAt": "2026-12-18T21:37:36.871Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1162,7 +1163,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T17:25:13.831Z",
+      "fetchedAt": "2026-12-18T21:37:37.313Z",
       "error": null
     }
   },
@@ -1214,25 +1215,25 @@
       "label": "공고",
       "count": 3,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 3,
       "rank": 8,
-      "change": "up"
+      "change": "same"
     },
     {
-      "key": "ai",
-      "label": "AI",
+      "key": "archive",
+      "label": "Archive",
       "count": 2,
       "rank": 9,
       "change": "new"
     },
     {
-      "key": "지원사업",
-      "label": "지원사업",
+      "key": "구글",
+      "label": "구글",
       "count": 2,
       "rank": 10,
       "change": "new"
@@ -1240,44 +1241,44 @@
   ],
   "trendingGlobal": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 4,
-      "rank": 1,
-      "change": "same",
-      "labelKo": "AI"
-    },
-    {
       "key": "ads (deprecated)",
       "label": "Ads (DEPRECATED)",
       "count": 5,
-      "rank": 2,
-      "change": "same",
+      "rank": 1,
+      "change": "up",
       "labelKo": "광고 (더 이상 사용되지 않음)"
     },
     {
       "key": "adsense",
       "label": "AdSense",
       "count": 5,
-      "rank": 3,
-      "change": "same",
+      "rank": 2,
+      "change": "up",
       "labelKo": "애드 센스"
     },
     {
       "key": "startups",
       "label": "Startups",
       "count": 5,
-      "rank": 4,
-      "change": "same",
+      "rank": 3,
+      "change": "up",
       "labelKo": "스타트업"
     },
     {
       "key": "google ads",
       "label": "Google Ads",
       "count": 4,
-      "rank": 5,
-      "change": "same",
+      "rank": 4,
+      "change": "up",
       "labelKo": "다음을 따르세요"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
+      "rank": 5,
+      "change": "down",
+      "labelKo": "AI"
     },
     {
       "key": "enforcement actions",
@@ -1304,20 +1305,20 @@
       "labelKo": "브랜드 및 마케팅"
     },
     {
+      "key": "strictlyvc mountain view",
+      "label": "StrictlyVC Mountain View",
+      "count": 2,
+      "rank": 9,
+      "change": "new",
+      "labelKo": "StrictlyVC 마운틴뷰"
+    },
+    {
       "key": "ai products",
       "label": "AI Products",
       "count": 1,
-      "rank": 9,
-      "change": "new",
-      "labelKo": "AI 제품"
-    },
-    {
-      "key": "ai video",
-      "label": "ai video",
-      "count": 1,
       "rank": 10,
-      "change": "new",
-      "labelKo": "AI 동영상"
+      "change": "down",
+      "labelKo": "AI 제품"
     }
   ]
 }
