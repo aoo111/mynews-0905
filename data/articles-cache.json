@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T10:27:57.145Z",
+  "collectedAt": "2026-12-18T17:25:15.910Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -107,7 +107,7 @@
         }
       ],
       "fetchedAt": "2026-12-18T10:27:29.873Z",
-      "error": null
+      "error": "fetch failed"
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
       "name": "미 연준 보도자료 RSS",
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:29.920Z",
+      "fetchedAt": "2026-12-18T17:24:58.300Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:31.070Z",
+      "fetchedAt": "2026-12-18T17:24:59.093Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,45 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "pubDate": "2026-12-18T08:00:00.000Z",
+          "image": null,
+          "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+          "keywords": [
+            "Engineering"
+          ],
+          "isForeign": true,
+          "titleKo": "ChatGPT에 지능형 UI를 구축한 방법",
+          "summaryKo": "OpenAI가 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임 및 플랫폼 네이티브 렌더러를 사용하여 ChatGPT에 지능형 UI를 구축한 방법을 알아보세요."
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "pubDate": "2026-12-18T08:00:00.000Z",
+          "image": null,
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "keywords": [
+            "Release"
+          ],
+          "isForeign": true,
+          "titleKo": "전이중 비디오를 지원하는 GPT-Live-1.2 소개",
+          "summaryKo": "GPT-Live-1.2는 ChatGPT와 OpenAI API에 전이중(full-duplex) 비디오 기능을 제공합니다. GPT-Live-1.2는 사용자가 공유하는 내용을 보면서 실시간으로 사용자의 말을 듣고 응답할 수 있습니다."
+        },
+        {
+          "title": "Market beyond your means",
+          "link": "https://openai.com/index/market-beyond-your-means",
+          "pubDate": "2026-12-18T00:00:00.000Z",
+          "image": null,
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "keywords": [
+            "Product"
+          ],
+          "isForeign": true,
+          "titleKo": "자금 사정을 초월한 마케팅",
+          "summaryKo": "마케팅용 ChatGPT를 사용하여 새로운 마케팅 플러그인으로 고객 조사를 캠페인 브리프, 브랜드에 맞는 이메일, 광고 및 동영상으로 전환하세요."
+        },
         {
           "title": "Global post-election report",
           "link": "https://openai.com/index/global-post-election-report",
@@ -311,56 +350,9 @@
           "isForeign": true,
           "titleKo": "PerfectTed는 AI를 모두에게 유용한 것으로 만들고 있습니다.",
           "summaryKo": "PerfectTed가 ChatGPT, Codex 및 OpenAI API를 사용하여 창의성을 발휘하고, 워크플로를 자동화하고, 팀이 글로벌 말차 브랜드를 확장할 수 있도록 지원하는 방법을 알아보세요."
-        },
-        {
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "pubDate": "2026-12-16T00:00:00.000Z",
-          "image": null,
-          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-          "keywords": [
-            "How",
-            "Deutsche",
-            "Telekom",
-            "turns",
-            "conversation"
-          ],
-          "isForeign": true,
-          "titleKo": "Deutsche Telekom이 대화를 연결으로 전환하는 방법",
-          "summaryKo": "도이치 텔레콤이 OpenAI 모델과 Codex를 사용하여 전화 통화에 실시간 AI 번역을 구축하고 언어 장벽을 허물며 혁신을 가속화하는 방법을 알아보세요."
-        },
-        {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "pubDate": "2026-12-16T00:00:00.000Z",
-          "image": null,
-          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-          "keywords": [
-            "How",
-            "Brex",
-            "is",
-            "testing",
-            "Daybreak"
-          ],
-          "isForeign": true,
-          "titleKo": "Brex가 보안 검토 속도를 높이기 위해 Daybreak를 테스트하는 방법",
-          "summaryKo": "Brex는 애플리케이션 보안 분야에서 Daybreak를 테스트하고 있습니다. Brex의 신뢰 책임자가 초기 검토 과정에서 엔지니어들이 경보 우선순위 지정에 대해 배운 내용을 공유합니다."
-        },
-        {
-          "title": "The judgement bubble",
-          "link": "https://openai.com/index/the-judgement-bubble",
-          "pubDate": "2026-12-15T18:00:00.000Z",
-          "image": null,
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "keywords": [
-            "Intelligence Age"
-          ],
-          "isForeign": true,
-          "titleKo": "판단 거품",
-          "summaryKo": "헤만스 아시르바탐(Hemanth Asirvatham)과 엘리엇 모크스키(Elliott Mokski)는 초지능 AI가 있음에도 불구하고 조언을 따르는 데 드는 비용이 인간의 판단 여지를 남기는 이유를 살펴봅니다."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:33.762Z",
+      "fetchedAt": "2026-12-18T17:25:05.949Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -369,92 +361,89 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "우리 도시의 Hacker News 커뮤니티 찾기",
-          "link": "https://news.hada.io/topic?id=39221&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T08:31:29.000Z",
+          "title": "Bun의 AOT 컴파일러는 어떻게 작동하는가",
+          "link": "https://news.hada.io/topic?id=39240&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T17:16:28.000Z",
           "image": null,
-          "summary": "meet.hn은 같은 도시에 있는 Hacker News 사용자를 지도에서 찾을 수 있는 서비스임 지도에서 도시 아이콘을 클릭하면 해당 도시의 사용자 목록을 볼 수 있음 커뮤니티에 참여하려면 먼저 사이트에서 가입 양식을 작성해야 함 양식 아래에 표시된 텍스트를 HN 프로필의 ‘about’ 항목에 붙여 넣어야 함 프로필에 텍스트를 추가한 뒤 ‘Join’ 버튼을 눌러 참여할 수 있음 도시별 사용자 찾기와 참여 방법 meet.hn 지도에서 도시 아이콘을 클릭하면 해당 지역의 Hacker News 사용자 목록이 표시됨 커뮤니티 참여 절차는 다음과 같음 사이 …",
+          "summary": "실험적 기능인 bun compile 은 npm 패키지를 포함한 TypeScript/JavaScript 프로그램 전체를 기계어로 컴파일하고, JIT를 제외한 JavaScriptCore 기반 Bun 런타임과 함께 실행 파일로 만듦 실행 프로파일 없이 프로그램 전체의 타입을 분석하며, TypeScript 타입 선언은 검사를 생략할 근거가 아니라 최적화에 어떤 타입을 가정할지 결정하는 데만 사용함 실행 중 타입 검사가 실패하면 인터프리터로 돌아가는 대신 미리 컴파일한 대체 코드로 분기하며, 루프에서는 조건에 따라 현재 반복을 처음부터 다시 실행함 객체 필드와 함수 인자 …",
           "keywords": [
-            "우리",
-            "도시의",
-            "Hacker",
-            "News",
-            "커뮤니티"
+            "Bun의",
+            "AOT",
+            "컴파일러는",
+            "어떻게",
+            "작동하는가"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: G.A.T.E - 비밀·기억 하네스를 갖춘 AI 키퍼 브라우저 TRPG",
-          "link": "https://news.hada.io/topic?id=39219&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T08:00:07.000Z",
+          "title": "타원곡선 암호",
+          "link": "https://news.hada.io/topic?id=39239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T17:11:01.000Z",
           "image": null,
-          "summary": "TRPG를 해 보고 싶어도 키퍼(KP)나 사람 구하기가 어려워 시작조차 못 하는 경우가 많아, 설치 없이 브라우저에서 바로 돌릴 수 있는 온라인 TRPG 테이블 G.A.T.E를 만들었습니다. 단순 텍스트 챗봇이 아니라 캐릭터 시트·주사위 판정·핸드아웃·보드 지도를 한 화면에 통합해 두고, 서버 하네스로 비밀·기억·트리거·규칙을 분리 통제합니다. 왜 일반 AI 채팅과 다른가요 ? 비밀 잠금과 조건부 해제: 숨겨야 할 사실은 NPC 모델 메모리에 아예 넣지 않고, 판정 성공 등 조건 충족 후 잠금 해제 시점에만 주입합니다. 노트 검색도 DB 입구 …",
+          "summary": "타원곡선 암호를 이용하면 두 사람이 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 동일한 공유 비밀을 생성할 수 있음 X25519의 보안은 타원곡선 위의 점에 큰 수를 곱하는 연산은 빠르지만, 결과에서 원래 수를 역산하기는 극도로 어렵다는 데 기반함 키 교환만으로는 상대방의 신원을 확인할 수 없어 Ed25519 같은 전자서명으로 메시지의 발신자를 검증해야 함 공유 비밀을 생성하고 상대방의 신원을 확인한 뒤에는 처리 효율이 높은 AES 같은 대칭키 암호로 통신을 이어감 AI 기업들이 일부 암호 체계가 예상보다 취약하다는 발 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "비밀",
-            "기억",
-            "하네스를"
+            "타원곡선",
+            "암호"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
-          "link": "https://news.hada.io/topic?id=39218&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T07:40:49.000Z",
+          "title": "컴파일러 오류 메시지의 두 독자, 코딩 에이전트와 리뷰어",
+          "link": "https://news.hada.io/topic?id=39238&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T17:08:32.000Z",
           "image": null,
-          "summary": "QEMU/KVM, libvirt, TrueNAS에서 가상 머신을 돌린다면 그 화면에 SPICE로 접속하실 겁니다. Windows에서는 보통 GTK·GLib·GStreamer 런타임이 딸린 virt-viewer를 설치하거나 브라우저 콘솔로 버텨야 했습니다. RubraSpice는 ISO C23으로 Win32 API 위에 처음부터 새로 만든 SPICE 클라이언트이고, 1.3 MB 실행 파일 하나로 배포됩니다. 내려받아 실행하면 끝입니다. 설치할 것이 없습니다. TLS는 기본으로 검증하고(평문 TCP는 직접 고를 때만), SASL 로그인은 Windows를 통한 Kerberos 통합 로그인까지 지원하며, 암호는 디스크에 쓰지 않습니다. 모든 프로토콜 파서는 메모리를 잡기 전에 입력 크기를 검사하고, 테스트는 Linux의 AddressSanitizer·UndefinedBehaviorSanitizer와 Windows 11 실기에서 모두 돌립니다. 화면과 미디어. Direct3D 11로 화면을 그",
+          "summary": "코딩 에이전트에는 오류를 고칠 정보가, 패치를 검토하는 리뷰어에게는 왜 수정이 필요했는지 확인할 근거가 필요함 Axiom이 한 줄에 하나씩 출력하는 JSON 진단 기록으로 에이전트는 오류를 고치고 리뷰어는 어떤 검사에 실패했는지 확인할 수 있음 루프 조건만으로 인덱스가 범위 안에 있음을 증명할 수 있다면, 항목을 읽을 때 중복 범위 검사를 생략할 수 있음 범위를 벗어난 접근을 막으려고 루프를 한 항목 일찍 끝내면, 읽기는 안전해져도 모든 항목을 방문한다는 요구사항을 어길 수 있음 증명과 함께 작은 테스트 입력을 남겨 두 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "RubraSpice:",
-            "작고",
-            "가벼운"
+            "컴파일러",
+            "오류",
+            "메시지의",
+            "독자",
+            "코딩"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: Liquid Glass Design - 디자인 사례와 구현 자료 모음",
-          "link": "https://news.hada.io/topic?id=39217&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T07:31:50.000Z",
+          "title": "젤다의 전설 시간의 오카리나로 살펴보는 퍼징",
+          "link": "https://news.hada.io/topic?id=39237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T17:07:30.000Z",
           "image": null,
-          "summary": "디자이너와 개발자가 Liquid Glass 디자인 사례와 구현 방법을 한곳에서 찾아볼 수 있도록 Liquid Glass Design을 만들었습니다. 직접 고른 디자인 사례 213개를 모았고, 대부분의 사례에는 바로 복사해서 쓸 수 있는 AI 이미지 생성용 프롬프트를 첨부했습니다. 자료실에는 CSS, SVG, WebGL로 Liquid Glass 효과를 구현하는 방법을 정리했습니다. 최근에는 GitHub에서 인기 있는 오픈소스 프로젝트 몇 가지의 렌더링 방식을 비교하고, 어떤 브라우저에서 실제로 굴절 효과가 나타나는지도 정리했습니다. 사이트는 회원가입 없이 무료로 …",
+          "summary": "피드백과 분기를 활용한 퍼즈 테스트는 특정 순서로 입력해야 도달할 수 있어 무작위 탐색만으로는 찾기 어려운 동작을 체계적으로 탐색함 젤다의 퍼즐을 변형한 실험에서 퍼저는 게임 규칙을 모른 채 “이 게임은 이길 수 없다”라는 속성을 반박하는 입력 순서를 찾음 새 방에 도달할 때마다 입력 순서를 저장하고, 방문 횟수가 가장 적은 방까지 입력을 재생한 뒤 무작위 탐색을 이어감 2,000개 난수 시드로 실험한 결과, 승리까지 필요한 게임 수가 평균 19,395회에서 112회로 줄었고, 입력 재생 비용을 포함한 총 타격 횟수도 약 99 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "Liquid",
-            "Glass",
-            "Design"
+            "젤다의",
+            "전설",
+            "시간의",
+            "오카리나로",
+            "살펴보는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Gmail, 서드파티 계정의 ‘다른 주소로 메일 보내기(Send as)’ 지원 유지",
-          "link": "https://news.hada.io/topic?id=39216&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-18T07:31:43.000Z",
+          "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
+          "link": "https://news.hada.io/topic?id=39234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-18T16:01:09.000Z",
           "image": null,
-          "summary": "Google이 사용자 피드백을 검토한 뒤 서드파티 이메일 주소의 ‘Send as’ 지원 종료 계획을 철회해 개인 Google 계정과 Google Workspace 계정 모두에서 계속 사용할 수 있음 외부 SMTP 서버를 사용하는 커스텀 도메인 주소도 지원 대상이며, 기존 사용자는 설정을 변경할 필요가 없음 2027년 1월 Gmail 웹에서 Gmailify와 POP를 이용한 서드파티 메일 가져오기는 예정대로 종료됨 이미 Gmail로 가져온 메일은 삭제되지 않으며, Gmail 모바일 앱에서 IMAP으로 서드파티 계정을 연결하는 기능도 유지됨 외부 이메일 서비스에서 Gmail로 자 …",
+          "summary": "터미널을 벗어나지 않고 웹, Gemini, Gopher를 탐색하고 오프라인에서도 콘텐츠를 읽을 수 있음 오프라인 브라우징을 위한 기본 동기화와 커맨드라인 동기화를 지원함 북마크를 여러 목록과 아카이브로 관리하고, 목록을 동결해 콘텐츠 업데이트를 막을 수 있음 RSS 피드, 블로그, 젬로그(gemlog) 구독을 관리할 수 있음 내장 도구인 netcache, ansicat, openk는 다른 프로젝트에서도 각각 독립적으로 사용할 수 있음 온라인 및 오프라인 브라우징 터미널에서 웹, Gemini, Gopher를 탐색할 수 있으며 온라인과 오프라인 사용을 모두 지원 …",
           "keywords": [
-            "Gmail",
-            "서드파티",
-            "계정의",
-            "다른",
-            "주소로"
+            "Offpunk",
+            "오프라인",
+            "우선",
+            "커맨드라인",
+            "브라우저"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:34.657Z",
+      "fetchedAt": "2026-12-18T17:25:06.969Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -549,7 +538,7 @@
           "summaryKo": "Roblox는 2026년 공식 요약에서 자사 브랜드 경험의 힘을 강조했습니다. 샌드박스 게임 플랫폼은 라틴 아메리카에서 설문에 참여한 Z세대 플레이어의 83%가 \"Roblox에서의 긍정적인 브랜드 경험이 실제 생활에서 해당 브랜드에 더 관심을 갖게 한다\"고 답했다고 밝혔습니다. 2027년이 시작되면서 Roblox는 […] 더 많은 흥미로운 이야기를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:43.772Z",
+      "fetchedAt": "2026-12-18T17:25:07.159Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -623,7 +612,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:43.875Z",
+      "fetchedAt": "2026-12-18T17:25:07.301Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -704,7 +693,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:43.929Z",
+      "fetchedAt": "2026-12-18T17:25:07.371Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -713,10 +702,82 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
+          "title": "트레드링스, 선박 지연 예측이 물류 비용 바꾼다…AI-ETA 적용 시 운영비 평균 15.5% 절감",
+          "link": "https://www.venturesquare.net/1138577/",
+          "pubDate": "2026-12-18T14:45:21.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/AI-5-789x444.png",
+          "summary": "트레드링스가 북미·중남미 물류 현장 320개 사례를 자체 분석한 결과, AI 기반 선박 도착 예정 시간 관리 시 도착 전 물류 업무의 운영비를 평균 15.5%, 최대 56% 줄일 수 있는 것으로 나타났다. 통관·검사 업무의 절감률은 26.8%, 창고 관련 업무는 24.... The post 트레드링스, 선박 지연 예측이 물류 비용 바꾼다…AI-ETA 적용 시 운영비 평균 15.5% 절감 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "3PL",
+            "AIETA",
+            "AI물류"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "임팩터스, 교사의 평가 부담을 AI로 덜다…KERIS 에듀테크 실증 공모전 우수상",
+          "link": "https://www.venturesquare.net/1138561/",
+          "pubDate": "2026-12-18T14:35:00.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-18T150015.265-789x444.jpg",
+          "summary": "AI 에듀테크 스타트업 임팩터스가 ‘2026년 에듀테크 소프트랩 우수 실증 사례 공모전’에서 한국교육학술정보원 원장상인 우수상을 수상했다. 임팩트 스페이스는 학생의 실제 학습 기록을 분석해 교사에게 평가 및 피드백 초안을 제공하는 플랫폼으로 전국 355개교에서 활용한다... The post 임팩터스, 교사의 평가 부담을 AI로 덜다…KERIS 에듀테크 실증 공모전 우수상 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "AI교육",
+            "AI에듀테크",
+            "KERIS"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "딥엑스, CES 2027서 피지컬 AI의 상용화 해법 찾는다…AWS·에릭슨·가와사키·리퀴드 AI 한자리에",
+          "link": "https://www.venturesquare.net/1138562/",
+          "pubDate": "2026-12-18T14:31:35.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/deep-3-789x269.jpg",
+          "summary": "딥엑스가 CES 2027 공식 프로그램인 ‘CES 파운드리’에서 피지컬 AI 풀스택을 주제로 글로벌 기술기업들과 패널 토론을 개최한다. 김녹원 대표가 좌장을 맡고 AWS, 에릭슨, 가와사키중공업, 리퀴드 AI의 주요 경영진이 참여한다. AI 반도체부터 클라우드, 통신,... The post 딥엑스, CES 2027서 피지컬 AI의 상용화 해법 찾는다…AWS·에릭슨·가와사키·리퀴드 AI 한자리에 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "AI반도체",
+            "AWS",
+            "CES2027"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "인크로스, 커머스 밖에서 찾은 광고 시장…크리테오 신규 비즈니스 매출 125% 증가",
+          "link": "https://www.venturesquare.net/1138534/",
+          "pubDate": "2026-12-18T14:08:50.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/in-4-789x480.jpg",
+          "summary": "인크로스가 ‘크리테오 에이전시 어워즈 2026’에서 올해의 신규 비즈니스 챔피언으로 선정됐다. 올해 3분기 누적 기준 인크로스의 크리테오 신규 비즈니스 매출은 전년 동기 대비 125% 증가했다. 기존 커머스 중심의 광고 솔루션을 게임·금융·여행 등 다양한 산업에 적용하... The post 인크로스, 커머스 밖에서 찾은 광고 시장…크리테오 신규 비즈니스 매출 125% 증가 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "Criteo",
+            "광고산업",
+            "광고솔루션"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "오지큐 투자 분쟁, 5년 만에 한고비 넘었다…창업자 개인책임의 사각지대는 여전히 남아",
           "link": "https://www.venturesquare.net/1138533/",
           "pubDate": "2026-12-18T08:33:50.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-18-173128.png",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ogq-1-789x444.png",
           "summary": "오지큐가 2021년 투자계약에서 비롯된 창업자 개인책임 분쟁을 2026년 12월 당사자 간 합의로 마무리했다. 94억2500만원 규모의 종류주식 취득·소각을 마쳤고 강제집행도 모두 취하됐으며 2027년 매출 250억원과 EBITDA 20억원 흑자, 하반기 코스닥 상장을... The post 오지큐 투자 분쟁, 5년 만에 한고비 넘었다…창업자 개인책임의 사각지대는 여전히 남아 appeared first on 벤처스퀘어.",
           "keywords": [
             "Special Post",
@@ -729,81 +790,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "메이크봇, AI가 건 전화를 AI가 받는 시대…‘에이전트 미러’로 새로운 콜센터 대응 체계 제시한다",
-          "link": "https://www.venturesquare.net/1138521/",
-          "pubDate": "2026-12-18T07:20:54.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MAKE-789x444.jpg",
-          "summary": "메이크봇이 AI 비서의 대리 전화를 식별하고 문의 유형에 따라 응대하는 기술 ‘에이전트 미러’를 개발해 병원용 AI 전화 상담 서비스 케어AI에 적용했다. 공개 정보는 AI 콜봇이 직접 안내하고 개인정보 및 민감정보 관련 업무는 본인이 확인하도록 구분하는 방식이다. 메... The post 메이크봇, AI가 건 전화를 AI가 받는 시대…‘에이전트 미러’로 새로운 콜센터 대응 체계 제시한다 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AgentMirror",
-            "AICC",
-            "AI대리전화"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "크리테오, 국내 광고 파트너 19개 부문 시상…카페24 ‘올해의 에이전시’ 선정",
-          "link": "https://www.venturesquare.net/1138514/",
-          "pubDate": "2026-12-18T07:16:06.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/CRE-2-789x504.jpg",
-          "summary": "크리테오가 ‘크리테오 에이전시 어워즈 2026’을 개최하고 국내 광고 파트너 11개사와 개인 7명에게 총 19개 부문의 상을 수여했다. 카페24가 올해의 에이전시로 선정됐으며 KT나스미디어, 인크로스, 디엠씨미디어, 매드업 등이 주요 부문에서 수상했다. 신규 광고주 발... The post 크리테오, 국내 광고 파트너 19개 부문 시상…카페24 ‘올해의 에이전시’ 선정 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "Criteo",
-            "KT나스미디어",
-            "광고대행사"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "로커스, 작품을 만들수록 쌓이는 기술 자산…애니메이션 핵심 특허 가치 123억원",
-          "link": "https://www.venturesquare.net/1138504/",
-          "pubDate": "2026-12-18T07:12:47.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/LOCUS-789x444.png",
-          "summary": "애니메이션 테크 스튜디오 로커스가 한국평가데이터의 지식재산 가치평가에서 핵심 등록특허 9건의 가치를 약 123억원으로 평가받았다. 자체 개발한 애니메이션 제작 시스템은 제작 데이터의 재사용과 반복 작업 자동화, 공정 간 데이터 연계를 지원하며 기술 자립도와 차별성 등 ... The post 로커스, 작품을 만들수록 쌓이는 기술 자산…애니메이션 핵심 특허 가치 123억원 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "3D콘텐츠",
-            "LOCUS",
-            "VFX"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "씨엔티테크, 제이슨뮤직랩에 투자…AI 음악 생성 넘어 상업용 음원 유통 시장으로",
-          "link": "https://www.venturesquare.net/1138500/",
-          "pubDate": "2026-12-18T07:09:13.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/JASON-789x461.png",
-          "summary": "씨엔티테크가 AI 음악 큐레이션 기업 제이슨뮤직랩에 투자했다. 제이슨뮤직랩은 음악감독의 판단 기준을 학습한 AI 엔진 ‘레이나’를 비롯한 자체 기술을 활용해 상업용 음원의 생성과 선별, 마스터링, 유사곡 탐색 등을 지원한다. 월 8800원의 매장음악 구독 서비스 ‘제이... The post 씨엔티테크, 제이슨뮤직랩에 투자…AI 음악 생성 넘어 상업용 음원 유통 시장으로 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AI음악",
-            "CNTTECH",
-            "레이나"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:48.765Z",
+      "fetchedAt": "2026-12-18T17:25:11.002Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -891,7 +880,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:48.951Z",
+      "fetchedAt": "2026-12-18T17:25:11.280Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -980,7 +969,7 @@
           "summaryKo": "천문학 교수인 조시 블룸(Josh Bloom)은 AI 연구소가 자신의 연구를 염탐할까 봐 걱정할 필요 없이 학자들이 더 많은 논문을 더 빠르게 출판할 수 있는 AI 친화적 플랫폼을 구축했습니다."
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:52.205Z",
+      "fetchedAt": "2026-12-18T17:25:11.356Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -988,6 +977,42 @@
       "category": "창업·스타트업",
       "subcategory": "창업 노하우",
       "items": [
+        {
+          "title": "제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최",
+          "link": "https://www.venturesquare.net/1138588/",
+          "pubDate": "2026-12-18T14:50:06.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-jeju-781x522.jpeg",
+          "summary": "제주창조경제혁신센터가 제주특별자치도, 제주테크노파크와 함께 ‘2026 제주 스타트업 인베스터데이’를 개최했다. 제주도는 지역성장펀드 민간출자 목표액 50억원을 확보하며 총 500억원 규모의 펀드 조성 기반을 마련했다. 행사에는 지역 스타트업 7개사와 투자기관 11곳이 ... The post 제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "IR",
+            "벤처투자",
+            "스케일업",
+            "스타트업투자",
+            "인베스터데이"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로",
+          "link": "https://www.venturesquare.net/1138574/",
+          "pubDate": "2026-12-18T14:37:53.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ven-1-789x444.jpg",
+          "summary": "벤처기업협회가 제4차 정기이사회에서 콜로세움코퍼레이션, 팜스킨, 세이지, 시큐리티플랫폼 등 혁신기업 4개사를 신규 임원사로 선임했다. 이번 선임으로 협회 전체 임원사는 92개사가 됐다. 신규 임원사에는 설립 7년 만에 연매출 1000억원을 돌파한 콜로세움코퍼레이션을 비... The post 벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "K뷰티",
+            "공급망AX",
+            "벤처기업협회",
+            "벤처생태계",
+            "벤처천억기업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "씨엔티테크, KOICA 이노포트 데모데이 개최…혁신기업 17개사 개발도상국 진출 전략 공유",
           "link": "https://www.venturesquare.net/1138394/",
@@ -1041,45 +1066,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "씨엔티테크, 스포츠와 AI·웰니스의 결합에서 찾은 성장 기회…스타트업 15개사 육성 성과 공유",
-          "link": "https://www.venturesquare.net/1138317/",
-          "pubDate": "2026-12-17T11:24:59.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-CNT-789x451.jpg",
-          "summary": "씨엔티테크가 국민체육진흥공단과 함께 ‘2026 CNT 스포츠 데모데이’를 개최하고 스포츠산업 창업도약센터 보육기업 15개사의 육성 성과를 공유했다. 참여기업 가운데 14개사가 IR 피칭을 진행했으며 투자기관 전문가 6명이 사업성과 기술 경쟁력, 성장 가능성을 평가했다.... The post 씨엔티테크, 스포츠와 AI·웰니스의 결합에서 찾은 성장 기회…스타트업 15개사 육성 성과 공유 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "CNT스포츠데모데이",
-            "국민체육진흥공단",
-            "스타트업투자",
-            "스포츠뉴트리션",
-            "스포츠산업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "스타에셋파트너스, ‘우대포’ 운영사 상상에프앤비에 투자…자체 생산 인프라 갖춘 외식기업에 주목",
-          "link": "https://www.venturesquare.net/1138230/",
-          "pubDate": "2026-12-17T07:26:24.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-4-392x522.png",
-          "summary": "F&B 전문 액셀러레이터 스타에셋파트너스가 참숯구이 소갈비 전문 프랜차이즈 ‘우대포’ 운영사 상상에프앤비에 시드 투자를 집행했다. 상상에프앤비는 자체 육가공 및 식품 제조시설을 기반으로 원육 선별부터 메뉴 개발, 직영점 운영, 가맹사업까지 아우르는 사업구조를 갖췄다. ... The post 스타에셋파트너스, ‘우대포’ 운영사 상상에프앤비에 투자…자체 생산 인프라 갖춘 외식기업에 주목 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "F&B",
-            "공급망관리",
-            "밸류업",
-            "벤처스튜디오",
-            "상상에프앤비"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:55.757Z",
+      "fetchedAt": "2026-12-18T17:25:13.386Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1156,24 +1145,24 @@
           "summaryKo": null
         },
         {
-          "title": "식품진흥원, 식품기업 기술지원 공모…‘친환경 포장 전환’ 지원 신설 - 한국농어민신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1RVNiN2owYW1NTkpibDBTSFo3U1BVQnlsbmVRLXpvTEVDVVNZc3huRGNXdnhnTjIwRFE2TGJlMGpDV215ano0M3c4MHRULXBoekNKOVdHeXdvWnVUN2JtZzZXNEthV1dqZmQ1Uw?oc=5",
-          "pubDate": "2026-12-18T07:38:02.000Z",
+          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
+          "pubDate": "2026-12-17T07:54:55.000Z",
           "image": null,
-          "summary": "식품진흥원, 식품기업 기술지원 공모…‘친환경 포장 전환’ 지원 신설 한국농어민신문",
+          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
           "keywords": [
-            "식품진흥원",
-            "식품기업",
-            "기술지원",
-            "공모",
-            "친환경"
+            "27년",
+            "스마트공장",
+            "구축지원사업",
+            "참여기업",
+            "모집"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-18T10:27:56.280Z",
+      "fetchedAt": "2026-12-18T17:25:13.831Z",
       "error": null
     }
   },
@@ -1183,70 +1172,70 @@
       "label": "글로벌",
       "count": 2,
       "rank": 1,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
       "rank": 2,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
       "rank": 6,
-      "change": "down"
-    },
-    {
-      "key": "gn:",
-      "label": "GN:",
-      "count": 3,
-      "rank": 7,
-      "change": "new"
-    },
-    {
-      "key": "show",
-      "label": "Show",
-      "count": 3,
-      "rank": 8,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "공고",
       "label": "공고",
       "count": 3,
-      "rank": 9,
+      "rank": 7,
       "change": "up"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 3,
+      "rank": 8,
+      "change": "up"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
+      "rank": 9,
+      "change": "new"
+    },
+    {
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 2,
       "rank": 10,
-      "change": "down"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
@@ -1315,20 +1304,20 @@
       "labelKo": "브랜드 및 마케팅"
     },
     {
-      "key": "how",
-      "label": "How",
-      "count": 2,
+      "key": "ai products",
+      "label": "AI Products",
+      "count": 1,
       "rank": 9,
-      "change": "same",
-      "labelKo": "방법"
+      "change": "new",
+      "labelKo": "AI 제품"
     },
     {
-      "key": "is",
-      "label": "is",
-      "count": 2,
+      "key": "ai video",
+      "label": "ai video",
+      "count": 1,
       "rank": 10,
-      "change": "same",
-      "labelKo": "  "
+      "change": "new",
+      "labelKo": "AI 동영상"
     }
   ]
 }
