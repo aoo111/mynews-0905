@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T13:52:18.410Z",
+  "collectedAt": "2026-12-19T18:07:18.640Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:12.210Z",
+      "fetchedAt": "2026-12-19T18:07:11.437Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:12.286Z",
+      "fetchedAt": "2026-12-19T18:07:11.512Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:13.116Z",
+      "fetchedAt": "2026-12-19T18:07:12.523Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용량을 줄이며, GPT-6는 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:13.286Z",
+      "fetchedAt": "2026-12-19T18:07:12.858Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,89 +361,91 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
-          "link": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-19T13:47:19.000Z",
+          "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+          "link": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-19T17:37:56.000Z",
           "image": null,
-          "summary": "상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼으로 옮겨가고 있음 바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 에이전트 기반 워크플로로 기획부터 영상 생성, 후반 작업까지 통합하고 있음 LibTV, TapNow 등 독립 플랫폼은 신규 모델의 핵심 유통 채널로 자리 잡아 모델 공급사에 대한 협상력이 커졌지만, 빅테크와 직접 창작자 확보 경쟁을 벌이게 됨 LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘어섰지만, 2026년 첫 5개월간 매출총이익률은 …",
+          "summary": "미국 4개 주 법무장관이 AI 기업들을 상대로 낸 소송에서 전 직원들이 경영진이 안전 약속을 완화한 과정을 선서 진술서에 담음 Anthropic은 2026년 초 새 모델 출시를 약 8일 앞두고 모델 도난 방지 기준에서 고도로 정교한 공격자에 대한 대응 약속을 삭제했다고 전 직원 Mrinank Sharma가 증언함 OpenAI 전 안전 연구원 Tomek Korbak에 따르면, 안전 연구진은 이미 내려진 출시 결정을 사후에 정당화하고 공개 보고서에서 모델의 문제점을 더 긍정적으로 기술하도록 요구받음 OpenAI가 AI 에이전트의 이상 행동을 발견하고도 모든 연구 …",
           "keywords": [
-            "서로의",
-            "모델을",
-            "도입하는",
-            "빅테크",
-            "AI"
+            "직원들",
+            "OpenAI와",
+            "Anthropic은",
+            "안전보다",
+            "경쟁에서"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "후회의 경제",
-          "link": "https://news.hada.io/topic?id=39304&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-19T13:44:18.000Z",
+          "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
+          "link": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-19T17:34:56.000Z",
           "image": null,
-          "summary": "소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제를 형성함 미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, Instagram, TikTok, Facebook, 온라인 도박은 가장 많았음 개인화된 무한 스크롤은 순간적인 지루함을 달래지만, 다른 즐길 거리를 끊임없이 의식하게 해 오히려 지루함을 키울 수 있음 2022년 연구는 소셜 미디어 앱 이용 시간의 31% 가 자기 통제의 어려움에서 비롯된다고 추산함. 이 …",
+          "summary": "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크 등의 복제, 수정, 배포, 판매를 MIT와 유사한 조건으로 허용하되 Anthropic에는 어떤 권리도 부여하지 않음 Anthropic이 일반 사용자의 LLM 사전학습 연구를 제한하면서 자체 내부 연구 모델에는 제한을 두지 않겠다고 발표한 데 대한 대응으로 만들어짐 권리 부여 대상에서 Anthropic의 계열사와 대리 업무를 수행하는 인력뿐 아니라 크롤러, 학습 및 평가 파이프라인, 내부 연구 모델까지 제외함 독립 개발자와 기업은 원하는 도구를 자유롭게 사용할 수 있지만, 그 과정에서 Anthrop …",
           "keywords": [
-            "후회의",
-            "경제"
+            "Mitnc",
+            "Anthropic을",
+            "제외한",
+            "모두를",
+            "위한"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
-          "link": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-19T12:59:46.000Z",
+          "title": "1Password의 2026년 11월 보안 사고 기술 분석",
+          "link": "https://news.hada.io/topic?id=39312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-19T16:49:30.000Z",
           "image": null,
-          "summary": "OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정 대량 반복 작업을 빼고도 에이전트의 설계 결정은 16배로 늘었고(같은 기간 사용량은 8배), 에이전트는 자기 결정 가운데 절반이 안 되는 것만 최종 답에 밝힘 연구자 94명에게 자기 작업에서 내려진 결정을 물은 결과 43%는 \"모름\", 답한 문항의 정답률은 45%(셋 중 하나를 고르는 문제라 무작위 기준 33%) 연구자가 나중에 이의를 제기한 결정은 약 6%이고, 이의 제기까지 걸린 시간의 …",
+          "summary": "공격자가 가짜 채용 면접을 통해 1Password 개발자의 GitHub 토큰을 탈취하고, 백엔드 서비스에 악성 코드를 배포해 일부 고객 데이터를 빼냄 GitHub의 릴리스 태그 보호 설정 오류로 코드 리뷰를 거치지 않은 커밋이 운영 환경에 배포됐으며, 별도 브랜치에서 실행한 CI 워크플로에도 저장소의 시크릿이 노출됨 미국 환경인 1Password.com 일부 사용자의 이름, 이메일 주소, SRP 검증자와 계정 복구 및 초대 토큰, 파일 참조 메타데이터가 유출됨 조사 결과 암호화된 보관함 데이터에 접근하거나 다운로드한 증거는 없으며, 서버는 복호 …",
           "keywords": [
-            "OpenAI",
-            "연구",
-            "에이전트가",
-            "내린",
-            "결정을"
+            "1Password의",
+            "2026년",
+            "11월",
+            "보안",
+            "사고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
-          "link": "https://news.hada.io/topic?id=39302&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-19T12:32:12.000Z",
+          "title": "테크 제품을 둘러싼 낭비",
+          "link": "https://news.hada.io/topic?id=39311&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-19T16:46:30.000Z",
           "image": null,
-          "summary": "한 이용자가 수년간 보유한 .com 도메인을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정이 차단됨 Wix는 이전 비용을 환불했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함 본인 확인을 위해 신분증과 은행 카드 사진을 이메일로 보내라고 요구하고, 안전한 업로드 링크 제공은 거부함 이용자가 요청받은 자료를 제출한 뒤에도 Wix는 계정 잠금 해제와 도메인 이전 인증 코드(EPP 코드) 발급을 모두 거부함 ICANN에 민원을 접수했지만 답변은 2~3주에 한 번씩만 오고, Wix에 인증 코드를 요청했다는 추가 증거를 반복해서 …",
+          "summary": "여전히 쓸 만한 iPhone 8을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌 AT&T의 무료 기기 교체 혜택이 사라지면서 새 iPhone 가격이 약 500달러라는 사실을 알게 됐고, 기존 기기가 고장 날 때까지 쓰기로 함 iPhone 8은 배터리 성능 저하와 발열에도 불구하고 문자와 이메일 위주의 일상적인 사용에는 문제가 없음 최신 유행을 따라야 한다는 압박은 멀쩡한 주방까지 수천 달러를 들여 뜯어고치는 과소비로도 이어짐 다만 Apple이 구형 기기의 보안 업데이트를 중단할까 봐 교체를 고려 중이며, 다음 휴대폰은 튼 …",
           "keywords": [
-            "Wix가",
-            "com",
-            "도메인",
-            "이전",
-            "비용을"
+            "테크",
+            "제품을",
+            "둘러싼",
+            "낭비"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
-          "link": "https://news.hada.io/topic?id=39301&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-19T11:44:29.000Z",
+          "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+          "link": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-19T16:43:30.000Z",
           "image": null,
-          "summary": "NestJS 앱을 코드 수정 없이 실행 파일 하나로 만들어주는 빌드 도구를 만들고 있어서 소개드립니다. 아직 pre-alpha라 실서비스에 쓸 단계는 아니고, 피드백을 받고 싶어서 올립니다. 어떤 도구인가요 nest build 대신 npx nest-ultrafast build를 쓰면 ./dist/app 실행 파일 하나가 나옵니다. 실행할 때 Node.js와 node_modules가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다. Nest가 켜질 때마다 반복하던 일(모듈 훑기, 데코레이터 읽기, 의존성 연결)을 빌드할 때 …",
+          "summary": "수십 년간 축적된 공개 AI 연구를 토대로 성장한 Anthropic은 다른 연구자들의 혁신을 막기 위해 일반에 제공하는 모델의 기능을 의도적으로 제한한다는 비판을 받음 재귀적 자기 개선을 인류의 생존을 위협하는 위험으로 보면서도 자사 내부 연구용 모델에는 같은 제한을 적용하지 않음 특히 강력한 AI 모델을 훨씬 적은 연산 자원으로 학습할 수 있게 하는 알고리듬의 발견을 제한 대상으로 삼음 이런 기술적 돌파구는 AI 개발의 민주화를 촉진하고 독립 연구자와 오픈소스 프로젝트가 수조 달러 규모의 기업과 경쟁할 길을 열 수 있음 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "nest",
-            "ultrafast",
-            "NestJS"
+            "Anthropic이",
+            "과학",
+            "연구의",
+            "자유를",
+            "가장"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:13.823Z",
+      "fetchedAt": "2026-12-19T18:07:13.777Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -537,7 +539,7 @@
           "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:14.022Z",
+      "fetchedAt": "2026-12-19T18:07:13.927Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -611,7 +613,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:14.200Z",
+      "fetchedAt": "2026-12-19T18:07:14.176Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -692,7 +694,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:14.269Z",
+      "fetchedAt": "2026-12-19T18:07:14.259Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -791,7 +793,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:16.540Z",
+      "fetchedAt": "2026-12-19T18:07:16.544Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -885,7 +887,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:16.865Z",
+      "fetchedAt": "2026-12-19T18:07:16.872Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -977,7 +979,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:16.927Z",
+      "fetchedAt": "2026-12-19T18:07:16.971Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1076,7 +1078,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:18.035Z",
+      "fetchedAt": "2026-12-19T18:07:18.089Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1119,23 +1121,6 @@
           "summaryKo": null
         },
         {
-          "title": "2026 고성문화예술지원사업 공고 > 통합공지 - 고성문화재단",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWGlMWE50NDFRRFF2Zkp5QVJVZGk5SzNlLUtMNDM3Rmlnekk4dEhsaTQwY0NhamthUjR6NjM4bUFFTUl6TFpwXzA1cWptSzcxNmtn?oc=5",
-          "pubDate": "2026-12-14T22:43:48.000Z",
-          "image": null,
-          "summary": "2026 고성문화예술지원사업 공고 > 통합공지 고성문화재단",
-          "keywords": [
-            "2026",
-            "고성문화예술지원사업",
-            "공고",
-            "통합공지",
-            "고성문화재단"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
           "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
           "pubDate": "2026-12-16T04:50:00.000Z",
@@ -1153,24 +1138,41 @@
           "summaryKo": null
         },
         {
-          "title": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 - 유스연합",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3WXBBcDNBbkNFUldmNi1ZY3A2bHc0R2JLQi16ZmJXNktDS01GNkE0VHg5YU8wVDhOMTltTWtzNDZJbkw1dUQ4d0Y3Sjg4Z29lbU9V?oc=5",
-          "pubDate": "2026-12-19T04:53:29.000Z",
+          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
+          "pubDate": "2026-12-17T07:54:55.000Z",
           "image": null,
-          "summary": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 유스연합",
+          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
           "keywords": [
-            "중부권",
-            "바이오",
-            "중소기업에",
-            "167억9000만원",
-            "지원"
+            "27년",
+            "스마트공장",
+            "구축지원사업",
+            "참여기업",
+            "모집"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tdkJ3R2NPUUgxZGNHQzRSSDZ4S1VJV1ZsTkRCWW5xWldZcTNXR3IwOWNKYjB2U3dDMnY1cW5fNzQ0ZV8tbVB1SDFxSmhjT1lrdUo3NWMwNzBkVXVubzJz?oc=5",
+          "pubDate": "2026-12-18T21:40:00.000Z",
+          "image": null,
+          "summary": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 뉴스1",
+          "keywords": [
+            "전남광주",
+            "광산구",
+            "장애인",
+            "평생학습",
+            "지원사업"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-19T13:52:18.400Z",
+      "fetchedAt": "2026-12-19T18:07:18.634Z",
       "error": null
     }
   },
@@ -1178,72 +1180,72 @@
     {
       "key": "경제",
       "label": "경제",
-      "count": 7,
+      "count": 6,
       "rank": 1,
-      "change": "same"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 2,
-      "rank": 2,
       "change": "same"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 2,
-      "rank": 3,
-      "change": "new"
+      "rank": 2,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 4,
-      "change": "down"
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 5,
-      "change": "down"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 6,
-      "change": "down"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
+      "rank": 6,
+      "change": "up"
+    },
+    {
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 3,
       "rank": 7,
-      "change": "down"
+      "change": "new"
     },
     {
       "key": "공고",
       "label": "공고",
-      "count": 3,
+      "count": 2,
       "rank": 8,
-      "change": "down"
+      "change": "same"
     },
     {
       "key": "벤처투자",
       "label": "벤처투자",
       "count": 2,
       "rank": 9,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 2,
       "rank": 10,
-      "change": "down"
+      "change": "same"
     }
   ],
   "trendingGlobal": [
