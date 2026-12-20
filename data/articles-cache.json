@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T15:34:02.033Z",
+  "collectedAt": "2026-12-20T19:47:32.776Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:54.870Z",
+      "fetchedAt": "2026-12-20T19:47:24.895Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:54.948Z",
+      "fetchedAt": "2026-12-20T19:47:24.946Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:56.084Z",
+      "fetchedAt": "2026-12-20T19:47:26.098Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용량을 줄이며, GPT-6는 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:56.241Z",
+      "fetchedAt": "2026-12-20T19:47:26.252Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,92 +361,90 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
-          "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T15:19:34.000Z",
+          "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+          "link": "https://news.hada.io/topic?id=39366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T19:06:11.000Z",
           "image": null,
-          "summary": "요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다. Claude Code, Cursor, Copilot, Codex, Gemini CLI 등 8개 에이전트를 Git 트레일러로 자동 감지 AI 코드와 사람 코드의 14일 생존율 비교 (2주 안에 지워지거나 다시 쓰이지 않은 비율) 48시간 안에 AI가 같은 파일을 계속 고친 '삽질 핫스팟' 탐지 외부 패키지 0개(Python 표준 라이브러리만), API 키 불필요, README용 SVG 카드와 HTML 리포트 출력 본인 저장소 숫자가 무섭다 …",
+          "summary": "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있음 ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, USB로 연결한 PC가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등으로 연결함 M5Stamp S3와 Gigaset A415 조합에서 양방향 음성 통화를 확인했으며, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였음 현재 단말기 한 대만 사용할 수 있고, SIP 발신 통화는 작동하지만 수신 통화는 발신자에 따라 …",
           "keywords": [
             "Show",
-            "GN:",
-            "git",
-            "ai",
-            "lens"
+            "HN:",
+            "ESP",
+            "DECT",
+            "별도"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
-          "link": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T14:57:47.000Z",
+          "title": "40C3 행사 일정표",
+          "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T19:03:12.000Z",
           "image": null,
-          "summary": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개인 프로젝트에서 코딩 에이전트와 함께 제품을 만들고 운영한 경험이 바탕 모델과 도구가 바뀌면 해당 내용을 고쳐 계속 개정함. 모델명이나 가격처럼 빨리 낡는 정보는 \"기준 시점\" 박스로 따로 표시함 법인 설립, 세무, 투자 유치 같은 일반적인 창업 절차는 다루지 않음 여기서 \"1인\"은 모든 일을 직접 하는 사람이 아니라, 목표와 기준을 정하고 결과를 책임지는 의사결정자 한 명과 실 …",
+          "summary": "40C3가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸 AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 …",
           "keywords": [
-            "AI를",
-            "이용한",
-            "1인",
-            "스타트업",
-            "리서치"
+            "40C3",
+            "행사",
+            "일정표"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
-          "link": "https://news.hada.io/topic?id=39357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T14:32:32.000Z",
+          "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+          "link": "https://news.hada.io/topic?id=39364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T19:00:11.000Z",
           "image": null,
-          "summary": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+          "summary": "펜실베이니아주 전역에 자동 번호판 인식 카메라가 널리 보급됨 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상임 이 추산에는 Flock 카메라뿐 아니라 다른 자동 번호판 인식 장비도 포함됨 서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 Flock Safety 카메라가 설치돼 있음 이들 카메라는 펜실베이니아주의 감시 금지법을 위반하는 것으로 보임 펜실베이니아주 번호판 인식 카메라 보급 현황 Flock 카메라를 비롯한 자동 번호판 인식 장비가 펜실베이니아주 전역에 보급됐으며, 일부 추산에 따르면 그 …",
           "keywords": [
-            "Cloudflare",
-            "핑거프린팅을",
-            "피하려는",
-            "사용자",
-            "차단"
+            "차량",
+            "번호판",
+            "인식",
+            "카메라",
+            "펜실베이니아주"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
-          "link": "https://news.hada.io/topic?id=39356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T13:55:16.000Z",
+          "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+          "link": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T17:32:38.000Z",
           "image": null,
-          "summary": "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로워서 직접 정리해 둔 사이트입니다. 혹시 모를 2차 유출 우려가 없도록 이메일이나 전화번호 같은 개인정보는 일절 입력받지 않고, 각 기업이 올린 공식 유출 조회·공지 링크와 KISA 털린 내 정보 찾기·엠세이퍼 같은 정부 점검 페이지로만 연결했습니다. 2025~2026년 국내 유출 116건을 발생일/보도일 기준으로 볼 수 있고, 월별 추이와 유출 항목별(주민번호·계좌·비밀번호 등) 필터, 공지 지연일 확인 기능을 넣었습니다. 빠진 사건은 사이트 내 '유출 제보'로 남겨주시면 추가하고 있습니다. …",
+          "summary": "AI로 모든 디지털 생산 비용이 0에 수렴하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망 누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음 Anthropic이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 대중의 분노를 유도하는 데 있다고 봄 AI가 직접 만들 수 없는 물리적 제품을 제조하는 comma와 달리, tinygrad는 소프트웨어 부문의 가치가 0이 될 것으로 보고 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "오늘도",
-            "털렸어",
-            "국내"
+            "이미",
+            "너무",
+            "늦었다:",
+            "AI와",
+            "지식재산권의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
-          "link": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T13:36:17.000Z",
+          "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+          "link": "https://news.hada.io/topic?id=39362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T15:46:25.000Z",
           "image": null,
-          "summary": "접속자를 Dario Amodei에게 욕설을 보내는 사람들로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “Dario, fuck you!” 문구가 있음 접속자 수는 루마니아가 1,398명으로 가장 많고 미국 28명, 인도 21명이 뒤를 이음 한국과 일본의 접속자는 각각 9명으로 표시됨 Anthropic과는 제휴 관계가 없는 사이트임 Dario Amodei를 향한 욕설과 실시간 접속 현황 Fuck Dario Amodei는 “🖕Dario, fuck you!”라는 제목 아래 국가별 접속자 수를 나열함 현재 접속자들을 모두 Dario에 …",
+          "summary": "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임 세균의 단백질 합성 장치에서 기존 약물이 표적으로 삼지 않는 부위에 작용해 성장과 생존에 필수적인 단백질 합성을 방해함 분자의 화학 구조를 변형하자 여러 기존 약물에 내성을 보이는 황색포도상구균 등 다른 세균에도 시험관 실험에서 효과를 나타냄 더 효과적인 결핵 치료제 개발의 유망한 출발점이지만, 아직 시험관 실험 단계로 연구진은 다음 단계에서 동물실험으로 효능 …",
           "keywords": [
-            "Dario",
-            "Amodei",
-            "먹어라",
-            "국가별",
-            "실시간"
+            "캐나다",
+            "토양에서",
+            "결핵균을",
+            "표적으로",
+            "항생제"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:56.980Z",
+      "fetchedAt": "2026-12-20T19:47:27.023Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -540,7 +538,7 @@
           "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:57.077Z",
+      "fetchedAt": "2026-12-20T19:47:27.063Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -614,7 +612,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:57.208Z",
+      "fetchedAt": "2026-12-20T19:47:27.216Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -695,7 +693,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:57.264Z",
+      "fetchedAt": "2026-12-20T19:47:27.268Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -794,7 +792,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:33:59.860Z",
+      "fetchedAt": "2026-12-20T19:47:30.759Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -888,7 +886,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:34:00.162Z",
+      "fetchedAt": "2026-12-20T19:47:31.077Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -980,7 +978,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-20T15:34:00.235Z",
+      "fetchedAt": "2026-12-20T19:47:31.143Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1079,7 +1077,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:34:01.478Z",
+      "fetchedAt": "2026-12-20T19:47:32.386Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1139,41 +1137,41 @@
           "summaryKo": null
         },
         {
-          "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
-          "pubDate": "2026-12-16T04:50:00.000Z",
+          "title": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tdkJ3R2NPUUgxZGNHQzRSSDZ4S1VJV1ZsTkRCWW5xWldZcTNXR3IwOWNKYjB2U3dDMnY1cW5fNzQ0ZV8tbVB1SDFxSmhjT1lrdUo3NWMwNzBkVXVubzJz?oc=5",
+          "pubDate": "2026-12-18T21:40:00.000Z",
           "image": null,
-          "summary": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 전업농신문",
+          "summary": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 뉴스1",
           "keywords": [
-            "식품진흥원",
-            "2027년",
-            "기업",
-            "기술지원사업",
-            "공고"
+            "전남광주",
+            "광산구",
+            "장애인",
+            "평생학습",
+            "지원사업"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
-          "pubDate": "2026-12-17T07:54:55.000Z",
+          "title": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 - 경인미래신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSmV6ZWdRNzdLbUJNTGF3a1k2bDBfMTFrZHVESExONE9aX2R6cHg0NmpLRzQ1bGZLUVVBTTdVN2RMckhneDVYaWtwdC1TTGIzUFAxbzNLbW1Lcl9ib0NsdG5B?oc=5",
+          "pubDate": "2026-12-16T09:46:19.000Z",
           "image": null,
-          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
+          "summary": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 경인미래신문",
           "keywords": [
-            "27년",
-            "스마트공장",
-            "구축지원사업",
-            "참여기업",
-            "모집"
+            "안성시",
+            "2027년",
+            "상반기",
+            "영농부산물",
+            "안전처리"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T15:34:02.025Z",
+      "fetchedAt": "2026-12-20T19:47:32.767Z",
       "error": null
     }
   },
@@ -1186,67 +1184,67 @@
       "change": "same"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 2,
-      "change": "new"
-    },
-    {
       "key": "벤처투자",
       "label": "벤처투자",
       "count": 3,
-      "rank": 3,
-      "change": "up"
-    },
-    {
-      "key": "스타트업",
-      "label": "스타트업",
-      "count": 3,
-      "rank": 4,
+      "rank": 2,
       "change": "up"
     },
     {
       "key": "ir",
       "label": "IR",
       "count": 2,
-      "rank": 5,
-      "change": "new"
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "스케일업",
       "label": "스케일업",
       "count": 2,
-      "rank": 6,
-      "change": "new"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 7,
-      "change": "down"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 8,
-      "change": "down"
+      "rank": 6,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 9,
-      "change": "down"
+      "rank": 7,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
+      "rank": 8,
+      "change": "up"
+    },
+    {
+      "key": "special post",
+      "label": "Special Post",
+      "count": 3,
+      "rank": 9,
+      "change": "new"
+    },
+    {
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 3,
       "rank": 10,
-      "change": "down"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
