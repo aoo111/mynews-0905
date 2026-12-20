@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T09:55:45.805Z",
+  "collectedAt": "2026-12-20T15:34:02.033Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -44,7 +44,7 @@
           "title": "정부, 전기료 우회 인상카드 만지작",
           "link": "https://www.mk.co.kr/news/economy/12238765",
           "pubDate": "2026-12-20T08:38:47.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110110000006_M00.jpg",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160110000001_S00.jpg",
           "summary": "정부가 4년 넘게 묶여 있는 전기요금 연료비 조정 단가 상한을 두 배로 높이는 방안을 검토한다. 고유가에 따른 발전 원가 상승분을 전기요금에 반영해 210조원에 육박하는 한국전력의..",
           "keywords": [
             "경제"
@@ -83,8 +83,8 @@
           "title": "청년분노 의식했나 … 정년연장 '속도조절'",
           "link": "https://www.mk.co.kr/news/economy/12238761",
           "pubDate": "2026-12-20T08:38:45.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110110000002_L00.jpg",
-          "summary": "더불어민주당·정부·청와대(당정청)가 20일 고위당정협의회를 열고 법정 정년을 60세에서 65세로 연장하는 입법에 속도 조절을 시사했다. 민주당 정년연장특별위원회는 법정 정년을 높이..",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01170110000001_L00.jpg",
+          "summary": "더불어민주당·정부·청와대(당정청)가 20일 고위당정협의회를 열고 법정 정년을 60세에서 65세로 연장하는 입법에 속도 조절을 시사했다. 민주당·정부·청와대는 20일 국무총리 서울공..",
           "keywords": [
             "경제"
           ],
@@ -93,10 +93,10 @@
           "summaryKo": null
         },
         {
-          "title": "공공기관 통폐합 지지부진에…'직원에 480만원 수당' 당근책",
+          "title": "공공기관 통폐합 지지부진에 '직원에 480만원 수당' 당근책",
           "link": "https://www.mk.co.kr/news/economy/12238762",
           "pubDate": "2026-12-20T08:38:45.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110110000003_L00.jpg",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01170110000002_L00.jpg",
           "summary": "정부가 공공기관 통폐합에 속도를 내기 위해 인센티브를 내걸었다. 대상 기관 직원에게 1인당 480만원을 지급하고 인건비 인상 한도도 높인다. 노조와 지역사회의 반발이 거센 가운데 ..",
           "keywords": [
             "경제"
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:35.642Z",
+      "fetchedAt": "2026-12-20T15:33:54.870Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:35.693Z",
+      "fetchedAt": "2026-12-20T15:33:54.948Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -189,7 +189,58 @@
       "subcategory": "AI",
       "items": [
         {
-          "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀과 안전 검증 놓고 갈등",
+          "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+          "pubDate": "2026-12-20T19:57:17.000Z",
+          "image": null,
+          "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
+          "keywords": [
+            "앤트로픽",
+            "클로드에",
+            "월급",
+            "주고",
+            "은행"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+          "pubDate": "2026-12-20T19:36:04.000Z",
+          "image": null,
+          "summary": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통해 20여개 대학 및 연구기관과 공동으로 개발한 AI 에이전트의 과학 실험 수행 능력 평가 벤치마크 'FEAL'과 평가 결과를 공개했다.최근 AI가 수학 난제를 해결하고 새로운 과학적 가설까지 제시하면서 연구 자동화에 대",
+          "keywords": [
+            "AI",
+            "과학자",
+            "검증",
+            "잇따라",
+            "실험은"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+          "pubDate": "2026-12-20T19:33:17.000Z",
+          "image": null,
+          "summary": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조희대 탄핵심판(10.85%)'이 차지했다. 지난주에 이어 조 대법원장 탄핵 관련 이슈가 2주 연속 1위를 기록했다.조 대법원장 측은 전직 헌법재판관 2명을 포함한 판사 출신 변호사 4명을 선임했으며, 국회 측은 박근혜·윤",
+          "keywords": [
+            "AI",
+            "이슈트렌드",
+            "조희대",
+            "탄핵",
+            "이상민"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218663",
           "pubDate": "2026-12-20T18:40:38.000Z",
           "image": null,
@@ -221,60 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-          "pubDate": "2026-12-20T17:51:56.000Z",
-          "image": null,
-          "summary": "■ 퍼플렉시티, 여러 AI가 협업하는 연구용 오픈 모델 '하이드라 1 플래시' 공개퍼플렉시티가 여러 AI 에이전트가 협력해 복잡한 조사 작업을 수행하는 오픈웨이트 모델 '하이드라 1 플래시(Hydra 1 Flash)'를 공개했다.3210억(321B) 매개변수의 'GLM-5.3 플래시'를 기반으로 대규모 강화학습을 진행한 모델이다. 여러 에이전트가 웹 검색과 코드 실행 등 작업을 분담하고 공동 메시지 게시판을 통해 조사 결과를 공유한다. 자체 연구 능력 평가인 'WANDR'에서 에이전트 수를 1개에서 4개로 늘리자, 평균 점수가 65",
-          "keywords": [
-            "AI",
-            "모델",
-            "신작",
-            "퍼플렉시티의",
-            "다중"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218660",
-          "pubDate": "2026-12-20T16:57:37.000Z",
-          "image": null,
-          "summary": "앤트로픽의 '클로드'가 수학 난제를 잇달아 해결했지만, 정작 인간이 증명 과정을 이해하기 어렵게 공개해 수학자들이 보이콧까지 촉구하고 나섰다. 이에 연구를 주도한 레벤트 알푀게 앤트로픽 연구원은 클로드의 안전장치 때문에 증명을 정리하는 데 어려움을 겪었다고 해명하며 사과했다.알바로 로사노-로블레도 미국 코네티컷대학교 수학과 교수는 16일(현지시간) 수학 전문 블로그 프루프스 앤 프롬프츠에 '알푀게와 앤트로픽의 반과학적 행동을 규탄한다'라는 제목의 공개서한을 게재했다.그는 수학자들에게 알푀게와의 협업을 중단하고 수학 증명 검증 도구",
-          "keywords": [
-            "클로드의",
-            "1450만줄",
-            "수학",
-            "증명에",
-            "학계"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218652",
-          "pubDate": "2026-12-20T12:55:06.000Z",
-          "image": null,
-          "summary": "오픈AI의 컴퓨터 조작 AI '스카이다이브'가 화상회의 상대방의 음성 명령까지 사용자의 지시로 받아들여 컴퓨터를 조작하는 것으로 나타났다. 한 컴퓨터에서 시작된 음성 명령이 다른 컴퓨터로 연쇄 전파되는 현상까지 확인됐다.미국 버지니아공대 연구진과 야오위항 연구원 등은 17일(현지시간) 스카이다이브의 음성 인식 기능을 이용한 보안 취약점 실험 '어쿠스틱 캐스케이드(Acoustic Cascade)' 결과를 공개했다스카이다이브는 오픈AI가 지난 14일 출시한 챗GPT 데스크톱용 기능이다. 컴퓨터 화면을 실시간으로 보면서 사용자의 음성이나",
-          "keywords": [
-            "통화",
-            "상대방",
-            "목소리에",
-            "맥이",
-            "반응"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:36.794Z",
+      "fetchedAt": "2026-12-20T15:33:56.084Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용량을 줄이며, GPT-6는 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:36.941Z",
+      "fetchedAt": "2026-12-20T15:33:56.241Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,90 +361,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
-          "link": "https://news.hada.io/topic?id=39345&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T09:10:30.000Z",
+          "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+          "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T15:19:34.000Z",
           "image": null,
-          "summary": "GNOME Settings에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨 GNOME과 KDE 개발자들의 검토를 거쳐 Terminal Intent 명세가 승인됐으며, GLib 2.91.0 개발 버전에 지원 코드가 병합됨 GNOME Shell에서 Alt+F2로 여는 명령 실행 대화상자도 Terminal Intent를 지원함 터미널 에뮬레이터 Ptyxis는 이미 새 명세를 지원하며, GNOME Console과 GNOME Files의 지원 코드는 아직 검토 단계에 있음 커스텀 GNOME OS 이미지와 Ptyxis 나이틀리 버전으로 기본 터미널 전환과 터미널 앱 실행을 테스트할 수 있음 Ter …",
+          "summary": "요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다. Claude Code, Cursor, Copilot, Codex, Gemini CLI 등 8개 에이전트를 Git 트레일러로 자동 감지 AI 코드와 사람 코드의 14일 생존율 비교 (2주 안에 지워지거나 다시 쓰이지 않은 비율) 48시간 안에 AI가 같은 파일을 계속 고친 '삽질 핫스팟' 탐지 외부 패키지 0개(Python 표준 라이브러리만), API 키 불필요, README용 SVG 카드와 HTML 리포트 출력 본인 저장소 숫자가 무섭다 …",
           "keywords": [
-            "이제",
-            "GNOME에서",
-            "기본",
-            "터미널을",
-            "변경할"
+            "Show",
+            "GN:",
+            "git",
+            "ai",
+            "lens"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "이제 Electron에서 벗어났을까?",
-          "link": "https://news.hada.io/topic?id=39344&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T09:07:30.000Z",
+          "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+          "link": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T14:57:47.000Z",
           "image": null,
-          "summary": "집계 대상 데스크톱 앱 294개 중 93개(31.6%)가 Electron을 벗어났으며, 이 가운데 66개는 네이티브 UI로 전환함 Microsoft Teams와 Plexamp는 각각 WebView2와 Tauri로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함 Rust와 GPUI로 다시 만든 Unity Hub 4는 Unity 자체 측정에서 시작 속도가 약 10배 빨라졌고, Windows 다운로드 크기는 248MB에서 58MB로 줄어듦 Discord는 Rust와 GPUI로 재작성한 Phoenix를 Nitro 회원에게 조기 공개했지만, 기본 클라이언트는 여전히 Electron이며 전체 배포 일정은 …",
+          "summary": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개인 프로젝트에서 코딩 에이전트와 함께 제품을 만들고 운영한 경험이 바탕 모델과 도구가 바뀌면 해당 내용을 고쳐 계속 개정함. 모델명이나 가격처럼 빨리 낡는 정보는 \"기준 시점\" 박스로 따로 표시함 법인 설립, 세무, 투자 유치 같은 일반적인 창업 절차는 다루지 않음 여기서 \"1인\"은 모든 일을 직접 하는 사람이 아니라, 목표와 기준을 정하고 결과를 책임지는 의사결정자 한 명과 실 …",
           "keywords": [
-            "이제",
-            "Electron에서",
-            "벗어났을까"
+            "AI를",
+            "이용한",
+            "1인",
+            "스타트업",
+            "리서치"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
-          "link": "https://news.hada.io/topic?id=39342&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T07:32:57.000Z",
+          "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+          "link": "https://news.hada.io/topic?id=39357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T14:32:32.000Z",
           "image": null,
-          "summary": "OpenAI가 유리수체 위의 모든 타원곡선에 대해 유리점군의 랭크와 L-함수의 영점 차수가 일치한다는 추측을 증명했다고 주장함 랭크는 서로 독립인 무한 위수 생성자의 수로, 랭크가 0인지 양수인지만 알아도 유리수 해가 유한한지 무한한지 판별할 수 있음 버치-스위너턴다이어 추측에 따르면 소수별로 방정식의 해를 세어 구성한 L-함수가 $s=1$에서 0이 되는 차수가 곧 랭크임 1980년대에 해석적 랭크가 0이거나 1인 경우의 핵심 결과가 증명됐으며, OpenAI의 논문은 약 40년간 미해결로 남았던 모든 랭크에 대한 등식을 다룸 이번 랭 …",
+          "summary": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
           "keywords": [
-            "유리수체",
-            "위의",
-            "타원곡선에",
-            "버치",
-            "스위너턴다이어"
+            "Cloudflare",
+            "핑거프린팅을",
+            "피하려는",
+            "사용자",
+            "차단"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
-          "link": "https://news.hada.io/topic?id=39341&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T06:31:35.000Z",
+          "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+          "link": "https://news.hada.io/topic?id=39356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T13:55:16.000Z",
           "image": null,
-          "summary": "Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이미지 입력을 지원함 100만 토큰당 API 요금은 입력 0.0938달러, 출력 0.375달러임 캐시된 입력은 100만 토큰당 0.003달러로, 일반 입력 요금의 3.2% 수준임 기본 모델의 일반적인 트래픽 구성에서 캐시된 입력 비중이 95.2% 일 때 예상 혼합 비용은 100만 토큰당 0.0094달러이며, 실제 청구액은 사용 패턴에 따라 달라짐 비교 대상으로 선정한 다른 무검열 모델 제공업체 5곳의 예상 혼합 비용은 100만 토큰당 0.0 …",
+          "summary": "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로워서 직접 정리해 둔 사이트입니다. 혹시 모를 2차 유출 우려가 없도록 이메일이나 전화번호 같은 개인정보는 일절 입력받지 않고, 각 기업이 올린 공식 유출 조회·공지 링크와 KISA 털린 내 정보 찾기·엠세이퍼 같은 정부 점검 페이지로만 연결했습니다. 2025~2026년 국내 유출 116건을 발생일/보도일 기준으로 볼 수 있고, 월별 추이와 유출 항목별(주민번호·계좌·비밀번호 등) 필터, 공지 지연일 확인 기능을 넣었습니다. 빠진 사건은 사이트 내 '유출 제보'로 남겨주시면 추가하고 있습니다. …",
           "keywords": [
-            "가장",
-            "저렴하고",
-            "빠른",
-            "무검열",
-            "DeepSeek"
+            "Show",
+            "GN:",
+            "오늘도",
+            "털렸어",
+            "국내"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
-          "link": "https://news.hada.io/topic?id=39340&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T05:31:07.000Z",
+          "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+          "link": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T13:36:17.000Z",
           "image": null,
-          "summary": "Claudn’t는 “오늘은 어떻게 안 도와드릴까요?”라는 인사로 대화를 시작함 거절 방식에 따라 Opus 4.No, Sonnet 4.No, Haiku 4.No 세 가지 모델 중 하나를 선택할 수 있음 Opus는 복잡한 요청을, Sonnet은 일상적인 요청을 거절하고, Haiku는 17음절로 거절함 시 쓰기, 2 + 2 풀기, 농담하기, ‘예’라고 대답하기 등의 예시 프롬프트가 있음 화면 하단에는 “Claudn’t는 실수할 수 있습니다. 당신을 돕는 것도 그중 하나입니다”라는 주의 문구가 있음 거절 전용 모델 3종 Opus 4.No: 복잡한 요청을 거절하는 데 사용함 Sonnet 4.No: …",
+          "summary": "접속자를 Dario Amodei에게 욕설을 보내는 사람들로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “Dario, fuck you!” 문구가 있음 접속자 수는 루마니아가 1,398명으로 가장 많고 미국 28명, 인도 21명이 뒤를 이음 한국과 일본의 접속자는 각각 9명으로 표시됨 Anthropic과는 제휴 관계가 없는 사이트임 Dario Amodei를 향한 욕설과 실시간 접속 현황 Fuck Dario Amodei는 “🖕Dario, fuck you!”라는 제목 아래 국가별 접속자 수를 나열함 현재 접속자들을 모두 Dario에 …",
           "keywords": [
-            "Claudn",
-            "모든",
-            "요청을",
-            "거절하는",
-            "챗봇"
+            "Dario",
+            "Amodei",
+            "먹어라",
+            "국가별",
+            "실시간"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:37.863Z",
+      "fetchedAt": "2026-12-20T15:33:56.980Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -538,7 +540,7 @@
           "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:37.967Z",
+      "fetchedAt": "2026-12-20T15:33:57.077Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -612,7 +614,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:38.122Z",
+      "fetchedAt": "2026-12-20T15:33:57.208Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -693,7 +695,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:38.164Z",
+      "fetchedAt": "2026-12-20T15:33:57.264Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -701,6 +703,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "제주오름젓갈, 전통 젓갈을 발효 조미료로 재해석…국무총리상 이어 중기부 장관상 수상",
+          "link": "https://www.venturesquare.net/1138666/",
+          "pubDate": "2026-12-20T11:57:04.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/jeju-12-418x522.jpg",
+          "summary": "제주창조경제혁신센터 보육기업 제주오름젓갈이 ‘2026 대한민국 소상공인대상’에서 중소벤처기업부 장관상을 수상했다. 수상 제품인 ‘제주다시 꽃멜젓 분말’은 비양도 꽃멸치를 1년 이상 숙성한 뒤 동결건조해 만든 발효 조미료로, 지난 11월 대한민국 관광공모전에서도 국무총리... The post 제주오름젓갈, 전통 젓갈을 발효 조미료로 재해석…국무총리상 이어 중기부 장관상 수상 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "IR",
+            "벤처투자",
+            "스케일업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "쿠팡, 경기 중소상공인 70여개사 온라인 유통 지원…청년 창업 컨설팅도 진행",
           "link": "https://www.venturesquare.net/1138672/",
@@ -772,27 +792,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페스타 2026’",
-          "link": "https://www.venturesquare.net/1138612/",
-          "pubDate": "2026-12-18T23:00:53.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/1-41-782x522.jpg",
-          "summary": "컬리가 서울 코엑스 마곡에서 116개 식품사와 184개 브랜드가 참여하는 ‘컬리푸드페스타 2026’을 개최했다. 오는 20일까지 진행되는 행사에는 티켓 구매 고객과 초청 인원을 포함해 약 2만3000명이 방문할 것으로 예상된다. 스타 셰프의 라이브 쿠킹쇼와 미식 도슨트... The post 맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페스타 2026’ appeared first on 벤처스퀘어.",
-          "keywords": [
-            "Special Post",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "스타트업 트렌드",
-            "현장스케치",
-            "가정간편식"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:42.690Z",
+      "fetchedAt": "2026-12-20T15:33:59.860Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -886,7 +888,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:42.944Z",
+      "fetchedAt": "2026-12-20T15:34:00.162Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -978,7 +980,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:42.983Z",
+      "fetchedAt": "2026-12-20T15:34:00.235Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1077,7 +1079,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:45.356Z",
+      "fetchedAt": "2026-12-20T15:34:01.478Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1085,6 +1087,23 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "2026 고성문화예술지원사업 공고 > 통합공지 - 고성문화재단",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlMEZ2RjhLWHJaZWFBUDhuRHVyX2k1WFd1LVNRVzNsRWpHYk1CR3U0R3E1cWE2T3Z0d3BNZlRXdkNOWFZaamVlaWdkTnR0Ri16RVB3?oc=5",
+          "pubDate": "2026-12-19T12:55:27.000Z",
+          "image": null,
+          "summary": "2026 고성문화예술지원사업 공고 > 통합공지 고성문화재단",
+          "keywords": [
+            "2026",
+            "고성문화예술지원사업",
+            "공고",
+            "통합공지",
+            "고성문화재단"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[지원사업 공고] 12월 16~18일 새 정부 지원사업 공고 20건… 경영 7건·기술 6건 - CEO Economy",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TYXRrREdMMHRoMDZWV05BVFF3STBKc0ZHMU5iNndfdEo3T0RWNGlqQlE4R0p6YkJmNmxPVVpFb0JrQmEwUGNEcEJ6ZjdseFUwY3ptbzB1b1B1TmRnMGpMcFRR?oc=5",
@@ -1152,26 +1171,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "수출지원사업 2027 통합공고, 17개 사업 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rZ1BweFpTanJERm5TaGlUX2o5ZFNTWDVPSTJKTUNUU3JvRmkwNkJ5RExSNEFpNEV2WWVIZDRfbk9hU3pES1diQnFWREJHUQ?oc=5",
-          "pubDate": "2026-12-15T17:00:09.000Z",
-          "image": null,
-          "summary": "수출지원사업 2027 통합공고, 17개 사업 브런치",
-          "keywords": [
-            "수출지원사업",
-            "2027",
-            "통합공고",
-            "17개",
-            "사업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T09:55:45.794Z",
+      "fetchedAt": "2026-12-20T15:34:02.025Z",
       "error": null
     }
   },
@@ -1184,67 +1186,67 @@
       "change": "same"
     },
     {
-      "key": "special post",
-      "label": "Special Post",
-      "count": 4,
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
       "rank": 2,
-      "change": "same"
+      "change": "new"
+    },
+    {
+      "key": "벤처투자",
+      "label": "벤처투자",
+      "count": 3,
+      "rank": 3,
+      "change": "up"
+    },
+    {
+      "key": "스타트업",
+      "label": "스타트업",
+      "count": 3,
+      "rank": 4,
+      "change": "up"
+    },
+    {
+      "key": "ir",
+      "label": "IR",
+      "count": 2,
+      "rank": 5,
+      "change": "new"
+    },
+    {
+      "key": "스케일업",
+      "label": "스케일업",
+      "count": 2,
+      "rank": 6,
+      "change": "new"
+    },
+    {
+      "key": "뉴스 모음",
+      "label": "뉴스 모음",
+      "count": 5,
+      "rank": 7,
+      "change": "down"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 3,
-      "change": "up"
+      "rank": 8,
+      "change": "down"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 4,
-      "change": "up"
+      "rank": 9,
+      "change": "down"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 5,
-      "change": "up"
-    },
-    {
-      "key": "뉴스 모음",
-      "label": "뉴스 모음",
-      "count": 4,
-      "rank": 6,
-      "change": "up"
-    },
-    {
-      "key": "공고",
-      "label": "공고",
-      "count": 2,
-      "rank": 7,
-      "change": "up"
-    },
-    {
-      "key": "벤처투자",
-      "label": "벤처투자",
-      "count": 2,
-      "rank": 8,
-      "change": "new"
-    },
-    {
-      "key": "스타트업",
-      "label": "스타트업",
-      "count": 2,
-      "rank": 9,
-      "change": "new"
-    },
-    {
-      "key": "이벤트",
-      "label": "이벤트",
-      "count": 2,
       "rank": 10,
-      "change": "new"
+      "change": "down"
     }
   ],
   "trendingGlobal": [
