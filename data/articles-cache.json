@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T19:47:32.776Z",
+  "collectedAt": "2026-12-20T23:04:16.021Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 21일)",
+          "link": "https://www.mk.co.kr/news/economy/12238797",
+          "pubDate": "2026-12-20T22:00:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261220.8e7e6d1f5cbf4670bde193156537a541_R.jpg",
+          "summary": "1. 올해 1~11월 전국에서 아파트·빌라 등 집합건물을 5년 초과~6년 이하 보유한 뒤 매각한 사람이 6만7680명으로 지난해 같은 기간보다 27.7% 늘었습니다. 코로나19 사..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
+          "link": "https://www.mk.co.kr/news/economy/12238859",
+          "pubDate": "2026-12-20T21:33:15.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261220.b80c705557a14225bd3ade928a6bc4a6_R.jpg",
+          "summary": "해외 부동산 사업 무리한 투자 저축銀 5곳 파산 3.6만명 피해 예보, 캄보디아 정부와 협상 2132억원에 자산 매각 성공 회생법원 통해 추가배당 기대예금보험공사가 과거 부산저축은..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "정부, 전기료 우회 인상카드 만지작",
           "link": "https://www.mk.co.kr/news/economy/12238765",
           "pubDate": "2026-12-20T08:38:47.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "청년분노 의식했나 … 정년연장 '속도조절'",
-          "link": "https://www.mk.co.kr/news/economy/12238761",
-          "pubDate": "2026-12-20T08:38:45.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01170110000001_L00.jpg",
-          "summary": "더불어민주당·정부·청와대(당정청)가 20일 고위당정협의회를 열고 법정 정년을 60세에서 65세로 연장하는 입법에 속도 조절을 시사했다. 민주당·정부·청와대는 20일 국무총리 서울공..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "공공기관 통폐합 지지부진에 '직원에 480만원 수당' 당근책",
-          "link": "https://www.mk.co.kr/news/economy/12238762",
-          "pubDate": "2026-12-20T08:38:45.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01170110000002_L00.jpg",
-          "summary": "정부가 공공기관 통폐합에 속도를 내기 위해 인센티브를 내걸었다. 대상 기관 직원에게 1인당 480만원을 지급하고 인건비 인상 한도도 높인다. 노조와 지역사회의 반발이 거센 가운데 ..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:24.895Z",
+      "fetchedAt": "2026-12-20T23:04:06.157Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:24.946Z",
+      "fetchedAt": "2026-12-20T23:04:06.277Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:26.098Z",
+      "fetchedAt": "2026-12-20T23:04:07.411Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용량을 줄이며, GPT-6는 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:26.252Z",
+      "fetchedAt": "2026-12-20T23:04:07.591Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,90 +361,90 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
-          "link": "https://news.hada.io/topic?id=39366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T19:06:11.000Z",
+          "title": "Ask HN: AI의 미래는 어떨까요?",
+          "link": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T21:45:51.000Z",
           "image": null,
-          "summary": "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있음 ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, USB로 연결한 PC가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등으로 연결함 M5Stamp S3와 Gigaset A415 조합에서 양방향 음성 통화를 확인했으며, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였음 현재 단말기 한 대만 사용할 수 있고, SIP 발신 통화는 작동하지만 수신 통화는 발신자에 따라 …",
+          "summary": "AI가 이미 모든 소프트웨어 업무를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 대한 현실적인 전망이 궁금함 앞으로는 무엇이 경쟁 우위가 될 수 있을지 알고 싶음 어떤 새로운 세상에 접어들고 있으며, 그 안에서 어떤 역학 관계가 형성될지도 궁금함 AI 시대의 경쟁 우위와 미래 AI가 소프트웨어 업무 전반을 능숙하게 수행하고 많은 스타트업까지 잠식하고 있다는 전제에서 현실적인 미래 전망을 구함 앞으로 무엇이 경쟁 우위가 될 수 있을지, 새롭게 펼쳐지는 세상과 …",
           "keywords": [
-            "Show",
+            "Ask",
             "HN:",
-            "ESP",
-            "DECT",
-            "별도"
+            "AI의",
+            "미래는",
+            "어떨까요"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "40C3 행사 일정표",
-          "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T19:03:12.000Z",
+          "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
+          "link": "https://news.hada.io/topic?id=39373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T21:42:51.000Z",
           "image": null,
-          "summary": "40C3가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸 AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 …",
+          "summary": "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류가 유의하게 증가함 65~89세 성인 60명이 완료한 이중맹검 임상시험에서 3개월간 매일 블루베리 한 컵 분량의 동결건조 분말을 섭취한 그룹과 위약군을 비교함 블루베리 섭취군에서는 학습, 기억, 실행 기능, 운동 조절에 관여하는 미상핵과 조가비핵의 혈류도 증가함 뇌의 주요 항산화 물질인 글루타티온 수치에는 변화가 없어, 블루베리 섭취가 항산화 상태보다 뇌 혈류에 더 큰 영향을 미칠 가능성이 …",
           "keywords": [
-            "40C3",
-            "행사",
-            "일정표"
+            "블루베리를",
+            "먹으면",
+            "인지",
+            "기능과",
+            "관련된"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
-          "link": "https://news.hada.io/topic?id=39364&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T19:00:11.000Z",
+          "title": "3FS: 고성능 분산 파일 시스템",
+          "link": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T20:45:11.000Z",
           "image": null,
-          "summary": "펜실베이니아주 전역에 자동 번호판 인식 카메라가 널리 보급됨 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상임 이 추산에는 Flock 카메라뿐 아니라 다른 자동 번호판 인식 장비도 포함됨 서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 Flock Safety 카메라가 설치돼 있음 이들 카메라는 펜실베이니아주의 감시 금지법을 위반하는 것으로 보임 펜실베이니아주 번호판 인식 카메라 보급 현황 Flock 카메라를 비롯한 자동 번호판 인식 장비가 펜실베이니아주 전역에 보급됐으며, 일부 추산에 따르면 그 …",
+          "summary": "AI 학습과 추론을 위해 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 네트워크 대역폭을 결합해 데이터 위치에 구애받지 않는 공유 스토리지를 구축함 CRAQ 체인 복제로 강한 일관성을 보장하며, 익숙한 파일 인터페이스부터 사용자 공간의 고성능 I/O 인터페이스까지 지원함 학습 샘플에 무작위 접근할 수 있어 데이터셋을 미리 읽거나 섞을 필요가 없으며, 대규모 학습 시 고속 병렬 체크포인팅도 가능함 240개 노드로 구성한 프로덕션 클러스터에서 하루 동안 측정한 최대 읽기 대역폭은 4.67 TiB/s, 최대 쓰기 대역폭은 3.23 TiB/s …",
           "keywords": [
-            "차량",
-            "번호판",
-            "인식",
-            "카메라",
-            "펜실베이니아주"
+            "3FS:",
+            "고성능",
+            "분산",
+            "파일",
+            "시스템"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
-          "link": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T17:32:38.000Z",
+          "title": "Ask HN: 여러분은 2027년에 어떤 일이 일어날 것으로 예상하시나요?",
+          "link": "https://news.hada.io/topic?id=39371&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T20:42:11.000Z",
           "image": null,
-          "summary": "AI로 모든 디지털 생산 비용이 0에 수렴하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망 누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음 Anthropic이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 대중의 분노를 유도하는 데 있다고 봄 AI가 직접 만들 수 없는 물리적 제품을 제조하는 comma와 달리, tinygrad는 소프트웨어 부문의 가치가 0이 될 것으로 보고 …",
+          "summary": "2027년에 대한 예측은 긴 문단 대신 목록 형식으로 작성하면 됨 목록의 각 항목에는 예측을 하나씩만 적어야 함 2018년부터 2026년까지는 매년 올라온 예측 글을 확인할 수 있음 그 이전에는 2010~2012년과 2014~2016년의 예측 글이 있음 2013년과 2017년에는 예측 글이 있었는지 불분명함 2027년 예측 작성 방식 긴 문단 대신 목록을 사용하고, 항목마다 예측을 하나씩 작성함 연도별 과거 예측 글 2018~2026년: 2026년, 2025년, 2024년, 2023년, 2022년, 2021년, 2020년, 2019년, 2018년 2017년은 예측 글이 있었는지 불분명함 2014~20 …",
           "keywords": [
-            "이미",
-            "너무",
-            "늦었다:",
-            "AI와",
-            "지식재산권의"
+            "Ask",
+            "HN:",
+            "여러분은",
+            "2027년에",
+            "어떤"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
-          "link": "https://news.hada.io/topic?id=39362&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T15:46:25.000Z",
+          "title": "디지털 수채화 엽서",
+          "link": "https://news.hada.io/topic?id=39369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-20T19:38:18.000Z",
           "image": null,
-          "summary": "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신(saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임 세균의 단백질 합성 장치에서 기존 약물이 표적으로 삼지 않는 부위에 작용해 성장과 생존에 필수적인 단백질 합성을 방해함 분자의 화학 구조를 변형하자 여러 기존 약물에 내성을 보이는 황색포도상구균 등 다른 세균에도 시험관 실험에서 효과를 나타냄 더 효과적인 결핵 치료제 개발의 유망한 출발점이지만, 아직 시험관 실험 단계로 연구진은 다음 단계에서 동물실험으로 효능 …",
+          "summary": "디지털 수채화 엽서",
           "keywords": [
-            "캐나다",
-            "토양에서",
-            "결핵균을",
-            "표적으로",
-            "항생제"
+            "디지털",
+            "수채화",
+            "엽서"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:27.023Z",
+      "fetchedAt": "2026-12-20T23:04:08.469Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -538,7 +538,7 @@
           "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:27.063Z",
+      "fetchedAt": "2026-12-20T23:04:08.633Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -612,7 +612,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:27.216Z",
+      "fetchedAt": "2026-12-20T23:04:08.807Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -693,7 +693,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:27.268Z",
+      "fetchedAt": "2026-12-20T23:04:08.848Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -792,7 +792,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:30.759Z",
+      "fetchedAt": "2026-12-20T23:04:12.752Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -800,6 +800,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "‘모두의 AI’ 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다",
+          "link": "https://platum.kr/archives/301678?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-ai-%25ec%25b6%259c%25ec%258b%259c-%25ec%2582%25ac%25ed%259d%2598-%25ec%2584%25b1%25ec%25a0%2581%25ed%2591%259c-%25eb%2582%25b4%25eb%2585%2584-gpu-%25ec%2598%2588%25ec%2582%25b0%25ec%259d%2580-%25ec%259d%25b4%25ec%259a%25a9-%25ec%258b%25a4%25ec%25a0%2581-%25eb%2594%25b0",
+          "pubDate": "2026-12-19T12:58:35.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-327-1024x517.jpg",
+          "summary": "대국민 AI 서비스 ‘모두의 AI’가 15일 출시 이후 사흘간 하루 평균 203만3,000명의 이용자를 모았다. 과학기술정보통신부 집계에 따르면 이 가운데 실제로 질문(프롬프트)을 입력한 활성 이용자는 하루 평균 63만1,000명으로, 전체 이용자의 약 31%다. 전체 이용자는 서비스에 접속한 사람을 모두 센 수치다. 모바일 앱은 누적 120만1,000건 내려받기를 기록했다. 별도 앱 없이 카카오톡에서 쓰는 카카오 컨소시엄의 ‘톡톡박사’는 이 수치에서 ... 더 읽기",
+          "keywords": [
+            "트렌드",
+            "AI 에이전트",
+            "과학기술정보통신부",
+            "모두의 AI",
+            "에이닷올",
+            "이음큐브"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "전화 걸고 환불받는 AI 비서, 피클에 이용자가 몰린 이유",
           "link": "https://platum.kr/archives/301667?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%2584%25ed%2599%2594-%25ea%25b1%25b8%25ea%25b3%25a0-%25ed%2599%2598%25eb%25b6%2588%25eb%25b0%259b%25eb%258a%2594-ai-%25eb%25b9%2584%25ec%2584%259c-%25ed%2594%25bc%25ed%2581%25b4%25ec%2597%2590-%25ec%259d%25b4%25ec%259a%25a9%25ec%259e%2590%25ea%25b0%2580-%25eb%25aa%25b0%25eb%25a6%25b0-%25ec%259d%25b4%25ec%259c%25a0",
@@ -866,27 +884,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "스타트업 800곳이 거쳐 간 공간, 창업자들이 가져간 것",
-          "link": "https://platum.kr/archives/301561?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-800%25ea%25b3%25b3%25ec%259d%25b4-%25ea%25b1%25b0%25ec%25b3%2590-%25ea%25b0%2584-%25ea%25b3%25b5%25ea%25b0%2584-%25ec%25b0%25bd%25ec%2597%2585%25ec%259e%2590%25eb%2593%25a4%25ec%259d%25b4-%25ea%25b0%2580%25ec%25a0%25b8%25ea%25b0%2584-%25ea%25b2%2583",
-          "pubDate": "2026-12-18T07:06:12.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-311-1024x683.jpg",
-          "summary": "프랑스 파리의 스테이션 F(Station F)는 옛 철도 화물역을 고쳐 2017년 문을 연 스타트업 캠퍼스로, 한 해 1000개가 넘는 스타트업이 이곳에서 일한다. 핀란드 헬싱키의 마리아 01(Maria 01)은 2016년 옛 병원 건물에 문을 연 비영리 캠퍼스이며, 스타트업 230여 곳과 투자사, 기업 파트너가 같은 단지를 쓴다. 싱가포르의 론치패드 원노스(LaunchPad @ One-North)는 2011년 공장 건물 한 동을 창업 공간으로 ... 더 읽기",
-          "keywords": [
-            "스타트업",
-            "경제",
-            "디캠프",
-            "디캠프 배치",
-            "론치패드 원노스",
-            "마리아 01"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:31.077Z",
+      "fetchedAt": "2026-12-20T23:04:13.949Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -978,7 +978,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:31.143Z",
+      "fetchedAt": "2026-12-20T23:04:14.029Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1077,7 +1077,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:32.386Z",
+      "fetchedAt": "2026-12-20T23:04:15.407Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1120,128 +1120,128 @@
           "summaryKo": null
         },
         {
-          "title": "내게 맞는 정책 · 지원 - 지원사업 - 2027년 농산업 단체참가 해외박람회ㆍ시장개척단 참가기업 모집 공고 - 인천광역시",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGNvYzlOTkNlcUpPR0xjMGNZOEVYcWNpZGVVRE5EYy1qVC0zVzBKUVR5NDNyZXVSQ3gzR1JXUUI3MkpGU24yOUxxZWNDbld4T0FucHFlVDlRSFdvZGNrMUlYSndFX052SlFWX1VWMzBiUzdza0lMWUNURmxMMXFBeEcxUU5IRHl5WWhDSUpSYw?oc=5",
-          "pubDate": "2026-12-16T08:12:32.000Z",
+          "title": "#6 공고를 놓쳐서 지원도 못 해봤다면 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIVzV3V0d1MndYZGVubWl0VzRhQ05vQWtGS0M4dmlWWHlOWVdCZEhDWW5HZ0x1a25XOXlDZ3VXMHZ3NFpzSEY0?oc=5",
+          "pubDate": "2026-12-19T08:57:54.000Z",
           "image": null,
-          "summary": "내게 맞는 정책 · 지원 - 지원사업 - 2027년 농산업 단체참가 해외박람회ㆍ시장개척단 참가기업 모집 공고 인천광역시",
+          "summary": "#6 공고를 놓쳐서 지원도 못 해봤다면 브런치",
           "keywords": [
-            "내게",
-            "맞는",
-            "정책",
-            "지원",
-            "지원사업"
+            "#6",
+            "공고를",
+            "놓쳐서",
+            "지원도",
+            "해봤다면"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 - 뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tdkJ3R2NPUUgxZGNHQzRSSDZ4S1VJV1ZsTkRCWW5xWldZcTNXR3IwOWNKYjB2U3dDMnY1cW5fNzQ0ZV8tbVB1SDFxSmhjT1lrdUo3NWMwNzBkVXVubzJz?oc=5",
-          "pubDate": "2026-12-18T21:40:00.000Z",
+          "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
+          "pubDate": "2026-12-16T04:50:00.000Z",
           "image": null,
-          "summary": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 뉴스1",
+          "summary": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 전업농신문",
           "keywords": [
-            "전남광주",
-            "광산구",
-            "장애인",
-            "평생학습",
-            "지원사업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 - 경인미래신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CSmV6ZWdRNzdLbUJNTGF3a1k2bDBfMTFrZHVESExONE9aX2R6cHg0NmpLRzQ1bGZLUVVBTTdVN2RMckhneDVYaWtwdC1TTGIzUFAxbzNLbW1Lcl9ib0NsdG5B?oc=5",
-          "pubDate": "2026-12-16T09:46:19.000Z",
-          "image": null,
-          "summary": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 경인미래신문",
-          "keywords": [
-            "안성시",
+            "식품진흥원",
             "2027년",
-            "상반기",
-            "영농부산물",
-            "안전처리"
+            "기업",
+            "기술지원사업",
+            "공고"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
+          "pubDate": "2026-12-17T07:54:55.000Z",
+          "image": null,
+          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
+          "keywords": [
+            "27년",
+            "스마트공장",
+            "구축지원사업",
+            "참여기업",
+            "모집"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T19:47:32.767Z",
+      "fetchedAt": "2026-12-20T23:04:16.012Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "경제",
-      "label": "경제",
-      "count": 6,
-      "rank": 1,
-      "change": "same"
-    },
-    {
       "key": "벤처투자",
       "label": "벤처투자",
       "count": 3,
-      "rank": 2,
+      "rank": 1,
       "change": "up"
     },
     {
       "key": "ir",
       "label": "IR",
       "count": 2,
-      "rank": 3,
+      "rank": 2,
       "change": "up"
     },
     {
       "key": "스케일업",
       "label": "스케일업",
       "count": 2,
-      "rank": 4,
+      "rank": 3,
       "change": "up"
+    },
+    {
+      "key": "경제",
+      "label": "경제",
+      "count": 5,
+      "rank": 4,
+      "change": "down"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 8,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 3,
       "rank": 9,
-      "change": "new"
+      "change": "same"
     },
     {
-      "key": "지원사업",
-      "label": "지원사업",
+      "key": "공고",
+      "label": "공고",
       "count": 3,
       "rank": 10,
       "change": "new"
