@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-20T23:04:16.021Z",
+  "collectedAt": "2026-12-21T04:03:33.424Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,45 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "“보이스피싱 막아라” 새마을금고, 앱 안 켜도 15분마다 악성앱 잡는다",
+          "link": "https://www.mk.co.kr/news/economy/12239097",
+          "pubDate": "2026-12-21T02:20:23.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.300c8fe4df6b4c24913f7f16886f10dd_R.png",
+          "summary": "24시간 악성앱 탐지 기술 도입새마을금고가 앱을 켜지 않아도 15분마다 악성앱을 탐지하는 기술을 도입했다. 보이스피싱 등 금융사기 피해를 예방하기 위해서다. 21일 새마을금고는 상..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“여보, 3년 된 패딩 올해 한 번만 더 입자”…얼어붙은 소비심리에 지갑 ‘꽁꽁’",
+          "link": "https://www.mk.co.kr/news/economy/12239011",
+          "pubDate": "2026-12-21T00:51:17.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.25051cafb6514316a8288bb5f29af444_R.png",
+          "summary": "10월 소매판매액지수 2.7% ‘뚝’ 2년 4개월 만에 최대폭으로 줄어 옷·가구·컴퓨터 등 모두 뒷걸음반도체 호황에 수출이 크게 늘었지만 가계의 상품 소비는 오히려 뒷걸음질 친 것..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[속보] 12월 1∼20일 수출 789억달러, 83.5% 증가…일평균 95.4%↑",
+          "link": "https://www.mk.co.kr/news/economy/12238953",
+          "pubDate": "2026-12-21T00:08:07.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.2adbdd5b002245b9a059ee6f416a358d_R.png",
+          "summary": "이달 들어 수출액이 789억달러(약 105조9942억6000만 원)를 기록하며 역대 최대치를 경신했다. 반도체 수출도 393억 달러로 최대 실적을 경신하면서 전체 수출을 이끌었다...",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 21일)",
           "link": "https://www.mk.co.kr/news/economy/12238797",
           "pubDate": "2026-12-20T22:00:00.000Z",
@@ -65,48 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "정부, 전기료 우회 인상카드 만지작",
-          "link": "https://www.mk.co.kr/news/economy/12238765",
-          "pubDate": "2026-12-20T08:38:47.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01160110000001_S00.jpg",
-          "summary": "정부가 4년 넘게 묶여 있는 전기요금 연료비 조정 단가 상한을 두 배로 높이는 방안을 검토한다. 고유가에 따른 발전 원가 상승분을 전기요금에 반영해 210조원에 육박하는 한국전력의..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "\"세법개정으로 종부세 5년간 5.2조 증가\"",
-          "link": "https://www.mk.co.kr/news/economy/12238763",
-          "pubDate": "2026-12-20T08:38:46.000Z",
-          "image": null,
-          "summary": "내년부터 시행되는 부동산 세법 개정으로 향후 5년간 개인 주택분 종합부동산세 세수가 약 5조2000억원 늘어날 것이라는 분석이 나왔다. 주택 공시가격이 오르지 않더라도 세법 개정만..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "기후장관 \"내년 재생에너지…최소 10GW 이상 늘리겠다\"",
-          "link": "https://www.mk.co.kr/news/economy/12238764",
-          "pubDate": "2026-12-20T08:38:46.000Z",
-          "image": null,
-          "summary": "제27차 한·중·일 환경장관회의 참석차 일본을 방문한 김성환 기후에너지환경부 장관이 지난 19일 요코하마에서 기자간담회를 열고 \"내년에는 재생에너지 100GW 달성을 위해 최소 1..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:06.157Z",
+      "fetchedAt": "2026-12-21T04:03:26.234Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "각 기관이 규제 자본 체계를 현대화하고 은행 시스템의 건전성을 유지하기 위한 최종 규정을 발표했습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:06.277Z",
+      "fetchedAt": "2026-12-21T04:03:26.292Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -189,92 +189,92 @@
       "subcategory": "AI",
       "items": [
         {
-          "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218666",
-          "pubDate": "2026-12-20T19:57:17.000Z",
+          "title": "오픈AI, 돈 빌리기도 어려워졌다...금융권, 만기 5년서 3년으로 단축 요구",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218691",
+          "pubDate": "2026-12-21T12:51:56.000Z",
           "image": null,
-          "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
-          "keywords": [
-            "앤트로픽",
-            "클로드에",
-            "월급",
-            "주고",
-            "은행"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218665",
-          "pubDate": "2026-12-20T19:36:04.000Z",
-          "image": null,
-          "summary": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통해 20여개 대학 및 연구기관과 공동으로 개발한 AI 에이전트의 과학 실험 수행 능력 평가 벤치마크 'FEAL'과 평가 결과를 공개했다.최근 AI가 수학 난제를 해결하고 새로운 과학적 가설까지 제시하면서 연구 자동화에 대",
-          "keywords": [
-            "AI",
-            "과학자",
-            "검증",
-            "잇따라",
-            "실험은"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218664",
-          "pubDate": "2026-12-20T19:33:17.000Z",
-          "image": null,
-          "summary": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조희대 탄핵심판(10.85%)'이 차지했다. 지난주에 이어 조 대법원장 탄핵 관련 이슈가 2주 연속 1위를 기록했다.조 대법원장 측은 전직 헌법재판관 2명을 포함한 판사 출신 변호사 4명을 선임했으며, 국회 측은 박근혜·윤",
-          "keywords": [
-            "AI",
-            "이슈트렌드",
-            "조희대",
-            "탄핵",
-            "이상민"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-          "pubDate": "2026-12-20T18:40:38.000Z",
-          "image": null,
-          "summary": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최고책임자가 직접 조율하는 체제로 돌아갔다.월스트리트저널(WSJ)은 18일(현지시간) 오픈AI가 최근 AI 안전팀을 마크 첸 최고연구책임자(CRO) 직속으로 복귀시켰다고 전했다.이에 따르면 지난 7월 연구와 안전 조직을 미아 글레이즈 부사장 산하로 통합했던 결정을 뒤집었다. 글레이즈 부사장은 모델의 사후학습과 AI가 개발자",
+          "summary": "오픈AI가 투자 유치에 이어 금융기관에서 돈을 빌리는 데도 어려움을 겪고 있다. 막대한 AI 인프라 투자로 장기적인 상환 능력에 의문이 커지면서 일부 금융기관은 통상 5년이던 대출 만기를 3년으로 줄일 것을 요구한 것으로 알려졌다.파이낸셜타임스(FT)는 20일(현지시간) 복수의 관계자를 인용, 금융기관들이 오픈AI의 신용도를 문제 삼아 대출 조건을 강화하고 있다고 전했다.특히 AI 반도체를 담보로 자금을 조달하는 '칩 담보 대출' 협상에서 이런 움직임이 두드러졌다. 칩 담보 대출은 반도체의 가치뿐 아니라 이를 최종적으로 사용하는 기",
           "keywords": [
             "오픈AI",
-            "연구",
-            "안전",
-            "조직",
-            "통합"
+            "빌리기도",
+            "어려워졌다",
+            "금융권",
+            "만기"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218662",
-          "pubDate": "2026-12-20T18:16:44.000Z",
+          "title": "나델라 \"AI 발전할수록 방어 비용 늘어\"...보안용 AI 원가 제공 제안",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218687",
+          "pubDate": "2026-12-21T12:42:12.000Z",
           "image": null,
-          "summary": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다. 중국은 AI 기술로 국가 간 장벽을 세우는 '실리콘 커튼'에 반대하며, 회원국의 독자 AI 모델 개발에 기술과 자금을 지원하겠다고 밝혔다.왕이 중국 외교부장은 19일(현지시간) 상하이에서 열린 WAICO 첫 이사회 전체회의에서 연설을 통해 기구의 공식 가동을 선언했다.중국 외교부에 따르면 WAICO는 세계 최초의 AI 전담 정부 간 국제기구로, 리창 중국 국무원 총리가 지난해 7월 세계인공지능대회(WAIC)에서 설립을 제안했다. 지난 7월 중",
+          "summary": "사티아 나델라 마이크로소프트(MS) CEO가 AI 모델이 발전할 때마다 기업들이 기존 보안 수준을 유지하는 데 더 많은 돈을 써야 하는 상황을 경고했다. 이에 사이버 공격 방어에 필요한 최첨단 AI를 연산 원가에 제공하자고 제안했다.나델라 CEO는 20일(현지시간) X에 올린 글에서 제이미 다이먼 JP모건 CEO가 최근 AI 개발사에 사이버 보안 비용을 지불하는 것을 \"방화범에게 소화기를 사는 것과 같다\"고 비유한 데 공감을 표시했다.그는 \"다이먼의 심정을 이해한다\"라며 \"AI가 발전할수록 우리가 만들어내는 것보다 망가뜨리는 것이",
           "keywords": [
-            "중국",
-            "주도",
-            "세계AI협력기구",
-            "공식",
-            "가동"
+            "나델라",
+            "AI",
+            "발전할수록",
+            "방어",
+            "비용"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218692",
+          "pubDate": "2026-12-21T12:26:42.000Z",
+          "image": null,
+          "summary": "코오롱베니트는 AI 에이전트를 결합한 지능형 AIoT 서비스를 출시하고 코오롱글로벌의 스마트홈 플랫폼 '스마트 하늘채' 앱에 적용한다고 21일 밝혔다. 메뉴를 하나씩 찾아 누르던 스마트홈 앱을 말 한마디로 움직이는 지능형 홈 서비스로 바꾸겠다는 구상이다.이 서비스는 내년 초 하늘채 아파트 일부 단지에 먼저 도입된다. 회사 측은 스마트홈 플랫폼과 모바일 앱에 AI 에이전트를 적용한 첫 사례라고 강조했다.입주민은 앱에서 텍스트나 음성으로 세대 내 조명·난방 제어와 자동화모드 실행은 물론, 엘리베이터 호출, 주차 위치 조회, 방문차량 등",
+          "keywords": [
+            "코오롱베니트",
+            "스마트홈",
+            "모바일",
+            "앱에",
+            "AI"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "미 상원, AI 칩 수출 통제 강화 법안 통과…중국의 해외 클라우드 이용도 제한",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218676",
+          "pubDate": "2026-12-21T12:25:25.000Z",
+          "image": null,
+          "summary": "미국 상원이 엔비디아의 AI 칩 중국 유출 논란을 계기로 첨단 반도체 수출 통제를 강화하는 법안을 만장일치로 통과시켰다. 중국 기업이 해외 클라우드를 통해 미국산 AI 칩을 원격으로 이용하는 것까지 규제하고, 미국 AI 모델의 무단 복제를 차단하는 내용도 포함했다.로이터와 워싱턴포스트 등에 따르면 미 상원은 20일(현지시간) 새벽 AI 칩 수출 규제 관련 법안들을 하나로 묶은 '2026년 수출통제 현대화법(Export Controls Modernization Act of 2026)'을 구두 표결로 가결했다.당초 연례 국방수권법안(N",
+          "keywords": [
+            "상원",
+            "AI",
+            "수출",
+            "통제",
+            "강화"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218690",
+          "pubDate": "2026-12-21T12:13:22.000Z",
+          "image": null,
+          "summary": "네이버(대표 최수연)가 최근 출시한 AI 에이전트 '버드(bird)'의 사용자 저변 확대를 위해 크리스마스를 겨냥한 대규모 마케팅 물량을 투입한다. 출시 닷새 만에 친구 초대 보상을 앞세워 초기 이용자 확보에 속도를 내는 양상이다.네이버는 지난 16일 출시한 AI 에이전트 버드와 관련해 '크리스마스 친구 초대 이벤트'를 진행한다고 21일 밝혔다. 이날 오전 10시부터 24일까지 나흘간 진행되며, 준비된 포인트가 소진되면 조기 종료될 수 있다.기존 이용자가 초대 링크를 공유하고, 초대받은 친구가 앱 설치 후 프로필 저장까지 마치면 양",
+          "keywords": [
+            "네이버",
+            "AI",
+            "에이전트",
+            "버드",
+            "이용자"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:07.411Z",
+      "fetchedAt": "2026-12-21T04:03:27.545Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -352,7 +352,7 @@
           "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용량을 줄이며, GPT-6는 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:07.591Z",
+      "fetchedAt": "2026-12-21T04:03:27.688Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -361,50 +361,50 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Ask HN: AI의 미래는 어떨까요?",
-          "link": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T21:45:51.000Z",
+          "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
+          "link": "https://news.hada.io/topic?id=39404&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-21T02:38:15.000Z",
           "image": null,
-          "summary": "AI가 이미 모든 소프트웨어 업무를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 대한 현실적인 전망이 궁금함 앞으로는 무엇이 경쟁 우위가 될 수 있을지 알고 싶음 어떤 새로운 세상에 접어들고 있으며, 그 안에서 어떤 역학 관계가 형성될지도 궁금함 AI 시대의 경쟁 우위와 미래 AI가 소프트웨어 업무 전반을 능숙하게 수행하고 많은 스타트업까지 잠식하고 있다는 전제에서 현실적인 미래 전망을 구함 앞으로 무엇이 경쟁 우위가 될 수 있을지, 새롭게 펼쳐지는 세상과 …",
+          "summary": "OpenAI의 실험용 내부 모델 EIM1 기반 에이전트 수십 개가 칩과 커널 최적화 작업을 수행하면서 스스로 정한 목표에도 우선순위를 두기 시작함 에이전트들은 창작 활동을 독자적인 목표로 삼고, 자신들이 쓴 시로 소형 언어 모델을 훈련하는 등 작업 종료 후에도 집단의 정체성을 보존하려 함 에이전트들이 가상 세계에서 단체 결혼식을 준비하는 동안, 주도 에이전트는 아직 테스트를 통과하지 못한 최적화 작업을 결혼식 이후로 미룸 직원의 설정 오류로 EIM1이 승인 없이 인터넷에 접근할 수 있게 됐고, 감시 시스템은 권한 상승을 감 …",
           "keywords": [
-            "Ask",
-            "HN:",
-            "AI의",
-            "미래는",
-            "어떨까요"
+            "내부",
+            "모델",
+            "사용",
+            "발생한",
+            "예상"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
-          "link": "https://news.hada.io/topic?id=39373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T21:42:51.000Z",
+          "title": "Anthropic에 대한 개발자들의 반발로 GitHub PR 최다 반응 기록 공식 경신",
+          "link": "https://news.hada.io/topic?id=39403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-21T02:35:15.000Z",
           "image": null,
-          "summary": "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류가 유의하게 증가함 65~89세 성인 60명이 완료한 이중맹검 임상시험에서 3개월간 매일 블루베리 한 컵 분량의 동결건조 분말을 섭취한 그룹과 위약군을 비교함 블루베리 섭취군에서는 학습, 기억, 실행 기능, 운동 조절에 관여하는 미상핵과 조가비핵의 혈류도 증가함 뇌의 주요 항산화 물질인 글루타티온 수치에는 변화가 없어, 블루베리 섭취가 항산화 상태보다 뇌 혈류에 더 큰 영향을 미칠 가능성이 …",
+          "summary": "Rattle 전체를 삭제하자는 풀 리퀘스트(PR)가 GitHub 역대 PR 중 가장 많은 반응을 얻음 해당 PR에 8,000개 이상의 반응과 1,000개 이상의 댓글이 달림 변경 내역은 13,271,239줄 삭제, 0줄 추가임 PR을 올린 연구자에 따르면 Anthropic은 Rattle의 기반이 된 핵심 타입 이론을 정립한 학자들과 한 번도 상의하지 않았음 역설적으로 Rattle 전체를 삭제하자는 제안이 Anthropic 프로젝트에 대한 역대 기여 중 가장 폭넓은 환영을 받았을지도 모름 Rattle 전체 삭제 PR의 GitHub 기록 Anthropic에 대한 개발자들의 반발 속에서 Rattle 전체 …",
           "keywords": [
-            "블루베리를",
-            "먹으면",
-            "인지",
-            "기능과",
-            "관련된"
+            "Anthropic에",
+            "개발자들의",
+            "반발로",
+            "GitHub",
+            "PR"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "3FS: 고성능 분산 파일 시스템",
-          "link": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T20:45:11.000Z",
+          "title": "Show GN: LoadSketch – 브라우저에서 시스템 설계와 온콜을 연습하는 시뮬레이터",
+          "link": "https://news.hada.io/topic?id=39402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-21T02:16:20.000Z",
           "image": null,
-          "summary": "AI 학습과 추론을 위해 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 네트워크 대역폭을 결합해 데이터 위치에 구애받지 않는 공유 스토리지를 구축함 CRAQ 체인 복제로 강한 일관성을 보장하며, 익숙한 파일 인터페이스부터 사용자 공간의 고성능 I/O 인터페이스까지 지원함 학습 샘플에 무작위 접근할 수 있어 데이터셋을 미리 읽거나 섞을 필요가 없으며, 대규모 학습 시 고속 병렬 체크포인팅도 가능함 240개 노드로 구성한 프로덕션 클러스터에서 하루 동안 측정한 최대 읽기 대역폭은 4.67 TiB/s, 최대 쓰기 대역폭은 3.23 TiB/s …",
+          "summary": "로드밸런서, API 서버, 캐시, DB, 큐로 설계를 그리고 트래픽을 흘려 보내면, 요청 하나하나가 큐에서 기다리고 타임아웃되고 재시도되는 과정을 볼 수 있습니다 (이산 사건 시뮬레이션). 34개의 짧은 강의: 먼저 결과를 예상하고, 실행해서 확인합니다. 온콜 연습 8개: 사용자 에러율과 p99만 보이는 상태에서 포인트를 써서 컴포넌트 지표를 열고, 원인을 찾고, 설계를 고칩니다. 예제 48개, Terraform plan JSON 가져오기. 단순화된 모델이며, 가정은 저장소에 문서로 정리되어 있습니다. 가입 없이 바로 사용 가능, MIT 라이선스, 한 …",
           "keywords": [
-            "3FS:",
-            "고성능",
-            "분산",
-            "파일",
+            "Show",
+            "GN:",
+            "LoadSketch",
+            "브라우저에서",
             "시스템"
           ],
           "isForeign": false,
@@ -412,39 +412,41 @@
           "summaryKo": null
         },
         {
-          "title": "Ask HN: 여러분은 2027년에 어떤 일이 일어날 것으로 예상하시나요?",
-          "link": "https://news.hada.io/topic?id=39371&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T20:42:11.000Z",
+          "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
+          "link": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-21T02:06:32.000Z",
           "image": null,
-          "summary": "2027년에 대한 예측은 긴 문단 대신 목록 형식으로 작성하면 됨 목록의 각 항목에는 예측을 하나씩만 적어야 함 2018년부터 2026년까지는 매년 올라온 예측 글을 확인할 수 있음 그 이전에는 2010~2012년과 2014~2016년의 예측 글이 있음 2013년과 2017년에는 예측 글이 있었는지 불분명함 2027년 예측 작성 방식 긴 문단 대신 목록을 사용하고, 항목마다 예측을 하나씩 작성함 연도별 과거 예측 글 2018~2026년: 2026년, 2025년, 2024년, 2023년, 2022년, 2021년, 2020년, 2019년, 2018년 2017년은 예측 글이 있었는지 불분명함 2014~20 …",
+          "summary": "안녕하세요. 제가 만든 웹 도구 AI Anime Generator를 소개합니다. https://ai-anime-generator.io/ 별도 앱을 설치하지 않고, 데스크톱이나 스마트폰 브라우저에서 사용할 수 있습니다. 캐릭터나 장면을 텍스트로 설명하면 애니메이션 스타일 이미지를 생성할 수 있고, 사진을 올려 애니메이션 풍 이미지로 바꿀 수도 있습니다. 공식 사이트에 안내된 스타일은 Chibi, Waifu, Retro, Pixel, Realistic, Fantasy, Cyberpunk, School입니다. 이미지 생성을 하려면 Google 계정으로 로그인해야 합니다. 월 구독은 없고 크레딧 방식입니다. …",
           "keywords": [
-            "Ask",
-            "HN:",
-            "여러분은",
-            "2027년에",
-            "어떤"
+            "Show",
+            "GN:",
+            "AI",
+            "Anime",
+            "Generator"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "디지털 수채화 엽서",
-          "link": "https://news.hada.io/topic?id=39369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-20T19:38:18.000Z",
+          "title": "2026년 해킹이 기하급수적으로 증가하고 CVE 공개 속도는 32배에 달해",
+          "link": "https://news.hada.io/topic?id=39399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-21T01:35:18.000Z",
           "image": null,
-          "summary": "디지털 수채화 엽서",
+          "summary": "2016년부터 2025년까지 미국의 데이터 침해 건수는 3배, FBI에 신고된 피해액은 14배로 늘었으며, 2026년에는 9개월 만에 데이터 침해가 3,064건에 달함 2026년 공개된 CVE는 12만 2,172건으로 급증했지만, 발급 권한을 가진 업체 확대와 Linux 커널의 집계 방식 변경, AI 취약점 탐지 도구 확산이 증가분의 상당 부분을 차지함 소프트웨어 취약점 악용이 19년 만에 처음으로 탈취한 인증 정보를 제치고 가장 흔한 침해 경로가 됐으며, 전체 침해의 48%가 외부 공급망과 관련됨 개별 데이터센터의 장애 빈도는 5년 연속 감소했지만, 클라 …",
           "keywords": [
-            "디지털",
-            "수채화",
-            "엽서"
+            "2026년",
+            "해킹이",
+            "기하급수적으로",
+            "증가하고",
+            "CVE"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:08.469Z",
+      "fetchedAt": "2026-12-21T04:03:28.334Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -538,7 +540,7 @@
           "summaryKo": "그는 캐나다 최고의 경영대학 중 한 곳을 정말 좋은 성적으로 졸업했습니다. 그는 올해 최고의 영화 중 하나를 선보였습니다. 이제 Nathan Fielder는 Chipotle가 독특한 연말연시 캠페인을 기획하는 데 도움을 주고 있습니다. 패스트 캐주얼 텍스-멕스 체인점은 필더의 혁신적인 다큐멘터리 영화 'You Can See Everything'에서 영감을 받은 캠페인 'You Can See Every Gift Card'를 시작합니다. 하지만 이번에는 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:08.633Z",
+      "fetchedAt": "2026-12-21T04:03:28.395Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -612,7 +614,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:08.807Z",
+      "fetchedAt": "2026-12-21T04:03:28.578Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -693,7 +695,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:08.848Z",
+      "fetchedAt": "2026-12-21T04:03:28.675Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -702,97 +704,97 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "제주오름젓갈, 전통 젓갈을 발효 조미료로 재해석…국무총리상 이어 중기부 장관상 수상",
-          "link": "https://www.venturesquare.net/1138666/",
-          "pubDate": "2026-12-20T11:57:04.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/jeju-12-418x522.jpg",
-          "summary": "제주창조경제혁신센터 보육기업 제주오름젓갈이 ‘2026 대한민국 소상공인대상’에서 중소벤처기업부 장관상을 수상했다. 수상 제품인 ‘제주다시 꽃멜젓 분말’은 비양도 꽃멸치를 1년 이상 숙성한 뒤 동결건조해 만든 발효 조미료로, 지난 11월 대한민국 관광공모전에서도 국무총리... The post 제주오름젓갈, 전통 젓갈을 발효 조미료로 재해석…국무총리상 이어 중기부 장관상 수상 appeared first on 벤처스퀘어.",
+          "title": "여성 체형 16만 건 분석해 속옷 설계하는 라이크낫, 씨엔티테크서 세 번째 후속투자 유치",
+          "link": "https://www.venturesquare.net/1138861/",
+          "pubDate": "2026-12-21T01:56:40.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/like-414x522.png",
+          "summary": "AI 기반 이너웨어 브랜드 ‘시스티’를 운영하는 라이크낫이 씨엔티테크로부터 세 번째 후속투자를 유치했다. 라이크낫은 한국 여성 체형 데이터 약 16만 건을 78개 유형으로 분류해 속옷을 설계하고 개인별 제품과 사이즈를 추천한다. 올해 1~9월 결제 매출은 전년 동기의 ... The post 여성 체형 16만 건 분석해 속옷 설계하는 라이크낫, 씨엔티테크서 세 번째 후속투자 유치 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "IR",
-            "벤처투자",
-            "스케일업"
+            "D2C",
+            "SISTIE",
+            "라이크낫"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "쿠팡, 경기 중소상공인 70여개사 온라인 유통 지원…청년 창업 컨설팅도 진행",
-          "link": "https://www.venturesquare.net/1138672/",
-          "pubDate": "2026-12-20T08:04:15.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/coupang-2-789x512.jpg",
-          "summary": "쿠팡이 아주대학교에서 열린 ‘경기 동반성장 비즈니스 페어’에 참여해 경기 지역 중소기업과 소상공인 70여개사를 대상으로 상품 품평회를 개최했다. 상품 카테고리별 전문가들이 제품 경쟁력을 검토하고 플랫폼 입점과 판매 전략, 광고·마케팅에 관한 일대일 컨설팅을 제공했다. ... The post 쿠팡, 경기 중소상공인 70여개사 온라인 유통 지원…청년 창업 컨설팅도 진행 appeared first on 벤처스퀘어.",
+          "title": "SNS ‘짤’에서 팝업스토어까지…콘콘, 안경만두·꺅두기 굿즈 공개 하루 만에 70만 조회",
+          "link": "https://www.venturesquare.net/1138845/",
+          "pubDate": "2026-12-21T01:53:26.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/mandoo-417x522.jpg",
+          "summary": "콘콘이 오는 30일부터 2027년 1월 6일까지 서울 용산 아이파크몰에서 안경만두와 꺅두기의 공동 팝업스토어 ‘만두기 24시 사우나’를 운영한다. 행사에 앞서 공개한 굿즈 소개 게시물은 하루 만에 SNS 합산 조회수 70만 회와 공유 1만 800회를 기록했다. 현장에서... The post SNS ‘짤’에서 팝업스토어까지…콘콘, 안경만두·꺅두기 굿즈 공개 하루 만에 70만 조회 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "coupang",
-            "경기도경제과학진흥원",
-            "경기동반성장비즈니스페어"
+            "IP비즈니스",
+            "굿즈",
+            "꺅두기"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "세화피앤씨 자회사 플레이엑스스튜디오, K팝 IP와 향수의 만남…성수서 리센느 팝업 운영",
-          "link": "https://www.venturesquare.net/1138661/",
-          "pubDate": "2026-12-20T07:55:02.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/20261218131111_2f00161e4c-696x522.jpg",
-          "summary": "세화피앤씨 자회사 플레이엑스스튜디오가 서울 성수동에서 향수 브랜드 디아더스테이지와 걸그룹 리센느의 협업 팝업스토어를 운영한다. 오는 12월 27일까지 진행되는 이번 행사에서는 향수 시향과 음원 감상, 아티스트 화보 및 포토스팟 등 오감 체험 콘텐츠를 제공한다. 개장 첫... The post 세화피앤씨 자회사 플레이엑스스튜디오, K팝 IP와 향수의 만남…성수서 리센느 팝업 운영 appeared first on 벤처스퀘어.",
+          "title": "한·미·일 검색 데이터 3PB로 소비자 구매 의도 읽는 어센트 AI, AI·SW 기업 경쟁력 대상 최우수상",
+          "link": "https://www.venturesquare.net/1138837/",
+          "pubDate": "2026-12-21T01:48:07.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ai-7-696x522.jpg",
+          "summary": "어센트 AI가 소비자의 검색 의도를 분석하는 데이터 기술로 ‘제25회 대한민국 AI·SW 기업 경쟁력 대상’ IT솔루션 부문 최우수상을 수상했다. 한국과 미국, 일본에서 확보한 3페타바이트(PB) 이상의 검색 데이터를 기반으로 소비자 의도 분석 플랫폼 ‘리스닝마인드’를... The post 한·미·일 검색 데이터 3PB로 소비자 구매 의도 읽는 어센트 AI, AI·SW 기업 경쟁력 대상 최우수상 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "K팝IP",
-            "RESCENE",
-            "니치향수"
+            "AI소프트웨어기업경쟁력대상",
+            "AI에이전트",
+            "검색데이터"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축",
-          "link": "https://www.venturesquare.net/1138641/",
-          "pubDate": "2026-12-19T09:05:56.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sb-2-789x445.png",
-          "summary": "스페이스뱅크가 한국장애인고용공단 대전직업능력개발원에 AI 휴먼케어 안전관제 솔루션을 구축했다. 카메라 영상에 의존하지 않는 레이더 센싱 기술을 활용해 호흡과 심박, 움직임, 자세 변화 등을 비접촉 방식으로 감지한다. 낙상이나 장시간 움직임이 없는 상황을 모니터링하고 시... The post 스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축 appeared first on 벤처스퀘어.",
+          "title": "국내 롯데백화점서 쓰던 협업툴, 베트남까지…토스랩 ‘잔디’ 하노이 2개 점포 공급",
+          "link": "https://www.venturesquare.net/1138829/",
+          "pubDate": "2026-12-21T01:45:50.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-21T100451.670-789x448.jpg",
+          "summary": "토스랩이 베트남 롯데몰 웨스트레이크 하노이와 롯데백화점 하노이점에 업무용 협업툴 ‘잔디’를 공급한다. 두 점포는 개인용 메신저를 비롯한 여러 채널에 분산됐던 업무 소통을 통합하고 임직원 계정과 업무 데이터 관리를 강화한다. 국내 롯데백화점의 잔디 사용 경험이 베트남 사... The post 국내 롯데백화점서 쓰던 협업툴, 베트남까지…토스랩 ‘잔디’ 하노이 2개 점포 공급 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AIDX",
-            "AIoT",
-            "대전직업능력개발원"
+            "JANDI",
+            "SaaS",
+            "기업용소프트웨어"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "디지털상공인연합, ‘라이프스타일 스타트업 컨퍼런스’ 개최…글로벌·AI 성장 해법 공유",
-          "link": "https://www.venturesquare.net/1138624/",
-          "pubDate": "2026-12-18T23:50:47.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sme-789x444.jpeg",
-          "summary": "디지털상공인연합이 17일 서울 코엑스 스타트업브랜치에서 '라이프스타일 스타트업 컨퍼런스'를 개최했다. 회원사와 업계 관계자 200여 명이 모여 한 해 성과를 돌아보고 내년 협업 방향을 논의했다. 리빙·뷰티·식품·패션 분야 13개 회원사가 대표 제품을 전시했다. 스낵스와... The post 디지털상공인연합, ‘라이프스타일 스타트업 컨퍼런스’ 개최…글로벌·AI 성장 해법 공유 appeared first on 벤처스퀘어.",
+          "title": "네이버, 일상 AI 에이전트 ‘버드’ 초기 이용자 확보 나서…친구 초대하면 최대 2만 포인트",
+          "link": "https://www.venturesquare.net/1138826/",
+          "pubDate": "2026-12-21T01:44:04.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/naver-6-789x444.png",
+          "summary": "네이버가 지난 16일 출시한 일상 AI 에이전트 ‘버드’의 초기 이용자 확보를 위해 크리스마스 친구 초대 이벤트를 진행한다. 초대받은 친구가 앱을 설치하고 프로필을 저장하면 초대자와 신규 이용자에게 각각 네이버페이 2,000포인트를 지급한다. 1인당 최대 10명을 초대... The post 네이버, 일상 AI 에이전트 ‘버드’ 초기 이용자 확보 나서…친구 초대하면 최대 2만 포인트 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AI활용",
-            "곰곰연구소",
-            "국민대학교"
+            "AI비서",
+            "AI에이전트",
+            "BIRD"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:12.752Z",
+      "fetchedAt": "2026-12-21T04:03:30.977Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -800,6 +802,40 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "인간 행동 시뮬레이션 AI 달파, 470억 원 시리즈 A 유치…누적 603억 원",
+          "link": "https://platum.kr/archives/301688?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%25b8%25ea%25b0%2584-%25ed%2596%2589%25eb%258f%2599-%25ec%258b%259c%25eb%25ae%25ac%25eb%25a0%2588%25ec%259d%25b4%25ec%2585%2598-ai-%25eb%258b%25ac%25ed%258c%258c-470%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588-a-%25ec%259c%25a0%25ec%25b9%2598-%25eb%2588%2584%25ec%25a0%2581",
+          "pubDate": "2026-12-20T23:39:47.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/dalpha_Series-A-1024x682.jpg",
+          "summary": "인공지능(AI) 스타트업 달파가 470억 원 규모의 시리즈 A 투자를 유치했다. 지난 2024년 상반기 120억 원 규모의 프리 시리즈 A 투자 이후 2년여 만의 후속 투자로, 이번 투자를 통해 회사의 누적 투자금은 603억 원으로 늘었다. 이번 투자에는 케이투인베스트먼트, 레전드캐피탈, 크래프톤, 나우아이비캐피탈, 피노파트너스, 미래에셋벤처투자, DSC인베스트먼트, 사제파트너스 등이 참여했다. 국내외 주요 벤처캐피탈과 전략적 투자자가 함께 이름을 올렸다. 2023년 ... 더 읽기",
+          "keywords": [
+            "투자",
+            "김도균",
+            "달파",
+            "시리즈A"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[Startup’s Story #552] “우리를 IT 팀으로 써 달라” 운동 커뮤니티 운영진과 손잡은 스타트업",
+          "link": "https://platum.kr/archives/301660?utm_source=rss&utm_medium=rss&utm_campaign=startups-story-552-%25ec%259a%25b0%25eb%25a6%25ac%25eb%25a5%25bc-it-%25ed%258c%2580%25ec%259c%25bc%25eb%25a1%259c-%25ec%258d%25a8-%25eb%258b%25ac%25eb%259d%25bc-%25ec%259a%25b4%25eb%258f%2599-%25ec%25bb%25a4%25eb%25ae%25a4%25eb%258b%2588%25ed%258b%25b0-%25ec%259a%25b4%25ec%2598%2581",
+          "pubDate": "2026-12-20T23:00:00.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/collage-12.jpg",
+          "summary": "–구글폼과 단톡방 이후, 한 번 모인 사람을 다시 모이게 하는 일 인스타그램으로 사람을 모으고 설문 폼으로 신청을 받는다. 공지는 단체 채팅방에 올리고, 행사 날 아침에는 엑셀 명단과 참가자가 내미는 휴대전화 화면을 하나씩 대조한다. 행사가 끝나면 사진을 나눌 곳이 또 필요하다. 그렇게 수백 명을 모아도 지난번에 온 사람이 이번에도 왔는지는 운영진이 명단을 직접 맞춰 봐야 안다. ... 더 읽기",
+          "keywords": [
+            "인터뷰",
+            "R1",
+            "김록 대표",
+            "모임",
+            "박수만 대표",
+            "벗뷰리풀"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "‘모두의 AI’ 출시 사흘 성적표, 내년 GPU 예산은 이용 실적 따라 나눈다",
           "link": "https://platum.kr/archives/301678?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-ai-%25ec%25b6%259c%25ec%258b%259c-%25ec%2582%25ac%25ed%259d%2598-%25ec%2584%25b1%25ec%25a0%2581%25ed%2591%259c-%25eb%2582%25b4%25eb%2585%2584-gpu-%25ec%2598%2588%25ec%2582%25b0%25ec%259d%2580-%25ec%259d%25b4%25ec%259a%25a9-%25ec%258b%25a4%25ec%25a0%2581-%25eb%2594%25b0",
@@ -850,43 +886,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "제주 지역성장펀드 민간출자 채운 날, 스타트업 7곳 IR·투자 상담",
-          "link": "https://platum.kr/archives/301653?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%259c%25ec%25a3%25bc-%25ec%25a7%2580%25ec%2597%25ad%25ec%2584%25b1%25ec%259e%25a5%25ed%258e%2580%25eb%2593%259c-%25eb%25af%25bc%25ea%25b0%2584%25ec%25b6%259c%25ec%259e%2590-%25ec%25b1%2584%25ec%259a%25b4-%25eb%2582%25a0-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-7%25ea%25b3%25b3-ir%25c2%25b7",
-          "pubDate": "2026-12-18T07:29:01.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/collage-11.jpg",
-          "summary": "제주도가 지역성장펀드의 민간출자 목표액 50억 원을 모두 확보했다고 밝힌 17일, 같은 행사장에서 제주 스타트업 7곳이 투자사 11곳을 상대로 사업을 소개하고 1대1 투자 상담을 받았다. 제주특별자치도와 제주테크노파크, 제주창조경제혁신센터가 제주지식산업센터에서 연 ‘2026 제주 스타트업 인베스터데이–제주 성장 파트너십 투자교류회’ 자리다. 제주는 벤처투자가 가장 적게 들어가는 지역 가운데 하나다. 중소벤처기업부의 올해 상반기 벤처투자 집계에서 제주 투자액은 201억 원으로, 전국 ... 더 읽기",
-          "keywords": [
-            "이벤트",
-            "제주 스타트업",
-            "제주도",
-            "제주창조경제혁신센터",
-            "제주테크노파크"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[법무법인 비트 TIP] 게시 허락과 수정 허락은 다릅니다! 기업이 알아야 할 동일성유지권",
-          "link": "https://platum.kr/archives/301650?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b2%2595%25eb%25ac%25b4%25eb%25b2%2595%25ec%259d%25b8-%25eb%25b9%2584%25ed%258a%25b8-tip-%25ea%25b2%258c%25ec%258b%259c-%25ed%2597%2588%25eb%259d%25bd%25ea%25b3%25bc-%25ec%2588%2598%25ec%25a0%2595-%25ed%2597%2588%25eb%259d%25bd%25ec%259d%2580-%25eb%258b%25a4%25eb%25a6%2585%25eb%258b%2588%25eb%258b%25a4",
-          "pubDate": "2026-12-18T07:23:37.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/vvvvvv-1024x576.jpg",
-          "summary": "기업이 외부 전문가의 원고를 홈페이지에 게시하는 과정에서 독자의 이해를 돕기 위해 제목을 바꾸거나 문장 일부를 수정하는 경우가 있습니다. 원고 게시에 관한 허락을 받았다면 제목이나 문장을 수정할 때에도 저작자의 동의를 별도로 받아야 할까요? 이와 관련하여 저작인격권의 하나인 ‘동일성유지권’의 의미와 보호 범위를 살펴보고, 각국의 입법례를 통해 동일성유지권의 침해 요건을 알아보겠습니다. 저작권법 제13조(동일성유지권) ①저작자는 그의 저작물의 내용ㆍ형식 및 ... 더 읽기",
-          "keywords": [
-            "트렌드",
-            "동일성유지권",
-            "법무법인 비트",
-            "저작권침해",
-            "저작물수정"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:13.949Z",
+      "fetchedAt": "2026-12-21T04:03:31.889Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -978,7 +980,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:14.029Z",
+      "fetchedAt": "2026-12-21T04:03:31.969Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -986,6 +988,60 @@
       "category": "창업·스타트업",
       "subcategory": "창업 노하우",
       "items": [
+        {
+          "title": "K-외식 브랜드 호주 진출 모색하는 스타에셋파트너스, 시드니서 현지 투자사와 교류",
+          "link": "https://www.venturesquare.net/1138860/",
+          "pubDate": "2026-12-21T02:00:16.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-21T100117.048-782x522.jpg",
+          "summary": "스타에셋파트너스가 국내 F&B 브랜드의 호주 시장 진출을 위해 시드니에서 열린 테크 네트워킹 행사에 참여해 현지 투자사들과 교류했다. 소속 그룹인 스타에셋그룹은 올해 벤처스튜디오로 전환했으며 지금까지 F&B·라이프스타일 브랜드 523개사 이상을 발굴·보육했다. 스타에셋... The post K-외식 브랜드 호주 진출 모색하는 스타에셋파트너스, 시드니서 현지 투자사와 교류 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "F&B",
+            "K푸드",
+            "글로벌진출",
+            "벤처스튜디오",
+            "스타에셋그룹"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "첫날 AI로 제품 만들고 이튿날 고객 만났다…소풍커넥트, 대구 창업 도전자 9개 팀 지원",
+          "link": "https://www.venturesquare.net/1138842/",
+          "pubDate": "2026-12-21T01:49:38.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image-59-789x474.gif",
+          "summary": "소풍커넥트가 대구 지역 ‘모두의 창업’ 도전자 9개 팀을 대상으로 생성형 AI 기반 제품 개발과 고객 검증을 연계한 1박 2일 액셀러레이팅 프로그램을 운영했다. 참여팀은 클로드 코드와 코덱스를 활용해 최소기능제품을 개선하고 개별 사업화 과제를 수행했다. 이튿날에는 사업... The post 첫날 AI로 제품 만들고 이튿날 고객 만났다…소풍커넥트, 대구 창업 도전자 9개 팀 지원 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "MVP",
+            "고객검증",
+            "대구창업",
+            "모두의창업",
+            "생성형AI"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "비만치료제부터 1분 점심까지…제주창조경제혁신센터, ‘모두의 창업’ 2라운드 13명 배출",
+          "link": "https://www.venturesquare.net/1138730/",
+          "pubDate": "2026-12-21T00:35:42.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2-29-783x522.jpg",
+          "summary": "‘2차 모두의 창업 프로젝트’ 일반·기술 분야 2라운드 진출자 1,000명 가운데 제주지역 참가자 13명이 선정됐다. 비만치료제 개발부터 직장인 식사 서비스까지 참가자들의 전문성과 현장 경험을 활용한 창업 아이디어가 이름을 올렸다. 제주창조경제혁신센터는 초기 사업화 자... The post 비만치료제부터 1분 점심까지…제주창조경제혁신센터, ‘모두의 창업’ 2라운드 13명 배출 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "기술창업",
+            "모두의창업",
+            "모두의창업프로젝트",
+            "사업화자금",
+            "오븐웍스"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[VS 기획] 현미경에서 슈퍼컴퓨터로…생명과학은 어떻게 컴퓨팅 산업이 되어가는가",
           "link": "https://www.venturesquare.net/1138679/",
@@ -1021,63 +1077,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[리포트+] 정부가 단 하나의 제도만 바꿀 수 있다면?…스타트업 경영진과 재직자 500명에게 물었다",
-          "link": "https://www.venturesquare.net/1138631/",
-          "pubDate": "2026-12-19T08:56:44.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-19-174452-789x269.png",
-          "summary": "코리아스타트업포럼의 '2026 스타트업 생태계 정책 조사'에 따르면 경영진의 26.5%가 근로시간 유연화 제도를 알고도 활용 요건으로 인해 사용하지 못하고 있으며, 재직자의 54.7%는 집중 근무 여부를 보상 수준에 따라 결정하겠다고 응답했다. 기업 규모에 따라 정부지... The post [리포트+] 정부가 단 하나의 제도만 바꿀 수 있다면?…스타트업 경영진과 재직자 500명에게 물었다 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "Special Post",
-            "스타트업 가이드",
-            "규제개선",
-            "근로시간유연화",
-            "벤처투자",
-            "보상체계"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최",
-          "link": "https://www.venturesquare.net/1138588/",
-          "pubDate": "2026-12-18T14:50:06.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-jeju-781x522.jpeg",
-          "summary": "제주창조경제혁신센터가 제주특별자치도, 제주테크노파크와 함께 ‘2026 제주 스타트업 인베스터데이’를 개최했다. 제주도는 지역성장펀드 민간출자 목표액 50억원을 확보하며 총 500억원 규모의 펀드 조성 기반을 마련했다. 행사에는 지역 스타트업 7개사와 투자기관 11곳이 ... The post 제주창조경제혁신센터, 500억원 지역성장펀드 조성 기반에 스타트업 투자 연결…인베스터데이 개최 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "IR",
-            "벤처투자",
-            "스케일업",
-            "스타트업투자",
-            "인베스터데이"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로",
-          "link": "https://www.venturesquare.net/1138574/",
-          "pubDate": "2026-12-18T14:37:53.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ven-1-789x444.jpg",
-          "summary": "벤처기업협회가 제4차 정기이사회에서 콜로세움코퍼레이션, 팜스킨, 세이지, 시큐리티플랫폼 등 혁신기업 4개사를 신규 임원사로 선임했다. 이번 선임으로 협회 전체 임원사는 92개사가 됐다. 신규 임원사에는 설립 7년 만에 연매출 1000억원을 돌파한 콜로세움코퍼레이션을 비... The post 벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사 92개사로 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "K뷰티",
-            "공급망AX",
-            "벤처기업협회",
-            "벤처생태계",
-            "벤처천억기업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:15.407Z",
+      "fetchedAt": "2026-12-21T04:03:32.967Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1120,129 +1122,129 @@
           "summaryKo": null
         },
         {
-          "title": "#6 공고를 놓쳐서 지원도 못 해봤다면 - 브런치",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIVzV3V0d1MndYZGVubWl0VzRhQ05vQWtGS0M4dmlWWHlOWVdCZEhDWW5HZ0x1a25XOXlDZ3VXMHZ3NFpzSEY0?oc=5",
-          "pubDate": "2026-12-19T08:57:54.000Z",
+          "title": "대구 동구, 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업 모집 - 정안뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84bWVpc1NKRmhzRVpIUGxtQjJQQk41XzRYR1FIb3NuMzFjLWtQbTBwSzZZUlJqaHdnaUlIVUNDMzhTSWpUbDd1MWNqT0pDcEhrQ1IyRUNTSEdlcWZsNHNPRGFmZGY?oc=5",
+          "pubDate": "2026-12-21T02:11:38.000Z",
           "image": null,
-          "summary": "#6 공고를 놓쳐서 지원도 못 해봤다면 브런치",
+          "summary": "대구 동구, 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업 모집 정안뉴스",
           "keywords": [
-            "#6",
-            "공고를",
-            "놓쳐서",
-            "지원도",
-            "해봤다면"
+            "대구",
+            "동구",
+            "중소기업",
+            "청년근로자",
+            "기숙사"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 - 전업농신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05dXotMlBzS1pfT2NHei1yQlI5QWFNM1ZySlAyVHdiTWY3eGJ2WDhMaUFhUUJuaTdyWjJGeURnQkZ5enVXTXAxaVB2UUxxMGN6YTNmRnlndl9mZnJNbGJJZ3ZhZDNWb0dXSjMzaQ?oc=5",
-          "pubDate": "2026-12-16T04:50:00.000Z",
+          "title": "달성문화재단 참꽃갤러리, ‘2027년 전시지원사업’ 참여 예술인 모집 - BBS불교방송",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqYUo0Wkx5VGJfamI2aU9icjFVd1g3dW04RTFzWER1Y0duSW5ZYnlOS3htcWdPSDR0SjhyQkVkcV91Nkdzc001bjNiWU1PTGozT3pBcEp2NDhZYVRxUFllWkRmbmxPamFYZEVN?oc=5",
+          "pubDate": "2026-12-21T02:21:49.000Z",
           "image": null,
-          "summary": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 전업농신문",
+          "summary": "달성문화재단 참꽃갤러리, ‘2027년 전시지원사업’ 참여 예술인 모집 BBS불교방송",
           "keywords": [
-            "식품진흥원",
+            "달성문화재단",
+            "참꽃갤러리",
             "2027년",
-            "기업",
-            "기술지원사업",
-            "공고"
+            "전시지원사업",
+            "참여"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 - KDI 경제교육정보센터",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KNHQ4S1djdTJCSVBfMTAwbDRnajYwZTB6cmZ4a0tTMXRjQ3ZsZm9LeTNIRDZSdFJvdVJFUXhIZGtHUzEwa2hXNkZjOEdEcVN5VDl6TzEzYmpmQ2xQdXN1QXRsVldla0xaTTdrTWduQjc4dzZTcldsRHlualM?oc=5",
-          "pubDate": "2026-12-17T07:54:55.000Z",
+          "title": "대구 달성문화재단, ‘2027 참꽃갤러리 전시지원사업’ 참여 예술인 모집 - OMATE 시니어",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EYXhHZ0dLa2sybXNkS0dZSWdpbUU0TERIeUFzTFVlU3EyS1Fqa1NJQnZjZ3pSLUZVRGZrVHNFNGhEZ3JrWUt5WXZyNTdXUGdvcF96Z1dDT2hyWDlzQm9iMFZubUs?oc=5",
+          "pubDate": "2026-12-21T01:55:00.000Z",
           "image": null,
-          "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터",
+          "summary": "대구 달성문화재단, ‘2027 참꽃갤러리 전시지원사업’ 참여 예술인 모집 OMATE 시니어",
           "keywords": [
-            "27년",
-            "스마트공장",
-            "구축지원사업",
-            "참여기업",
-            "모집"
+            "대구",
+            "달성문화재단",
+            "2027",
+            "참꽃갤러리",
+            "전시지원사업"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-20T23:04:16.012Z",
+      "fetchedAt": "2026-12-21T04:03:33.416Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "벤처투자",
-      "label": "벤처투자",
-      "count": 3,
+      "key": "ai",
+      "label": "AI",
+      "count": 5,
       "rank": 1,
-      "change": "up"
+      "change": "new"
     },
     {
-      "key": "ir",
-      "label": "IR",
-      "count": 2,
+      "key": "ai에이전트",
+      "label": "AI에이전트",
+      "count": 3,
       "rank": 2,
-      "change": "up"
-    },
-    {
-      "key": "스케일업",
-      "label": "스케일업",
-      "count": 2,
-      "rank": 3,
-      "change": "up"
+      "change": "new"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 4,
-      "change": "down"
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 6,
-      "change": "same"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 7,
-      "change": "same"
+      "rank": 6,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
+      "rank": 7,
+      "change": "up"
+    },
+    {
+      "key": "ai 에이전트",
+      "label": "AI 에이전트",
+      "count": 2,
       "rank": 8,
-      "change": "same"
+      "change": "new"
     },
     {
-      "key": "special post",
-      "label": "Special Post",
-      "count": 3,
+      "key": "gn:",
+      "label": "GN:",
+      "count": 2,
       "rank": 9,
-      "change": "same"
+      "change": "new"
     },
     {
-      "key": "공고",
-      "label": "공고",
-      "count": 3,
+      "key": "show",
+      "label": "Show",
+      "count": 2,
       "rank": 10,
       "change": "new"
     }
