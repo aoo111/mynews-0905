@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T13:31:07.358Z",
+  "collectedAt": "2026-12-22T20:13:34.059Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "신탁 전문가가 뜯어본 버핏의 유언장 … “한국선 절대 안 되는 게 있네” [버핏의 유언장②]",
+          "link": "https://www.mk.co.kr/news/economy/12240488",
+          "pubDate": "2026-12-22T20:00:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/22/rcv.YNA.20261202.PAF20261202129101009_R.jpg",
+          "summary": "워런 버핏의 마지막 투자(2) 한국식 적용법투자계의 큰 어른 워런 버핏이 후세에 값진 교훈을 남기고 12월 1일(현지시간) 떠났다. 버핏 본인이 검소하게 생활하면서 평생 벌어들인 ..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“알바보다 못 번다” 위기의 자영업자들 … 이달에 꼭 챙겨야 할 혜택은",
+          "link": "https://www.mk.co.kr/news/economy/12240440",
+          "pubDate": "2026-12-22T20:00:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.c73c655fd2124d4a8ae50bb773194342_R.jpg",
+          "summary": "자영업자가 챙길 연말정산한 달에 300만 원이 남는 식당이 있다. 이 집은 장사가 잘된다고 볼 수 있을까? 부부가 직원을 두지 않고 하루 열 시간씩, 한 달에 26일을 일했다고 하..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "美, 한국 등 동맹국에 방산 기술이전 문턱 낮춘다…내년 2월 시행",
           "link": "https://www.mk.co.kr/news/business/12240747",
           "pubDate": "2026-12-22T13:02:53.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[포토] 2026년을 빛낸 금융인들",
-          "link": "https://www.mk.co.kr/news/economy/12240626",
-          "pubDate": "2026-12-22T08:45:53.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01160101000002_L00.jpg",
-          "summary": "",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "\"소비·고용 늘어날 것\"… 성장률 전망치 높였다",
-          "link": "https://www.mk.co.kr/news/economy/12240599",
-          "pubDate": "2026-12-22T08:42:29.000Z",
-          "image": null,
-          "summary": "정부가 22일 발표한 '2027년 경제정책방향'에서 올해 실질 국내총생산(GDP) 성장률을 3.8%, 내년 성장률을 3.9%로 제시했다. 지난 7월 하반기 경제성장전략을 발표했을 ..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:53.930Z",
+      "fetchedAt": "2026-12-22T20:13:16.697Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:53.984Z",
+      "fetchedAt": "2026-12-22T20:13:16.758Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:55.189Z",
+      "fetchedAt": "2026-12-22T20:13:17.836Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,45 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "pubDate": "2026-12-22T19:00:00.000Z",
+          "image": null,
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "keywords": [
+            "Product"
+          ],
+          "isForeign": true,
+          "titleKo": "새로운 금융 서비스용 ChatGPT가 GPT-6.3 Astra로 더욱 스마트해졌습니다.",
+          "summaryKo": "GPT-6.3 Astra를 탑재한 새로운 ChatGPT for Financial Services를 만나보세요. 더 강력한 금융 추론, 향상된 금융 검색, 기업 심사 도구, 확장된 금융 데이터를 제공합니다."
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "link": "https://openai.com/index/openai-safety-cases-update",
+          "pubDate": "2026-12-22T12:00:00.000Z",
+          "image": null,
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "keywords": [
+            "Safety and Alignment"
+          ],
+          "isForeign": true,
+          "titleKo": "OpenAI의 안전성 검토 접근 방식에 대한 업데이트",
+          "summaryKo": "OpenAI는 안전성 입증 자료를 사용하여 훈련 실행을 시작하거나 일시 중지할 시기를 결정합니다. 팀이 정렬, 억제 및 모니터링을 평가하는 방법을 설명합니다."
+        },
+        {
+          "title": "Opening an OpenAI Office in Canada",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "pubDate": "2026-12-22T00:00:00.000Z",
+          "image": null,
+          "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "keywords": [
+            "Company"
+          ],
+          "isForeign": true,
+          "titleKo": "캐나다에 OpenAI 사무실 개설",
+          "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
+        },
         {
           "title": "Introducing OpenAI Voyager",
           "link": "https://openai.com/index/voyager",
@@ -307,48 +346,9 @@
           "isForeign": true,
           "titleKo": "GPT-Ada, 물리학자들이 수십 년 된 문제를 해결하는 데 도움을 주다",
           "summaryKo": "두 건의 사전 인쇄본에서 물리학자들은 GPT-Ada가 어떻게 가속 팽창하는 우주를 모델링하고 실시간으로 표준 모형을 시뮬레이션하는 데 한 걸음 더 다가갈 수 있도록 도왔는지 설명합니다."
-        },
-        {
-          "title": "The next generation of game development",
-          "link": "https://openai.com/index/next-generation-game-development",
-          "pubDate": "2026-12-21T05:44:00.000Z",
-          "image": null,
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "keywords": [
-            "Publication"
-          ],
-          "isForeign": true,
-          "titleKo": "차세대 게임 개발",
-          "summaryKo": "OpenAI는 GPT-Ada를 사용하여 2주 만에 두 가지 게임을 제작했습니다. 저희는 영화 제작자들과 함께 CRITTERZ를 각색하고 Bite Size Town을 처음부터 만들었습니다."
-        },
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "pubDate": "2026-12-21T00:00:00.000Z",
-          "image": null,
-          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "keywords": [
-            "Startup"
-          ],
-          "isForeign": true,
-          "titleKo": "Hebbia는 GPT-6.3을 사용하여 40% 적은 단계로 올바른 답변을 얻습니다.",
-          "summaryKo": "GPT-6.3 Astra를 통해 Hebbia는 거래 팀이 수치를 종합하는 데 드는 시간을 줄이고 수치의 의미를 파악하는 데 더 많은 시간을 할애할 수 있도록 지원합니다."
-        },
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "pubDate": "2026-12-21T00:00:00.000Z",
-          "image": null,
-          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "keywords": [
-            "Product"
-          ],
-          "isForeign": true,
-          "titleKo": "Daybreak에 GPT‑6.2 사이버 및 사이버 크리티컬 모델을 소개합니다",
-          "summaryKo": "취약점 연구 및 바이너리 리버스 엔지니어링을 위한 OpenAI의 최신 사이버 보안 모델인 GPT-6.2 Cyber를 만나보세요. Daybreak Red를 통해 선공개됩니다."
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:55.334Z",
+      "fetchedAt": "2026-12-22T20:13:24.155Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,91 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?",
-          "link": "https://news.hada.io/topic?id=39507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-22T13:02:09.000Z",
+          "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
+          "link": "https://news.hada.io/topic?id=39518&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-22T19:31:44.000Z",
           "image": null,
-          "summary": "2000년대 초 Flash로 돈을 벌었던 웹 개발자 Esther Weidauer는 Flash 퇴출을 Steve Jobs 한 사람의 공으로 돌리면 수천 명의 웹 개발자가 수년간 해 온 일이 역사에서 빠진다고 지적함 웹 이용자가 급증하면서 고질적인 보안 문제를 안고 있던 Flash 플러그인을 계속 배포하기에는 위험이 너무 커졌음 JavaScript와 브라우저 API가 발전하면서 플러그인 없이도 복잡한 웹 앱을 만들 길이 열렸고, 브라우저에 아직 없는 기능은 개발자들이 직접 구현해 메움 개발자들은 Flash 없이 같은 기능을 만드는 데 왜 더 많은 노력이 드는지 제품 …",
+          "summary": "CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 4~8주 만에 관절이 건강한 상태로 돌아왔다고 발표함 미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함 연골이나 뼈에 큰 구멍이 생긴 경우에는 몸속의 세포를 손상 부위로 끌어들여 빈 곳을 채우는 단백질 혼합물을 별도로 개발함 인공관절 치환술을 받은 환자에게서 채취한 세포에서도 재생 효과를 관찰했으나, 2026년 4월 발표 당시 사람을 대상으 …",
           "keywords": [
-            "Flash를",
-            "죽인",
-            "공은",
-            "Steve",
-            "Jobs가"
+            "골관절염으로",
+            "손상된",
+            "관절",
+            "동물실험에서",
+            "주사"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선",
-          "link": "https://news.hada.io/topic?id=39505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-22T11:38:08.000Z",
+          "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
+          "link": "https://news.hada.io/topic?id=39517&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-22T18:31:55.000Z",
           "image": null,
-          "summary": "Git 프로젝트가 3.0 출시가 가까워졌음을 알리기 위해 2.56.1 이후 중간 버전 번호를 건너뛰고 Git 2.98을 출시함 Git 3.0부터 새 저장소의 객체 ID는 SHA-256, 브랜치와 태그 저장 형식은 reftable이 기본값이 되며 소스 빌드에는 Rust가 필요할 예정 Git 2.98은 푸시와 페치 때 변경된 디렉터리만 탐색해 객체 누락 여부를 검사하는 증분 방식을 추가했으며, 기본값은 기존 전체 검사 방식임 GitHub가 자동 선택 모드를 적용한 대형 모노레포 11곳에서 검사에 쓰는 CPU 시간이 68~98% 줄었고, 일부 저장소의 서버 측 푸시 처리 시간 중 …",
+          "summary": "Anthropic은 Claude Opus 5.6 이용 시 자사 API와 클라우드 서비스 모두에서 데이터 보관을 기본 요건으로 명시함 기존에 데이터 미보관(Zero Data Retention, ZDR) 설정을 쓰고 있어도 Opus 5.6에서 유지할 자격이 있는지 전환 전에 확인해야 함 ZDR 적용 자격이 없으면 Claude API는 데이터 보관을 켤 때까지 Opus 5.6 요청에 오류를 반환함 Opus 5.6과 Sonnet 5.6에서는 구조화된 출력이 지정한 스키마와 일치한다는 보장도 사라짐 두 모델 모두 추론 요약을 실시간으로 나눠 보내지 않고 요약 하나가 완성될 때마다 한꺼번에 전송함 …",
           "keywords": [
-            "Git",
-            "98",
-            "출시",
-            "기본값",
-            "변경"
+            "Claude",
+            "Opus",
+            "예외",
+            "대상이",
+            "아니면"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
-          "link": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-22T11:35:08.000Z",
+          "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
+          "link": "https://news.hada.io/topic?id=39516&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-22T17:43:29.000Z",
           "image": null,
-          "summary": "AI 관련 토론을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음",
+          "summary": "SAT 솔버 MARK 개발자가 실험 코드를 기존 솔버에 통합해 달라고 Astra에 요청했다가 거절당함 개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임 이날 SAT 문제를 다항 시간에 풀 수 있을지 새로운 관점에서 접근할 아이디어를 떠올림 AI와 함께 아이디어의 수학적 근거를 검토하고 실험 코드를 작성해 예비 테스트까지 진행함 개발자가 Astra에 통합을 요청하며 업로드한 코드는 이미 작동하는 상태였음 네 달간의 협업 끝에 남긴 말 MARK 개발자가 Hacker News에 남긴 글은 “네 달을 함께 작업했는데, 오늘 우리가 맞닥뜨 …",
           "keywords": [
-            "Ask",
-            "HN:",
-            "AI",
-            "글을",
-            "제외한"
+            "Astra",
+            "SAT",
+            "솔버",
+            "MARK에",
+            "실험"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
-          "link": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-22T10:55:35.000Z",
+          "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
+          "link": "https://news.hada.io/topic?id=39515&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-22T17:40:29.000Z",
           "image": null,
-          "summary": "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기 브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행 MCP 서버 내장: Claude Code·Codex에 등록하면 에이전트가 코드를 고치면서 작업 폴더의 .flow 파일을 갱신하고, 열어 둔 편집기가 바뀐 단계를 바로 다시 그림 도구 5개: get_canvas, read_flow, audit_flow, write_flow, open_canvas 편집기는 127.0.0.1로만 연결, 문서를 외부 서버로 보내지 않음 사람이 화면에서 고친 내용은 에이전트 …",
+          "summary": "자궁내막과 비슷한 조직이 자궁 밖에서 자라는 자궁내막증은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음 월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움 자궁내막증 세포는 암세포처럼 세포 사멸을 피하고, 면역세포가 보내는 사멸 신호를 오히려 생존과 증식에 활용함 일부 난소암과 유전자 돌연변이를 공유하지만, 자궁내막증이 있는 사람의 난소암 절대위험 증가폭은 1.2%포인트로 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "MUMU",
-            "코딩",
-            "에이전트가"
+            "양성",
+            "질환인",
+            "자궁내막증은",
+            "암과",
+            "어디까지"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Anthropic Max 구독을 해지합니다",
-          "link": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-22T10:30:58.000Z",
+          "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
+          "link": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-22T17:37:29.000Z",
           "image": null,
-          "summary": "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음 더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함",
+          "summary": "Mistral AI가 분야별 과학자와 AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery를 출범시킴 연구자가 소속 기관이나 컴퓨팅 예산에 구애받지 않고 최첨단 AI를 쓸 수 있도록 모델 가중치와 연구 방법론, 데이터셋, 추론 기록을 공개하는 방침 Mistral 자체 평가에서 Mistral 5 Nano는 학생용 노트북 한 대에서 3달러 미만으로 에르되시 문제 풀이 4개를 생성함 물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고, 논문과 CUDA 구현을 바탕으로 입자 수 …",
           "keywords": [
-            "Anthropic",
-            "Max",
-            "구독을",
-            "해지합니다"
+            "Mistral",
+            "과학",
+            "연구용",
+            "공개",
+            "AI와"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:55.995Z",
+      "fetchedAt": "2026-12-22T20:13:24.976Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -449,6 +450,22 @@
       "category": "유튜브·크리에이터",
       "subcategory": "크리에이터 경제",
       "items": [
+        {
+          "title": "“Misinfo-Wrapped” reveals the misleading and deceptive YouTube videos you watched this year",
+          "link": "https://www.tubefilter.com/2026/12/22/misinfo-wrapped-youtube-misinformation-recap-mit-media-lab/",
+          "pubDate": "2026-12-22T17:59:31.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/misinfo-wrapped.jpg",
+          "summary": "With year-end retrospectives like Spotify Wrapped and YouTube Recap, social media companies revisit the cultural phenomena that defined the previous 12 months. The MIT Media Lab has a different goal for its end-of-year look-back: The research unit is trying to tell you how much misinformation you encountered on YouTube in 2026. That’s the gist of Misinfo-Wrapped, a project that exposes […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Industry",
+            "misinfo-wrapped",
+            "misinformation",
+            "MIT"
+          ],
+          "isForeign": true,
+          "titleKo": "'허위 정보 Wrapped'는 올해 시청하신 오해를 불러일으키고 기만적인 YouTube 동영상을 보여줍니다.",
+          "summaryKo": "Spotify Wrapped 및 YouTube Recap과 같은 연말 결산 콘텐츠를 통해 소셜 미디어 기업들은 지난 12개월을 정의한 문화적 현상을 되돌아봅니다. MIT 미디어 랩은 연말 결산에 대해 다른 목표를 가지고 있습니다. 이 연구 부서는 2026년에 YouTube에서 여러분이 접한 허위 정보의 양을 알려드리려고 합니다. 이것이 […]를 폭로하는 프로젝트인 Misinfo-Wrapped의 핵심입니다. 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
+        },
         {
           "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026",
           "link": "https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/",
@@ -511,27 +528,9 @@
           "isForeign": true,
           "titleKo": "YouTube는 동영상 소유자가 아닌 채널에서 콜라보레이션을 더 눈에 띄게 표시하고 있습니다.",
           "summaryKo": "콜라보레이션은 YouTube 문화의 핵심 요소이므로, 플랫폼에서는 이러한 동영상의 가시성을 높이기 위한 조치를 취하고 있습니다. 2027년부터 콜라보는 동영상을 직접 업로드하지 않는 크리에이터를 포함하여 참여 크리에이터의 채널에 자동으로 게시됩니다. YouTube는 지원 페이지를 업데이트하여 이 변경 사항을 공개했습니다 […] 더 많은 흥미로운 소식을 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "TikTok’s next original microdrama is a festive fright",
-          "link": "https://www.tubefilter.com/2026/12/18/tiktok-made-by-us-the-knock-christmas-horror-movie/",
-          "pubDate": "2026-12-19T01:09:14.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/the-knock.jpg",
-          "summary": "At first, it seems like a Hallmark movie. A cheerful couple unpacks moving boxes in their new house, their Christmas tree glittering in the background. The air is light and full of possibilities. This home is going to be their fresh start. A new life together. Then someone knocks on their door. Thus begins TikTok […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Platforms",
-            "Adam Rose",
-            "Made By Us Studios",
-            "Microseries",
-            "PineDrama",
-            "Rachel Stavis"
-          ],
-          "isForeign": true,
-          "titleKo": "TikTok의 다음 오리지널 마이크로드라마는 축제 같은 공포입니다.",
-          "summaryKo": "처음에는 Hallmark 영화처럼 보입니다. 활기찬 부부가 새집에서 이삿짐 상자를 풀고 있습니다. 배경에는 크리스마스트리가 반짝이고 있습니다. 분위기는 가볍고 가능성으로 가득합니다. 이 집은 두 사람의 새로운 출발이 될 것입니다. 함께하는 새로운 삶. 그런데 누군가 그들의 문을 두드립니다. 이렇게 TikTok이 시작됩니다 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:56.047Z",
+      "fetchedAt": "2026-12-22T20:13:27.411Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -605,7 +604,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:56.173Z",
+      "fetchedAt": "2026-12-22T20:13:27.548Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -686,7 +685,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:56.219Z",
+      "fetchedAt": "2026-12-22T20:13:27.599Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -694,6 +693,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "우주에서 AI가 신약 개발 실험한다…스페이스린텍, 중기부 DCP 선정으로 2028년 CRO 상용화 추진",
+          "link": "https://www.venturesquare.net/1139490/",
+          "pubDate": "2026-12-22T13:31:51.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sapce-783x522.jpg",
+          "summary": "우주 바이오 플랫폼 기업 스페이스린텍이 중소벤처기업부의 딥테크 챌린지 프로젝트(DCP) 생태계혁신형 주관기관으로 선정됐다. 국제우주정거장과 누리호 등을 활용한 실증 경험을 바탕으로 노타, 모빌린트 등과 피지컬 AI 기반 우주의약 자율실험 플랫폼을 개발한다. 2028년 ... The post 우주에서 AI가 신약 개발 실험한다…스페이스린텍, 중기부 DCP 선정으로 2028년 CRO 상용화 추진 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "CDMO",
+            "DCP",
+            "국제우주정거장"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "15년간 연탄 1만 7,500장 나눴다…아이티아이즈, 임직원 참여형 ESG 경영 실천",
           "link": "https://www.venturesquare.net/1139489/",
@@ -765,27 +782,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "가장 ‘나다운 집’은 어디일까…오늘의집, 1,739곳 중 ‘2026 올해의집’ 10곳 선정",
-          "link": "https://www.venturesquare.net/1139412/",
-          "pubDate": "2026-12-22T11:52:32.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/zip-5-783x522.jpg",
-          "summary": "오늘의집이 홈·리빙 크리에이터 어워드 ‘2026 올해의집’의 최종 수상작 10곳과 특별상 수상작 4곳을 선정했다. 올해는 역대 최다인 1,739건의 작품이 출품됐으며, 이용자 1만 1,902명의 투표와 전문가 심사를 통해 거주자의 취향과 생활 방식이 돋보이는 공간을 선... The post 가장 ‘나다운 집’은 어디일까…오늘의집, 1,739곳 중 ‘2026 올해의집’ 10곳 선정 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "2026올해의집",
-            "공간디자인",
-            "라이프스타일"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:31:00.701Z",
+      "fetchedAt": "2026-12-22T20:13:30.671Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -875,7 +874,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:31:00.894Z",
+      "fetchedAt": "2026-12-22T20:13:30.999Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -967,7 +966,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-22T13:31:00.940Z",
+      "fetchedAt": "2026-12-22T20:13:31.107Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1066,7 +1065,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:31:06.944Z",
+      "fetchedAt": "2026-12-22T20:13:32.693Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1109,16 +1108,16 @@
           "summaryKo": null
         },
         {
-          "title": "내게 맞는 정책 · 지원 - 지원사업 - [인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고 - 인천광역시",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVhPazhTdlg2SXFScDdoMVJwaXRRQjAxRmlfcEF3VGhjckZ2bHVTLVVqdGRnWXFIalhmTi01azZGMFFtR3h6S3QwLVhUcUFVVFBPdjFTa25PNERfM0d0SDdDdGg5YXREcVpZV2JSSElFSUFzQ1dDQUtkeEpoa0RoWFVDUWdtcFRmcC1XeE9KQQ?oc=5",
-          "pubDate": "2026-12-20T11:51:23.000Z",
+          "title": "중기부·산업부, 2027년 R&D 지원사업 통합공고 시행 - 한스경제",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSmJpaUZGZ2RoUlc0bFZtNVVaTi04eHphME5wTEtfeGFER08tOFl2RnVfUTBjY2dGSEh2eTJ3MVRfZlFqVlBBWW51YlhBYS10eWNWNXctQ3VGSTUwMXRpNWRoVlpYV0Nka0Zn0gFvQVVfeXFMTzZYNGRWQ28zMWx2bjVZT0ZMRWNVQ2pHZndtM3hXMm12dFluamVaSElfOVlIYndLLV9Zb2x0REVBR3g1bzlSd0VhLUEtbE1rVXpMWXkzaEhHM0VZVGZfa3dJeDlMSi1UM3g0WEYxSk44?oc=5",
+          "pubDate": "2026-12-22T07:56:53.000Z",
           "image": null,
-          "summary": "내게 맞는 정책 · 지원 - 지원사업 - [인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고 인천광역시",
+          "summary": "중기부·산업부, 2027년 R&D 지원사업 통합공고 시행 한스경제",
           "keywords": [
-            "내게",
-            "맞는",
-            "정책",
-            "지원",
+            "중기부",
+            "산업부",
+            "2027년",
+            "R&D",
             "지원사업"
           ],
           "isForeign": false,
@@ -1160,7 +1159,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-22T13:31:07.349Z",
+      "fetchedAt": "2026-12-22T20:13:33.167Z",
       "error": null
     }
   },
@@ -1170,67 +1169,67 @@
       "label": "경제",
       "count": 7,
       "rank": 1,
-      "change": "up"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 2,
-      "rank": 2,
-      "change": "down"
-    },
-    {
-      "key": "출시",
-      "label": "출시",
-      "count": 2,
-      "rank": 3,
       "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 4,
+      "rank": 2,
       "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 5,
+      "rank": 3,
       "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 6,
+      "rank": 4,
       "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 7,
+      "rank": 5,
       "change": "up"
     },
     {
       "key": "지원사업",
       "label": "지원사업",
       "count": 4,
-      "rank": 8,
+      "rank": 6,
       "change": "up"
+    },
+    {
+      "key": "중기부",
+      "label": "중기부",
+      "count": 3,
+      "rank": 7,
+      "change": "new"
+    },
+    {
+      "key": "2027년",
+      "label": "2027년",
+      "count": 2,
+      "rank": 8,
+      "change": "new"
     },
     {
       "key": "기술사업화",
       "label": "기술사업화",
       "count": 2,
       "rank": 9,
-      "change": "new"
+      "change": "same"
     },
     {
-      "key": "이벤트",
-      "label": "이벤트",
+      "key": "산업부",
+      "label": "산업부",
       "count": 2,
       "rank": 10,
       "change": "new"
@@ -1310,12 +1309,12 @@
       "labelKo": "차트"
     },
     {
-      "key": "platforms",
-      "label": "Platforms",
+      "key": "strictlyvc mountain view",
+      "label": "StrictlyVC Mountain View",
       "count": 2,
       "rank": 10,
-      "change": "same",
-      "labelKo": "플랫폼"
+      "change": "new",
+      "labelKo": "StrictlyVC 마운틴뷰"
     }
   ]
 }
