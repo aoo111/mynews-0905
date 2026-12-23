@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T17:01:39.965Z",
+  "collectedAt": "2026-12-23T22:36:10.636Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "증시 조정·반도체 불확실성에 소비심리 3개월째 하락…8개월 만에 최저",
+          "link": "https://www.mk.co.kr/news/economy/12241839",
+          "pubDate": "2026-12-23T21:28:33.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.431558160a444d24ac72e82f454e9243_R.jpg",
+          "summary": "국내외 증시 조정과 반도체 업황 불확실성 등의 영향으로 소비자심리가 석 달 연속 하락했다. 주택가격 상승 기대가 큰 폭으로 꺾였고 고용시장에 대한 전망도 악화했다. 한국은행이 24..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명",
+          "link": "https://www.mk.co.kr/news/economy/12241817",
+          "pubDate": "2026-12-23T21:06:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.2d8c1b35f0b9403596fb4ab93e09bffb_R.jpg",
+          "summary": "한국은행 금융안정보고서 올해 세차례 금리 올린 한은 “전국 집값 5.4% 하락 추정” 자영업자 부실 위험도 커져 年이자부담 1700만원 달해한국은행이 기준금리를 0.75%포인트 올..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
           "link": "https://www.mk.co.kr/news/economy/12241777",
           "pubDate": "2026-12-23T14:07:50.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
-          "link": "https://www.mk.co.kr/news/economy/12241696",
-          "pubDate": "2026-12-23T11:17:05.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.f4f6823ed14e49a9a4d82a4a92f69a99_R.png",
-          "summary": "국제 신용평가사 피치(Fitch)는 한국의 국가신용등급(장기 외화표시 발행자등급·IDR)을 ‘AA-’로, 등급 전망을 ‘안정적’(Stable)으로 유지한다고 23일 밝혔다. 피치의..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "“표 얻으려 공공기관 쪼개나”…이창용, 한은 세종 이전에 작심 비판",
-          "link": "https://www.mk.co.kr/news/economy/12241694",
-          "pubDate": "2026-12-23T11:15:31.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/23/news-p.v1.20261223.3d3df751ccf342499b82611f9fcaf036_R.png",
-          "summary": "“나라손실 커” 공공기관 이전 원점 재검토 촉구 “盧정부때도 실패…서울 대응 도시 육성 안돼 금융 같이 있어야…한은·금융위 왜 이전하나”정부가 한국은행을 비롯한 174개 공공기관의..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:29.957Z",
+      "fetchedAt": "2026-12-23T22:35:56.219Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:30.008Z",
+      "fetchedAt": "2026-12-23T22:35:56.261Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -188,6 +188,23 @@
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+          "pubDate": "2026-12-24T07:00:00.000Z",
+          "image": null,
+          "summary": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간씩 복잡한 작업을 수행할 수 있게 됐습니다.하지만 여전히 많은 사람은 AI에 질문하고 답을 얻는 방식으로 이용하고 있습니다.오픈AI는 올해 1월 이런 현상을 '역량 활용 지체(Capability Overhang)'라는 개념으로 설명했습니다. AI의 능력이 발전하는 속도를 사람들의 활용 수준이 따라가지 못한다는 것입니다.당시 공개한 자료에",
+          "keywords": [
+            "12월23일",
+            "AI",
+            "경쟁",
+            "만드는",
+            "넘어"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
@@ -255,26 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218820",
-          "pubDate": "2026-12-23T17:21:35.000Z",
-          "image": null,
-          "summary": "프랑스의 미스트랄 AI가 과학 연구 전담 조직을 출범하고 오픈AI와 앤트로픽 등이 주도하는 AI 과학 연구 경쟁에 뛰어들었다. 삼성과 ASML, 유럽입자물리연구소(CERN) 등과 협력하는 한편, 미국 AI 기업과 달리 연구자 누구나 저렴하게 활용할 수 있는 개방형 과학 AI 개발을 내세웠다.미스트랄은 22일(현지시간) 공식 블로그를 통해 과학적 발견을 위한 연구 조직 '미스트랄 디스커버리(Mistral Discovery)'를 공개했다.전문 분야 과학자와 AI 연구자, 엔지니어가 함께 과학적 난제를 해결하고, 이 과정에서 얻은 성과를",
-          "keywords": [
-            "미스트랄",
-            "과학",
-            "연구",
-            "전담",
-            "조직"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:30.767Z",
+      "fetchedAt": "2026-12-23T22:35:57.657Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -282,6 +282,19 @@
       "category": "AI·IT",
       "subcategory": "빅테크",
       "items": [
+        {
+          "title": "Animating worlds",
+          "link": "https://openai.com/index/animating-worlds",
+          "pubDate": "2026-12-23T00:00:00.000Z",
+          "image": null,
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "keywords": [
+            "Research"
+          ],
+          "isForeign": true,
+          "titleKo": "세상을 생동감 있게 만드는 일",
+          "summaryKo": "아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬을 수 있는 방법에 대한 심층적인 미리 보기."
+        },
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -333,22 +346,9 @@
           "isForeign": true,
           "titleKo": "OpenAI Voyager 소개",
           "summaryKo": "OpenAI Voyager는 기업과 연구자들이 오랫동안 지속되어 온 문제를 해결하고 이전에 불가능했던 결과를 달성할 수 있도록 AI 기능의 다음 주요 도약에 대한 접근성을 제공하는 새로운 프로그램입니다."
-        },
-        {
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "link": "https://openai.com/index/gpt-ada-physics",
-          "pubDate": "2026-12-21T06:00:00.000Z",
-          "image": null,
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "keywords": [
-            "Science"
-          ],
-          "isForeign": true,
-          "titleKo": "GPT-Ada, 물리학자들이 수십 년 된 문제를 해결하는 데 도움을 주다",
-          "summaryKo": "두 건의 사전 인쇄본에서 물리학자들은 GPT-Ada가 어떻게 가속 팽창하는 우주를 모델링하고 실시간으로 표준 모형을 시뮬레이션하는 데 한 걸음 더 다가갈 수 있도록 도왔는지 설명합니다."
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:30.901Z",
+      "fetchedAt": "2026-12-23T22:36:00.034Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,91 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "해커 뉴스의 문서화되지 않은 기능들",
-          "link": "https://news.hada.io/topic?id=39569&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T16:32:46.000Z",
+          "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+          "link": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-23T21:38:30.000Z",
           "image": null,
-          "summary": "해커 뉴스에서 게시물이나 댓글 주소의 item을 latest로 바꾸면 해당 글에 달린 댓글을 최신순으로 볼 수 있음 운영진은 처음에 주목받지 못한 글의 게시 시각을 재설정하거나 작성자에게 다시 올려 달라고 요청하며, 두 경우 모두 별도 목록에서 확인 가능 카르마 31점부터 게시물 신고와 숨겨진 글의 복구 추천이 가능하고, 251점부터 상단 바 색상 변경, 501점부터 댓글 반대 투표가 가능함 게시물과 댓글은 작성 후 2시간 안에 수정할 수 있지만, 답글이 하나라도 달리면 그 시간 안에도 삭제할 수 없음 Max Woolf가 해커 뉴스 공식 …",
+          "summary": "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류 새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄로, 이 수치에는 Anthropic이 새로 생성한 증명과 테스트, 문서 395만 줄(29.7%)이 포함되지 않음 Lean 4 수학 라이브러리 Mathlib4의 번역과 이식 관련 자료 661만 줄을 제외하면 나머지 저장소의 59.2% 가 새로 생성한 증명과 테스트, 문서 Mathlib4를 제외한 코드를 외부 저장소 68곳과 대조한 결과, 다른 언어로 다시 작성한 탓에 정규 …",
           "keywords": [
-            "해커",
-            "뉴스의",
-            "문서화되지",
-            "않은",
-            "기능들"
+            "Anthropic의",
+            "언어",
+            "Rattle",
+            "코드",
+            "출처를"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구",
-          "link": "https://news.hada.io/topic?id=39568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T15:45:13.000Z",
+          "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
+          "link": "https://news.hada.io/topic?id=39580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-23T21:35:29.000Z",
           "image": null,
-          "summary": "ComfyUI 워크플로 파일(.json)을 올리면, 한 번 실행할 때 유료 노드(파트너 노드)에서 비용이 얼마나 나가는지 노드별로 보여 주는 웹 도구입니다. 가입 없이 쓸 수 있습니다. ComfyUI 소스 코드에 들어 있는 노드별 가격 계산식을 그대로 가져와서 계산합니다. 지금 데이터는 12월 22일 소스 기준입니다. 파일은 브라우저 안에서만 읽고 서버로 보내지 않습니다. 한 달 실행 횟수를 넣으면 월 비용도 나옵니다. 아직 안 되는 것도 있습니다. 채팅 노드는 토큰 단위로 과금되어 실행 전에는 금액을 알 수 없어서 합계에서 빠집니다. 다른 …",
+          "summary": "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기로 추적해 중부 Pihtipudas 인근에서 격추함 오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함 군 당국은 비행체가 무인기나 미사일일 가능성이 크다고 보지만, 정확한 종류와 출발지는 아직 확인되지 않음 비행체가 거주 지역 상공을 지나지 않아 민간인에게 위험이 없었으며, 당국은 별도 경보를 발령하지 않음 안보 정책 전문가에 따르면 핀란드 영공에서 비행체를 격추한 마지막 사례 …",
+          "keywords": [
+            "핀란드",
+            "영공",
+            "침범이",
+            "의심되는",
+            "드론"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
+          "link": "https://news.hada.io/topic?id=39579&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-23T20:33:21.000Z",
+          "image": null,
+          "summary": "MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음 Kokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB 개발자가 데스크톱 i7-14700K의 단일 스레드에서 Node로 시험 문장 200개를 합성한 결과, Heart v4의 속도는 실시간의 1,326배로 같은 조건에서 측정한 Paradee v1.1의 73.2배 전용 엔진 pdn v3는 문장 전체를 합성 …",
+          "keywords": [
+            "Show",
+            "HN:",
+            "MesmerTools",
+            "무료",
+            "TTS"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
+          "link": "https://news.hada.io/topic?id=39578&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-23T20:12:25.000Z",
+          "image": null,
+          "summary": "새벽 두 시, 누군가 곁에 있었으면 좋겠는데 말을 걸 기운은 없는 날이 있습니다. 그럴 때 다른 사람과 가만히 앉아 있을 수 있는 공간을 만들고 싶었습니다. Somewhere, 2AM은 수달이 되어 돌아다니는 작은 웹 마을입니다. 가입이나 설치 없이 PC와 모바일 브라우저에서 바로 들어갈 수 있습니다. 마을에서 할 수 있는 일 심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기 불가능한 우체국에서 편지 쓰기 미술관에서 실제 미술 작품 감상하기 2AM FM을 들으며 심야 고속도로 달리기 친구와 포장마차에 들르고 사진관에 …",
           "keywords": [
             "Show",
             "GN:",
-            "ComfyUI",
-            "워크플로",
-            "실행"
+            "Somewhere",
+            "2AM",
+            "수달이"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "‘쓰라린 교훈’은 지금도 계속된다",
-          "link": "https://news.hada.io/topic?id=39567&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T15:35:19.000Z",
+          "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+          "link": "https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-23T19:38:31.000Z",
           "image": null,
-          "summary": "AI 모델이 빠르게 발전할수록 지금의 약점을 보완하려고 설계한 에이전트의 작업 절차가 다음 세대 모델의 성능을 오히려 제한할 수 있다는 주장 OpenAI와 Anthropic의 자체 측정에서 2026년 들어 사전학습 손실이 더 빠르게 줄었고, 불과 몇 달 전까지 거의 불가능했던 신경망 가중치 복구 능력도 등장함 Freehand 실험에서는 Bash만 도구로 제공한 간소한 실행 환경이 최상위 모델을 쓴 11개 설정 모두에서 각 개발사의 실행 환경보다 높은 점수를 내고 비용도 45% 절감함 덜어낼 대상은 모델에 어떻게 생각해야 하는지 지시하는 절차로 …",
+          "summary": "AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음 Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음 미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산됨 화 …",
           "keywords": [
-            "쓰라린",
-            "교훈",
-            "지금도",
-            "계속된다"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까?",
-          "link": "https://news.hada.io/topic?id=39566&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T14:36:28.000Z",
-          "image": null,
-          "summary": "앞으로 10~20년 안에 AI가 우리가 기술과 상호작용하는 주된 인터페이스가 되고, 데스크톱 프로그램과 모바일 앱, 웹의 상당 부분을 대체할 수 있음 인간의 언어와 기계어를 잇는 AI 모델 자체가 운영체제가 되어 별도 앱 없이 메시지 전송부터 결제와 은행 업무까지 모든 상호작용을 중개하는 세상 소프트웨어의 여러 추상화 계층이 하나의 지능형 계층으로 통합된다는 건 흥미롭지만, AI를 안전하게 만들려는 선의가 오히려 중앙집권화와 통제를 강화할 수도 있음 DMCA와 비슷한 제도로 ‘안전하다’고 인정받은 AI 모델만 기기의 운영 …",
-          "keywords": [
-            "Ask",
-            "HN:",
-            "AI",
-            "안전과",
-            "가드레일"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "UTM 5, macOS 27의 Apple Virtualization에서 스냅샷과 일회용 VM 지원",
-          "link": "https://news.hada.io/topic?id=39565&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T14:33:28.000Z",
-          "image": null,
-          "summary": "UTM 5에서는 macOS 27의 Apple Virtualization으로 실행하는 가상 머신(VM)의 상태를 스냅샷으로 저장하고 나중에 그 시점으로 되돌릴 수 있음 같은 환경에서 변경 사항을 저장하지 않고 실행하는 옵션을 선택하면 VM을 종료할 때 해당 세션의 변경 사항을 버릴 수 있음 QEMU 기반 VM은 macOS와 iOS에서 스냅샷을 지원하며, iOS에서는 26 이상이 필요함 macOS에서는 스크립트로 스냅샷을 관리할 수 있고, 명령줄 도구 utmctl에도 snapshot과 discard-state 명령이 추가됨 업데이트 후 일시 정지해 둔 VM이 정상적으로 재개되지 않을 수 있 …",
-          "keywords": [
-            "UTM",
-            "macOS",
-            "27의",
-            "Apple",
-            "Virtualization에서"
+            "AI가",
+            "기후에",
+            "미치는",
+            "악영향",
+            "기존에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:31.677Z",
+      "fetchedAt": "2026-12-23T22:36:00.907Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -449,6 +450,22 @@
       "category": "유튜브·크리에이터",
       "subcategory": "크리에이터 경제",
       "items": [
+        {
+          "title": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
+          "link": "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/",
+          "pubDate": "2026-12-23T21:24:26.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/tiktok-live.jpg",
+          "summary": "TikTok Live is projected to reach $77 billion in sales next year, but those earnings are not evenly distributed among the format’s streamers — nor are they doled out by the majority of viewers. According to tracking platform TikMonitor, 1% of TikTok Live gifters since April 2026 were responsible for 92% of all gift volume during that period. […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Platforms",
+            "creator economy",
+            "TikTok",
+            "TikTok Live"
+          ],
+          "isForeign": true,
+          "titleKo": "새로운 1%: TikTok 라이브 시청자의 소수만이 선물 가치의 90% 이상을 차지합니다.",
+          "summaryKo": "TikTok Live는 내년에 매출이 770억 달러에 달할 것으로 예상되지만, 이러한 수익은 이 포맷의 스트리머들에게 균등하게 분배되지 않으며, 대다수 시청자들에 의해 분배되는 것도 아닙니다. 트래킹 플랫폼인 TikMonitor에 따르면, 2026년 4월 이후 TikTok Live에서 선물을 보낸 사람 중 1%가 해당 기간 동안 전체 선물 수량의 92%를 차지했습니다. […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
+        },
         {
           "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
           "link": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/",
@@ -511,24 +528,9 @@
           "isForeign": true,
           "titleKo": "'허위 정보 Wrapped'는 올해 시청하신 오해를 불러일으키고 기만적인 YouTube 동영상을 보여줍니다.",
           "summaryKo": "Spotify Wrapped 및 YouTube Recap과 같은 연말 결산 콘텐츠를 통해 소셜 미디어 기업들은 지난 12개월을 정의한 문화적 현상을 되돌아봅니다. MIT 미디어 랩은 연말 결산에 대해 다른 목표를 가지고 있습니다. 이 연구 부서는 2026년에 YouTube에서 여러분이 접한 허위 정보의 양을 알려드리려고 합니다. 이것이 […]를 폭로하는 프로젝트인 Misinfo-Wrapped의 핵심입니다. 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026",
-          "link": "https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/",
-          "pubDate": "2026-12-22T00:06:19.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/m-night-shyamalan.jpg",
-          "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected within a given time frame. Check out all of our Tubefilter Charts with new installments every week right here.] Scroll down for this week’s Tubefilter Chart. […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Charts",
-            "Tubefilter Charts",
-            "YouTube"
-          ],
-          "isForeign": true,
-          "titleKo": "전 세계 구독자 수 상위 50위 YouTube 채널 • 2026년 12월 20일 주간",
-          "summaryKo": "[편집자 주: Tubefilter Charts는 GospelStats에서 제공하는 데이터를 바탕으로 Tubefilter에서 매주 발표하는 순위 칼럼입니다. 말 그대로 특정 기간 동안 수집된 통계를 기반으로 한 YouTube 채널의 상위 순위입니다. 매주 새로운 순위가 업데이트되는 모든 Tubefilter 차트를 여기에서 확인하세요.] 이번 주 Tubefilter 차트를 보려면 아래로 스크롤하세요. […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:31.833Z",
+      "fetchedAt": "2026-12-23T22:36:03.089Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -602,7 +604,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:32.000Z",
+      "fetchedAt": "2026-12-23T22:36:03.201Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -683,7 +685,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:32.069Z",
+      "fetchedAt": "2026-12-23T22:36:03.251Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -782,7 +784,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:36.458Z",
+      "fetchedAt": "2026-12-23T22:36:07.650Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -869,7 +871,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:36.670Z",
+      "fetchedAt": "2026-12-23T22:36:07.940Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -961,7 +963,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:36.823Z",
+      "fetchedAt": "2026-12-23T22:36:08.007Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1060,7 +1062,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:39.509Z",
+      "fetchedAt": "2026-12-23T22:36:09.579Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1068,6 +1070,23 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "중기부, 창업지원사업 통합공고 실시 - 투데이에너지",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLVIxR3U0Si1aaGhCNnFpSlVOcWFDS3dkODBaMjRIRGwwQU82clNTQi1fMlVnWjhvUmc4cldJbE9OTDg5U2xRYlcwXzRRLVVXcmZDWUw4eDVIUy1kUnhOOWxmcVE2M2pBajZLQmlB?oc=5",
+          "pubDate": "2026-12-23T06:41:39.000Z",
+          "image": null,
+          "summary": "중기부, 창업지원사업 통합공고 실시 투데이에너지",
+          "keywords": [
+            "중기부",
+            "창업지원사업",
+            "통합공고",
+            "실시",
+            "투데이에너지"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[지원사업 공고] 12월 21~23일 새 정부 지원사업 공고 13건… 수출 4건·기술 3건 - CEO Economy",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qUTR4bFhNSnAtbmx6dGNIUXdaMG1UY1F6bWpvUTB0Q0tFdWpWTGxlWnJhQ3Z5TmNnUXZfNjlJOVQtTTg4b0NSRTgxWFVjTTk2eS1OYmszTDFWQzNDaTNlYXpn?oc=5",
@@ -1120,41 +1139,24 @@
           "summaryKo": null
         },
         {
-          "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ - 한국방송뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9icXlrTm1uMnJ5Vy03LTA5N0lxa1pqUWZTMjBidmx0ZHVRUmJzUFR2NjE5YTFSS0tZbFRDSHgxMGFqajlsZ01ORVBlQnZ6ZGV6RmRzZzhOMXFDVS01Vnc?oc=5",
-          "pubDate": "2026-12-23T11:48:49.000Z",
+          "title": "내게 맞는 정책 · 지원 - 지원사업 - [인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고 - 인천광역시",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVhPazhTdlg2SXFScDdoMVJwaXRRQjAxRmlfcEF3VGhjckZ2bHVTLVVqdGRnWXFIalhmTi01azZGMFFtR3h6S3QwLVhUcUFVVFBPdjFTa25PNERfM0d0SDdDdGg5YXREcVpZV2JSSElFSUFzQ1dDQUtkeEpoa0RoWFVDUWdtcFRmcC1XeE9KQQ?oc=5",
+          "pubDate": "2026-12-20T11:51:23.000Z",
           "image": null,
-          "summary": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ 한국방송뉴스",
+          "summary": "내게 맞는 정책 · 지원 - 지원사업 - [인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고 인천광역시",
           "keywords": [
-            "내년",
-            "창업지원",
-            "예산",
-            "4조",
-            "6943억"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "내년 창업지원 4조7000억원 역대 최대…신규 모집에만 3조7500억원 - 더글로벌기빙뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVXBXZUx0YVc4dWRuSEF0bkw0dUVhNWhHZ29nUzVqMDRtLVgtQnViNlRXQTdHUUZETFpfTF9Eblk2Y3lyaG53enNzTkJ0VU9CbkdlNA?oc=5",
-          "pubDate": "2026-12-23T13:23:00.000Z",
-          "image": null,
-          "summary": "내년 창업지원 4조7000억원 역대 최대…신규 모집에만 3조7500억원 더글로벌기빙뉴스",
-          "keywords": [
-            "내년",
-            "창업지원",
-            "4조7000억원",
-            "역대",
-            "최대"
+            "내게",
+            "맞는",
+            "정책",
+            "지원",
+            "지원사업"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-23T17:01:39.956Z",
+      "fetchedAt": "2026-12-23T22:36:09.981Z",
       "error": null
     }
   },
@@ -1167,67 +1169,67 @@
       "change": "same"
     },
     {
-      "key": "내년",
-      "label": "내년",
-      "count": 4,
-      "rank": 2,
-      "change": "new"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 3,
-      "change": "down"
-    },
-    {
       "key": "ai투자",
       "label": "AI투자",
       "count": 2,
-      "rank": 4,
-      "change": "down"
+      "rank": 2,
+      "change": "up"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 2,
-      "rank": 5,
+      "rank": 3,
+      "change": "up"
+    },
+    {
+      "key": "내년",
+      "label": "내년",
+      "count": 2,
+      "rank": 4,
       "change": "down"
     },
     {
       "key": "대학창업",
       "label": "대학창업",
       "count": 2,
-      "rank": 6,
-      "change": "down"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "스타트업얼라이언스",
       "label": "스타트업얼라이언스",
       "count": 2,
-      "rank": 7,
-      "change": "down"
+      "rank": 6,
+      "change": "up"
     },
     {
       "key": "에이스톤벤처스",
       "label": "에이스톤벤처스",
       "count": 2,
-      "rank": 8,
-      "change": "down"
+      "rank": 7,
+      "change": "up"
     },
     {
       "key": "현장스케치",
       "label": "현장스케치",
       "count": 2,
-      "rank": 9,
-      "change": "down"
+      "rank": 8,
+      "change": "up"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
+      "rank": 9,
+      "change": "up"
+    },
+    {
+      "key": "뉴스 모음",
+      "label": "뉴스 모음",
+      "count": 4,
       "rank": 10,
-      "change": "down"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
@@ -1296,20 +1298,20 @@
       "labelKo": "업계"
     },
     {
+      "key": "platforms",
+      "label": "Platforms",
+      "count": 2,
+      "rank": 9,
+      "change": "new",
+      "labelKo": "플랫폼"
+    },
+    {
       "key": "strictlyvc mountain view",
       "label": "StrictlyVC Mountain View",
       "count": 2,
-      "rank": 9,
-      "change": "same",
-      "labelKo": "StrictlyVC 마운틴뷰"
-    },
-    {
-      "key": "ai products",
-      "label": "AI Products",
-      "count": 1,
       "rank": 10,
-      "change": "same",
-      "labelKo": "AI 제품"
+      "change": "down",
+      "labelKo": "StrictlyVC 마운틴뷰"
     }
   ]
 }
