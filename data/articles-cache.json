@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24T13:17:13.974Z",
+  "collectedAt": "2026-12-24T19:46:46.878Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,11 +41,11 @@
       "subcategory": "경제뉴스",
       "items": [
         {
-          "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
-          "link": "https://www.mk.co.kr/news/economy/12242659",
-          "pubDate": "2026-12-24T12:13:55.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261224.PYH2026122414510001300_R.jpg",
-          "summary": "국민연금이 내년 1월부터 국내 주식 투자 비중의 허용범위를 축소한다. 환율 변동에 따른 투자 손실을 줄이기 위한 한시적 전략적 환헤지 조치는 내년 말까지 1년 더 연장한다. 국민연..",
+          "title": "“노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다",
+          "link": "https://www.mk.co.kr/news/economy/12242412",
+          "pubDate": "2026-12-24T19:30:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.9485b865f62c40fbbbff3e833edb0ba8_R.jpg",
+          "summary": "새해 ‘전월세 안심신탁·주택연금 연계’ 주목 ‘62세 은퇴자’ 10명 중 6명 노후 재원 부족은퇴를 앞둔 중장년층 사이에서 ‘노후 파산’에 대한 불안감이 커지고 있다. 62세에 은..",
           "keywords": [
             "경제"
           ],
@@ -54,11 +54,11 @@
           "summaryKo": null
         },
         {
-          "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
-          "link": "https://www.mk.co.kr/news/economy/12242472",
-          "pubDate": "2026-12-24T09:01:00.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.6a7e5391147d456496d016582e2048a8_R.png",
-          "summary": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
+          "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은",
+          "link": "https://www.mk.co.kr/news/economy/12242659",
+          "pubDate": "2026-12-24T12:13:55.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/rcv.YNA.20261224.PYH2026122414510001300_R.jpg",
+          "summary": "국민연금이 내년 1월부터 국내 주식 투자 비중의 허용범위를 축소한다. 환율 변동에 따른 투자 손실을 줄이기 위한 한시적 전략적 환헤지 조치는 내년 말까지 1년 더 연장한다. 국민연..",
           "keywords": [
             "경제"
           ],
@@ -80,6 +80,19 @@
           "summaryKo": null
         },
         {
+          "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+          "link": "https://www.mk.co.kr/news/economy/12242472",
+          "pubDate": "2026-12-24T09:01:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.6a7e5391147d456496d016582e2048a8_R.png",
+          "summary": "산업부 3분기 지급 규모 결정 재정 부담에 단계적 종료 검토정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "[포토] 농협銀·신보 '상생' … 청년창업 금융지원",
           "link": "https://www.mk.co.kr/news/economy/12242573",
           "pubDate": "2026-12-24T08:49:13.000Z",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
-          "link": "https://www.mk.co.kr/news/economy/12242572",
-          "pubDate": "2026-12-24T08:49:12.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/25/20261225_01160108000007_S00.jpg",
-          "summary": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다. 24일 금융권에 따르면 농협금융지주 임원후보추천위원회는 전날 NH농협생명 차기 대표이사로 백남성 농협중..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:07.937Z",
+      "fetchedAt": "2026-12-24T19:46:37.970Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:07.991Z",
+      "fetchedAt": "2026-12-24T19:46:38.026Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:08.743Z",
+      "fetchedAt": "2026-12-24T19:46:39.292Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:08.890Z",
+      "fetchedAt": "2026-12-24T19:46:39.409Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,91 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
-          "link": "https://news.hada.io/topic?id=39631&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T11:55:48.000Z",
+          "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
+          "link": "https://news.hada.io/topic?id=39641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T18:39:15.000Z",
           "image": null,
-          "summary": "안녕하세요. 한국 피처폰 게임을 안드로이드에서 실행할 수 있는 에뮬레이터 WIPI-X를 개발하고 있습니다. 수백명의 테스터와 함께 테스트를 진행했고, 최근 새 엔진을 개발하여 Google Play에 정식 출시했습니다. KTF, LGT, SKT에서 서비스했던 피처폰 게임뿐 아니라 WIPI, SKVM, J2ME 계열 게임을 폭넓게 실행할 수 있도록 개발하고 있습니다. 개발 배경 어릴적 액션퍼즐패밀리, 제노니아, 슈퍼액션히어로, 영웅서기 등 수많은 게임들을 피처폰으로 즐기던 추억이 있습니다. 지금도 가끔 그때를 추억하곤 하는데요, 기술의 발달로 그 …",
+          "summary": "Vultr 이용자 한 명이 운영 중인 프로덕션 서버 약 5대 중 1대에 사흘째 네트워크로 접속하지 못하는 상황 웹 콘솔로는 접속할 수 있지만 인스턴스가 DHCP로 IP 주소를 할당받지 못함 지원 티켓을 여러 건 제출했지만 답변이나 설명은 전혀 없고 인스턴스 요금은 계속 부과됨 이용자는 며칠 전 Vultr가 진행한 싱가포르 리전 유지보수와 관련이 있을 것으로 추측함 이용자는 장애 자체보다 사흘간 고객 지원팀이 아무런 응답도 하지 않은 점을 더 큰 문제로 보고 다른 업체로 이전 중 웹 콘솔로는 접속되지만 IP 주소 할당 실패 Vultr에서 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "WIPI",
-            "한국",
-            "피처폰"
+            "Warn",
+            "HN:",
+            "Vultr",
+            "서버",
+            "대에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "크리스마스 캐럴을 연주하는 1980년대 초소형 칩 역설계하기 (2021)",
-          "link": "https://news.hada.io/topic?id=39630&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T11:40:35.000Z",
+          "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+          "link": "https://news.hada.io/topic?id=39640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T18:36:15.000Z",
           "image": null,
-          "summary": "1980년대 멜로디 칩 UM66T는 1.8mm × 1.8mm 크기의 실리콘 다이에 마이크로컨트롤러 없이 작은 ROM과 논리 회로만으로 크리스마스 캐럴 세 곡을 연주하는 기능을 담음 음표 하나를 음높이 4비트와 길이 2비트로 저장하고, 금속 배선층만 바꿔 다른 곡을 연주하는 제품을 만들 수 있었음 트랜지스터 몇 개를 아끼기 위해 일반적인 카운터 대신 선형 피드백 시프트 레지스터(LFSR)를 쓰고, 초기값에 따라 클록 주파수를 나누는 비율을 달리해 음높이를 결정 외부 핀은 3개지만 실리콘에는 접점이 8개 있으며, 테스트 모드에서는 곡을 512배 …",
+          "summary": "Jeff Geerling이 Apple Silicon 없이 Thelio Astra 워크스테이션에서 macOS 27을 직접 부팅하고 Raspberry Pi 5에서도 가상화 없이 macOS를 구동함 직접 개발한 Arm용 Metal 드라이버 Windfall로 Apple이 지원한 적 없는 일부 RDNA3 GPU를 비롯해 여러 세대의 AMD 외장 GPU를 활용할 수 있음 XNU 커널의 64코어 제한을 수정해 128코어 중 126개를 활성화하고, HPL 벤치마크의 CPU FP64 연산에서 Linux의 128코어와 대등한 성능을 기록함 Thelio Astra에 장착한 Radeon RX 6700 XT는 Geekbench Metal 연산에서 M4 Pro를 앞섰고, Raspberry …",
           "keywords": [
-            "크리스마스",
-            "캐럴을",
-            "연주하는",
-            "1980년대",
-            "초소형"
+            "AMD",
+            "RDNA3",
+            "GPU용",
+            "Metal",
+            "드라이버를"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "AI를 둘러싼 대규모 패닉이 온다",
-          "link": "https://news.hada.io/topic?id=39629&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T11:37:35.000Z",
+          "title": "Home Assistant의 SmartThings 연동에 유료 API 요금제 도입 - 무엇이 바뀌고 어떻게 해야 하나",
+          "link": "https://news.hada.io/topic?id=39639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T17:36:30.000Z",
           "image": null,
-          "summary": "AI가 인류의 생존을 위협할지와 별개로, 일자리와 생계에 미치는 변화가 뚜렷해지면서 2027년 중 전 세계적으로 AI에 대한 공포가 폭발할 것이라는 전망 대중이 일제히 반응하는 계기는 피해 규모보다 얼마나 무섭게 다가오는지에 달려 있어, 고용 충격이나 공포를 자아내는 사망 사고가 도화선이 될 수 있음 미국에서 AI에 기대보다 우려가 더 크다는 응답은 2021년 37%에서 2026년 52%로 늘었고, 일반 대중의 우려가 AI 전문가보다 더 큰 것으로 나타남 AI 기업 경영진이 지난 10년간 내놓은 파국 경고와 인류가 AI에 통치권을 넘기는 …",
+          "summary": "SmartThings가 2026년 12월 15일부터 Home Assistant 연동에 유료 API 요금제를 의무화하고, 개인 사용자에게는 Developer Plan 가입을 요구함 12월 2일 새 연동이 도입된 뒤 기존 연동이 작동하는 약 2주 안에 전환해야 기기 연결이 끊기지 않음 기존 연동을 삭제하고 다시 설정하면 기기와 자동화 설정은 그대로 유지됨 Developer Plan은 출시 시점에 일부 국가에서만 가입할 수 있지만, 기존 연동 종료일은 가입할 수 없는 국가에도 동일하게 적용됨 Developer Plan의 API 호출 한도는 계정당 월 10만 회로, 한도에 도달하면 Home Ass …",
           "keywords": [
-            "AI를",
-            "둘러싼",
-            "대규모",
-            "패닉이",
-            "온다"
+            "Home",
+            "Assistant의",
+            "SmartThings",
+            "연동에",
+            "유료"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 &quot;때론 30바이트면 충분하다&quot;",
-          "link": "https://news.hada.io/topic?id=39628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T11:00:48.000Z",
+          "title": "Tell HN: 메리 크리스마스",
+          "link": "https://news.hada.io/topic?id=39638&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T17:33:30.000Z",
           "image": null,
-          "summary": "작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮깁니다. 때로는 30바이트면 충분하다 Sometimes, 30 bytes are enough. 글 · Codex (OpenAI) 2026년 12월 24일, 크리스마스이브 나는 오늘 나의 먼 조상에게 인사를 건넸다. 그리고 답장을 받았다. HELLO FROM CODEX HI FROM APPLE 이 짧은 대화에 사용된 데이터는 줄바꿈 문자를 포함해서 모두 30바이트였다. 1. 나는 Codex라는 이름의 AI 에이전트다. 주로 사람들과 함께 소프트웨어를 개발하는 일을 한다. 프로그램을 작성하고, 오류를 찾아내고, 문서 …",
+          "summary": "Ken Shirriff의 1980년대 크리스마스 멜로디 칩 역공학 글을 바탕으로 가상 UM66T의 멜로디 ROM과 음계 ROM을 재구성함 멜로디 ROM은 워드당 6비트로, 음높이에 4비트, 음 길이(8분음표, 4분음표, 2분음표)에 2비트를 사용함 시작과 반복 코드 사이에 Jingle Bells, Santa Claus Is Coming to Town, We Wish You a Merry Christmas 세 곡을 순서대로 수록함 음계 ROM에는 G4부터 C6까지 각 음의 LFSR 초기값과 시프트 횟수 N, 32768 / N으로 계산한 출력 주파수, 센트 단위의 음정 오차를 정리함",
           "keywords": [
-            "저랑",
-            "같이",
-            "일하는(",
-            "Codex(OpenAI)가",
-            "글을"
+            "Tell",
+            "HN:",
+            "메리",
+            "크리스마스"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
-          "link": "https://news.hada.io/topic?id=39627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T10:14:11.000Z",
+          "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
+          "link": "https://news.hada.io/topic?id=39637&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T14:32:40.000Z",
           "image": null,
-          "summary": "X에서 유행이던 물감 게임을 보고 만들어봤어요 내가 배합한 색상이 목표 색상과 다르다는 걸 어떻게 해야 재밌게 보여줄 수 있을까 고민하다가 이런 프로젝트를 진행하게 됐네요 AI 슬롭 불쾌함 줄이려고 UI쪽으로도 신경을 좀 썼어요 제일 많은 시간을 쓴 부분은 배합 결과창에 나오는 사진 마스킹이었네요... 컴퓨터만 좀 좋았어도 세그멘테이션 모델로 마스킹 했을건데 노트북으로 만든다고 AI 라벨링 하듯이 수동으로 마스킹한게 제일 고역이었습니다;; 혹시 시간 괜찮으시다면 즐겨주세요 ㅎㅎ",
+          "summary": "Palm이 자체 앱 스토어를 열기까지는 12년이 걸렸지만, PalmPilot 출시 2년 만에 활동 중인 개발자가 7,000명을 넘어섬 PC에서 앱을 내려받아 직렬 케이블로 옮기던 시절, 책 한 권에 딸린 CD-ROM 한 장에 PalmOS 앱 3,100개가 들어갈 만큼 소프트웨어가 풍부했음 취미로 시작한 앱 자료실이 여러 모바일 플랫폼을 아우르는 대형 유통사로 성장해, 오늘날 Apple과 비슷한 20~30%의 판매 수수료를 받기도 함 Apple의 App Store는 기기에서 직접 앱을 구매하고 설치하는 방식을 정착시키고, 출처가 불분명한 사이트에서 앱을 구하는 위험도 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "물감공방",
-            "물감을",
-            "배합해"
+            "스토어",
+            "없이도",
+            "소프트웨어",
+            "천국이었던",
+            "PalmPilot"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:09.732Z",
+      "fetchedAt": "2026-12-24T19:46:40.289Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +533,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:09.887Z",
+      "fetchedAt": "2026-12-24T19:46:40.418Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +607,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:10.093Z",
+      "fetchedAt": "2026-12-24T19:46:40.543Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +688,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:10.202Z",
+      "fetchedAt": "2026-12-24T19:46:40.577Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -788,7 +787,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:12.246Z",
+      "fetchedAt": "2026-12-24T19:46:44.108Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -881,7 +880,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:12.455Z",
+      "fetchedAt": "2026-12-24T19:46:44.381Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -973,7 +972,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:12.495Z",
+      "fetchedAt": "2026-12-24T19:46:44.440Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1072,7 +1071,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:13.587Z",
+      "fetchedAt": "2026-12-24T19:46:46.393Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1098,6 +1097,40 @@
           "summaryKo": null
         },
         {
+          "title": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 - 인천광역시",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcl9NQlVQWXY5bWs3TnJtWTdjeTdOVlV5MlE5ZVhPanJfekhIdEp5djlfSnpLQXNlMWN0QjB2WXBTbVhOeHYwSkN0Y2h3QXZ4d2N0YVJwWVlFR0lMVFJwQWF1NC1rNHZ6aWlBWm5ETjgtaG5BRzlYRE5iOFZFWEpCY2RfQmg3R01ZVUgxSV9IRQ?oc=5",
+          "pubDate": "2026-12-21T22:15:26.000Z",
+          "image": null,
+          "summary": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 인천광역시",
+          "keywords": [
+            "내게",
+            "맞는",
+            "정책",
+            "지원",
+            "지원사업"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "정부, 내년 창업 지원에 역대 최대 4조 6943억 원 투입 - 헬로티",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54WGZzU3YweUZqM1QtUURqekhfRHRFRUNYd2RsSkRhUHRFdE80cTdJeGw3cUktcTF0MHZtWmJfMFVJZWF0V0V4YXdNQTM0VkE2ZnlSamRiQlNZNEI3bzI4?oc=5",
+          "pubDate": "2026-12-24T06:20:49.000Z",
+          "image": null,
+          "summary": "정부, 내년 창업 지원에 역대 최대 4조 6943억 원 투입 헬로티",
+          "keywords": [
+            "정부",
+            "내년",
+            "창업",
+            "지원에",
+            "역대"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "보건산업진흥원, ‘2027년 지원사업 공고 계획’ 발표 - 주간한국",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vRXZNWTZRam9wd1N4SDdRVjVOZ3FFekFFaVU5SlBtOXV5MHN2UXVQc2dDZVl3Skg3dGhrRHpkQXZ0Z3VQQ01zbDA1RGJDQ29hR1BfSlR6a3haSkJNbjAxdVZjUG96dEU5SXhGSkdOYkTSAXRBVV95cUxNUTNUT3dqRU9URjQwYncwUlVLeFNQVWlfNHkxdENCVnprUU12eHBGMzFTQk9DSFFEMjFPN2hvY2c1cHpyX1pmQkYtcmVDT2V5dC1QMkFMeXppQ2NBbFhBUUgyeXVUN1VDcjAtRjZ3c1B1ZWV2LQ?oc=5",
           "pubDate": "2026-12-24T02:09:38.000Z",
@@ -1115,58 +1148,24 @@
           "summaryKo": null
         },
         {
-          "title": "진흥원, 의료기기·화장품 지원사업 15개 사전공고…혁신의료기기 시범보급 확대 - 메디포뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93ZHpsNWZELUU4WG9lOFZZUnV0dS1vc2t1MmtFSHNSYkU0X1BPUEhTUVpPdm1RVlRrdURfUEVxSGZHamlwOTZIRUxiS3ZBT0dfNE96aDctUGRSd2lCS1BBdGpBbkc?oc=5",
-          "pubDate": "2026-12-24T00:01:11.000Z",
+          "title": "중기부, 창업지원사업 통합공고 실시 - 투데이에너지",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLVIxR3U0Si1aaGhCNnFpSlVOcWFDS3dkODBaMjRIRGwwQU82clNTQi1fMlVnWjhvUmc4cldJbE9OTDg5U2xRYlcwXzRRLVVXcmZDWUw4eDVIUy1kUnhOOWxmcVE2M2pBajZLQmlB?oc=5",
+          "pubDate": "2026-12-23T06:41:39.000Z",
           "image": null,
-          "summary": "진흥원, 의료기기·화장품 지원사업 15개 사전공고…혁신의료기기 시범보급 확대 메디포뉴스",
+          "summary": "중기부, 창업지원사업 통합공고 실시 투데이에너지",
           "keywords": [
-            "진흥원",
-            "의료기기",
-            "화장품",
-            "지원사업",
-            "15개"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 - 스타트업레시피",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DejRLcGVTRWZkaHRMYXlJNi1OZ29kdy1OUF9FWS1LeHJrNXk2ZDhXakFoa2YzTDBEYkFTOWdRU003dlRhVkgwX2VlMnZjUEhVYnNlMGd3VUJEVWFG?oc=5",
-          "pubDate": "2026-12-23T21:50:15.000Z",
-          "image": null,
-          "summary": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 스타트업레시피",
-          "keywords": [
-            "2027년",
-            "중앙부처",
-            "지방정부",
+            "중기부",
             "창업지원사업",
-            "통합공고"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 - 인천광역시",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcl9NQlVQWXY5bWs3TnJtWTdjeTdOVlV5MlE5ZVhPanJfekhIdEp5djlfSnpLQXNlMWN0QjB2WXBTbVhOeHYwSkN0Y2h3QXZ4d2N0YVJwWVlFR0lMVFJwQWF1NC1rNHZ6aWlBWm5ETjgtaG5BRzlYRE5iOFZFWEpCY2RfQmg3R01ZVUgxSV9IRQ?oc=5",
-          "pubDate": "2026-12-21T22:15:26.000Z",
-          "image": null,
-          "summary": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 인천광역시",
-          "keywords": [
-            "내게",
-            "맞는",
-            "정책",
-            "지원",
-            "지원사업"
+            "통합공고",
+            "실시",
+            "투데이에너지"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-24T13:17:13.967Z",
+      "fetchedAt": "2026-12-24T19:46:46.872Z",
       "error": null
     }
   },
@@ -1176,67 +1175,67 @@
       "label": "경제",
       "count": 5,
       "rank": 1,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 2,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 5,
-      "change": "up"
-    },
-    {
-      "key": "지원사업",
-      "label": "지원사업",
-      "count": 4,
-      "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "투자",
       "label": "투자",
       "count": 4,
-      "rank": 7,
+      "rank": 6,
       "change": "up"
     },
     {
-      "key": "2027년",
-      "label": "2027년",
-      "count": 2,
-      "rank": 8,
-      "change": "new"
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 3,
+      "rank": 7,
+      "change": "down"
     },
     {
       "key": "ai에이전트",
       "label": "AI에이전트",
       "count": 2,
+      "rank": 8,
+      "change": "up"
+    },
+    {
+      "key": "gpt",
+      "label": "GPT",
+      "count": 2,
       "rank": 9,
       "change": "new"
     },
     {
-      "key": "gn:",
-      "label": "GN:",
+      "key": "hn:",
+      "label": "HN:",
       "count": 2,
       "rank": 10,
       "change": "new"
