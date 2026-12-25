@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T13:06:05.430Z",
+  "collectedAt": "2026-12-25T19:34:18.227Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:05:58.810Z",
+      "fetchedAt": "2026-12-25T19:34:10.430Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-25T13:05:58.911Z",
+      "fetchedAt": "2026-12-25T19:34:10.477Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:05:59.865Z",
+      "fetchedAt": "2026-12-25T19:34:11.328Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:00.071Z",
+      "fetchedAt": "2026-12-25T19:34:11.459Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,86 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Ruby 4.1에서 달라진 점",
-          "link": "https://news.hada.io/topic?id=39682&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T11:32:55.000Z",
+          "title": "Coinbase가 회사 자금 도난을 확인했지만 피해액은 밝히지 않음",
+          "link": "https://news.hada.io/topic?id=39695&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-25T18:32:05.000Z",
           "image": null,
-          "summary": "Ruby 4.1에서는 ZJIT가 프로덕션에 쓸 수 있는 수준에 도달해 실제 워크로드에서 YJIT와 성능을 비교해 선택할 수 있음 Ractor로 새로 생성한 Rails 앱을 렌더링할 수 있지만, 복잡한 앱을 프로덕션에서 실행하기에는 아직 이른 단계임 오류 표시용 젬을 필요할 때만 불러오도록 바꿔 Apple M1 Pro에서 측정한 Ruby 스크립트 시작 시간이 114ms에서 30ms로 단축됨 메서드를 정의할 때 마지막 매개변수 뒤에 쉼표를 쓸 수 있고 &nil로 블록을 명시적으로 거부할 수 있음 Symbol#to_s가 반환하는 문자열이 기본적으로 동결되도록 바뀜 프로 …",
+          "summary": "Coinbase가 암호화폐 거래 플랫폼의 버그를 악용한 회사 자금 탈취 사실을 공식 발표로 확인함 당초 보도된 약 8,000만 달러는 암호화폐 출금액으로, 전액이 이번 취약점과 관련됐는지는 확인되지 않음 출금된 자산은 이후 약 38,000 ETH와 1,870만 DAI로 교환된 것으로 알려짐 Coinbase는 도난당한 금액이 회사 보유 현금의 일부이며 고객 자금과 계정에는 피해가 없다고 밝힘 취약점 패치를 마쳤으며 자금을 탈취한 이들을 추적하고 피해 자금 회수를 추진 중 약 8,000만 달러의 출금액과 실제 피해액 최초 보도에 따르면 동일한 주체가 …",
           "keywords": [
-            "Ruby",
-            "1에서",
-            "달라진"
+            "Coinbase가",
+            "회사",
+            "자금",
+            "도난을",
+            "확인했지만"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
-          "link": "https://news.hada.io/topic?id=39681&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T11:09:15.000Z",
+          "title": "일본 KFC가 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중",
+          "link": "https://news.hada.io/topic?id=39694&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-25T17:32:09.000Z",
           "image": null,
-          "summary": "Claude Code나 Codex 같은 에이전트 하네스와 추론 API 서버, AI 모델은 각각 독립적으로 선택할 수 있으며, 이를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 소개 처음이라면 OpenRouter에서 다양한 대형 모델을 시험하고, LM Studio로 개인 장비에서 모델을 직접 실행해 보는 것을 추천 복잡한 코딩 작업에는 Kimi K3, 일상적인 작업에는 DeepSeek V4.1 Flash와 GLM 5.3 Flash, Apple Silicon Mac에서는 Qwen4-35B-A3B 등을 추천 같은 작업도 하네스의 토큰 효율과 입력 캐시 적중률에 따라 비용이 크게 달라지며, 로컬 모델 …",
+          "summary": "일본 KFC는 2026년 12월 23일 공식 공지에서 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보 추출 작업을 실행했다고 밝힘 앱 회원 최대 약 1,745만 명은 조사 대상 규모로, 발표 당시 실제 유출 여부와 인원은 확정되지 않음 유출 가능성이 있는 정보에는 이름, 전화번호, 생년월일과 함께 KFC 선불카드 번호와 비밀번호(PIN)도 포함됨 신용카드 번호와 앱 로그인 비밀번호는 일본 KFC가 보관하지 않아 유출 대상에서 제외됨 일본 KFC는 무단 접근 경로를 차단하고 부정 사용을 막기 위해 KFC 선불카드 일부 기능을 …",
           "keywords": [
-            "오픈",
-            "웨이트",
-            "AI",
-            "모델",
-            "입문"
+            "일본",
+            "KFC가",
+            "회원",
+            "최대",
+            "745만"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "2026년의 데이터 시각화",
-          "link": "https://news.hada.io/topic?id=39679&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T11:04:01.000Z",
+          "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+          "link": "https://news.hada.io/topic?id=39693&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-25T16:37:40.000Z",
           "image": null,
-          "summary": "2026년을 가장 잘 보여준 그래프는 디자인이 거의 바뀌지 않은 기존 관측 범위를 벗어난 기온 그래프로, 매번 경고는 분명했지만 세상은 그에 걸맞게 행동하지 않았음 요나스 파르노가 데이터를 전달하는 아이디어와 표현 방식의 독창성, 시각적 아름다움을 기준으로 올해 가장 마음에 든 시각화 10편을 선정 MXMap은 디지털 독립성을 직접 측정할 데이터가 없다는 문제를 지방자치단체의 이메일 서비스 제공업체를 추적하는 방식으로 풀었음 항공기 소음으로 촬영 위치를 찾는 시연은 시각화를 데이터 탐색과 물리 원리 설명에 동시에 활 …",
+          "summary": "NixOS 사용자가 노트북에서 nix-update라는 이름의 12MB Go 바이너리와 systemd 사용자 서비스 및 타이머를 발견함 세 파일 모두 심볼릭 링크가 아니었고 Home Manager가 관리하지 않았음 DeepSeek은 리버스 엔지니어링 결과 이 바이너리가 역방향 터널링 도구 ligolo-ng를 대폭 수정하고 난독화한 버전이라고 분석함 바이너리가 생성된 것으로 추정되는 10월 22일에는 NixOS 시스템 구성을 전환한 기록도, Home Manager 설정을 수정한 기록도 없었음 사용자는 10월 22일이 최초 유입일이라면 NixOS나 Home Manager 설정이 아닌 다른 경로 …",
           "keywords": [
-            "2026년의",
-            "데이터",
-            "시각화"
+            "NixOS",
+            "노트북에서",
+            "발견한",
+            "nix",
+            "update"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "이게 비둘기인가요? (×300) - 새 사진 수백 장으로 탐조 목록을 만드는 WingDex 개발기",
-          "link": "https://news.hada.io/topic?id=39678&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T11:01:14.000Z",
+          "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+          "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-25T16:34:40.000Z",
           "image": null,
-          "summary": "존 리안이 만든 WingDex는 웹과 iOS에서 새 사진 수백 장을 기기에서 한꺼번에 분석해 촬영 시각과 장소별로 관찰한 새 목록을 만듦 사진을 먼저 찍고 나중에 관찰한 새 목록을 만드는 ‘역순 탐조’에 적합한 앱이 없어 주말 프로젝트로 개발을 시작 사진마다 비용이 드는 GPT API를 대체하려고 집에 있는 RTX 3080으로 BioCLIP-2를 두 단계에 걸쳐 증류해 조류 전용 모델을 만듦 직접 진행한 NABirds 평가에서 WingCLIP-0.3의 1순위 정답률은 86.8% 로 매개변수가 7.9배인 BioCLIP-2의 86.3%를 근소하게 앞섬 촬영지의 월별 관찰 빈도로 …",
+          "summary": "Anacron 백도어는 병합 전 코드 리뷰를 거치고도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10에까지 들어감 xz 공격과 달리 누군가가 사회공학으로 프로젝트 내 권한을 얻은 정황이 없고, 백도어도 Git 저장소 안의 코드에 있었음 xz 사례에서 보듯 기여자의 신뢰도만으로는 공격을 막기 어렵고, 모든 패치에 두 명의 승인을 요구하기엔 인력이 부족함 Matthew Garrett의 실험에서 중급 LLM은 패치를 보자마자 의심스럽다고 판단했고, 같은 업체의 최하위 모델은 바이너리만 보고 백도어를 찾아냄 자유 소프트웨어 사용자를 …",
           "keywords": [
-            "이게",
-            "비둘기인가요",
-            "(×300)",
-            "사진",
-            "수백"
+            "1년간",
+            "놓친",
+            "Anacron",
+            "백도어",
+            "이제"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Parquet 파일 해부",
-          "link": "https://news.hada.io/topic?id=39677&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T10:56:23.000Z",
+          "title": "남성 858명 추적 결과, 운동량이 많아도 심방세동 위험은 높아지지 않아",
+          "link": "https://news.hada.io/topic?id=39691&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-25T15:39:54.000Z",
           "image": null,
-          "summary": "작은 테이블을 Parquet 파일로 저장해 파일 내부 구조와 쿼리가 데이터를 읽는 과정을 살펴볼 수 있는 대화형 시각화 도구 매직 바이트부터 행 그룹, 열 청크, 딕셔너리 페이지와 데이터 페이지, 페이지 인덱스, 푸터까지 각 구조를 클릭해 확인 가능 파일 쓰기 설정을 바꾸면 내부 데이터 배치가 어떻게 달라지는지 확인 가능 테이블에서 셀을 선택해 값이 저장된 물리적 페이지와 쿼리가 실제로 스캔하는 범위를 비교할 수 있음 쿼리를 실행하면 리더가 메타데이터를 활용해 불필요한 데이터를 건너뛰는 과정을 볼 수 있음 Parquet 파일 …",
+          "summary": "영국 리즈대 연구팀이 심방세동 진단을 받은 적 없는 남성 858명을 추적한 결과, 고강도 운동과 심방세동 발생 위험 증가 사이에 연관성이 나타나지 않음 피부 아래에 이식한 기록 장치로 매일 신체 활동 시간과 심장 박동을 측정해 증상이 없는 심방세동까지 포착 3년간 참가자 4명 중 1명에게서 심방세동이 새로 확인됨 심방세동이 발생한 사람 중 증상을 느낀 비율은 운동선수 50%, 비선수 5% 연구팀은 운동선수가 심방세동을 더 잘 알아차리기 때문에 실제보다 발병 위험이 높아 보였을 가능성을 제시함 운동량과 심방세동을 어떻게 …",
           "keywords": [
-            "Parquet",
-            "파일",
-            "해부"
+            "남성",
+            "858명",
+            "추적",
+            "결과",
+            "운동량이"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:00.575Z",
+      "fetchedAt": "2026-12-25T19:34:12.065Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -528,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:00.793Z",
+      "fetchedAt": "2026-12-25T19:34:12.204Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -602,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:00.982Z",
+      "fetchedAt": "2026-12-25T19:34:12.311Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -683,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:01.035Z",
+      "fetchedAt": "2026-12-25T19:34:12.386Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -691,6 +697,60 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개",
+          "link": "https://www.venturesquare.net/1140156/",
+          "pubDate": "2026-12-25T14:20:58.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/HIKE-785x522.jpg",
+          "summary": "하이크비전이 AI 데이터센터의 화재 예방과 물리적 보안을 위한 통합 관리 솔루션을 공개했다. 열화상 카메라와 광섬유 온도 감지, 음향 이미징 기술을 결합해 설비 과열과 방전, 가스 누출 등 이상 징후를 조기에 탐지한다. 자체 AI 모델과 자연어 영상 검색 기술을 적용해... The post 발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "AIoT",
+            "AI데이터센터",
+            "AI영상분석"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장",
+          "link": "https://www.venturesquare.net/1140157/",
+          "pubDate": "2026-12-25T14:17:45.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/TIPS-5-789x444.jpg",
+          "summary": "위밋모빌리티가 스케일업 팁스를 통한 물류 기술 사업화와 고용 창출 성과로 중소벤처기업부 장관 표창을 수상했다. 차량 온도관제 솔루션 ‘루티 콜드아이’를 상용화해 기존 LTE 방식 대비 운영비를 약 60% 절감했으며 프로젝트 시작 이후 임직원 수도 두 배 늘었다. 현재 ... The post 위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "글로벌진출",
+            "기후테크",
+            "루티"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진",
+          "link": "https://www.venturesquare.net/1140142/",
+          "pubDate": "2026-12-25T14:11:47.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ChatGPT___1225-789x493.jpg",
+          "summary": "핀테크 스타트업 헤일로가 챗GPT와 클로드, 피클 등 기존 AI 에이전트에 연결하는 송금 앱을 2027년 1월 출시할 예정이다. AI가 송금 대상과 금액을 입력하고 공동 지출 비용을 계산해 정산 요청까지 준비하는 방식이다. 실제 자금 이체는 이용자가 헤일로 앱에서 거래... The post 챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "AI금융",
+            "AI송금",
+            "AI에이전트"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "20대 개발자 두 명의 도전…바이브릭, 국제 AI 대회 결선 21일 만에 ‘트윈더브’ 상용화",
           "link": "https://www.venturesquare.net/1140122/",
@@ -726,63 +786,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "쿠팡, 전국 물류망 활용해 어린이 1,000여 명이 직접 고른 크리스마스 선물 배송",
-          "link": "https://www.venturesquare.net/1140091/",
-          "pubDate": "2026-12-24T08:57:27.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/cou-783x522.jpg",
-          "summary": "쿠팡이 크리스마스를 맞아 전국 19개 지역 아동복지시설 32곳의 어린이 1,000여 명에게 맞춤형 선물을 전달했다. 어린이들이 1인당 10만원 상당의 선물을 직접 고르고 쿠팡의 전국 물류망을 통해 배송받는 방식이다. 여정성 쿠팡 사회공헌위원회 공동위원장을 비롯한 임직원... The post 쿠팡, 전국 물류망 활용해 어린이 1,000여 명이 직접 고른 크리스마스 선물 배송 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "ESG경영",
-            "사회공헌",
-            "아동복지시설"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "AI가 설명하고 손끝으로 차트 읽는다…닷 ‘닷비스타’, 마이크로소프트 포용성 부문 수상",
-          "link": "https://www.venturesquare.net/1140083/",
-          "pubDate": "2026-12-24T08:51:25.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-24T113805.377-789x518.png",
-          "summary": "닷의 시각장애인용 윈도우 앱 ‘닷비스타’가 마이크로소프트 스토어 어워드 2026에서 포용성 부문을 수상했다. AI의 시각 자료 설명 기능과 촉각 디스플레이를 결합해 사용자가 슬라이드와 차트, 이미지의 내용과 공간적 배치까지 파악하도록 지원한다. 닷은 올해 에디슨 어워드... The post AI가 설명하고 손끝으로 차트 읽는다…닷 ‘닷비스타’, 마이크로소프트 포용성 부문 수상 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AI기술",
-            "CES2027",
-            "닷"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "하이어다이버시티, 대학 외국인 유학생 관리에 AI 도입…입국부터 취업·정주까지 지원",
-          "link": "https://www.venturesquare.net/1140071/",
-          "pubDate": "2026-12-24T06:43:06.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/1224-294x522.jpg",
-          "summary": "하이어다이버시티가 전국 71개 대학의 국제교류 관계자가 참석한 동계총회에서 AI 기반 외국인 유학생 관리 방안을 공개했다. 대학용 관리 시스템 하이어보드에 담당자의 확인이 필요한 학생을 사전에 선별하는 AI 업무 도우미를 도입할 예정이다. 전국 50개 대학 116개 부... The post 하이어다이버시티, 대학 외국인 유학생 관리에 AI 도입…입국부터 취업·정주까지 지원 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AI업무자동화",
-            "IBK창공",
-            "KADIA"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:03.317Z",
+      "fetchedAt": "2026-12-25T19:34:16.484Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -876,7 +882,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:03.575Z",
+      "fetchedAt": "2026-12-25T19:34:16.729Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -968,7 +974,7 @@
           "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:03.658Z",
+      "fetchedAt": "2026-12-25T19:34:16.766Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1067,7 +1073,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:04.985Z",
+      "fetchedAt": "2026-12-25T19:34:17.840Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1110,17 +1116,17 @@
           "summaryKo": null
         },
         {
-          "title": "1월 예상 공고 시각예술지원사업 - 네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0VWRW5zY00tc1AtbG1ZQWJkbXFrY0RXVFB0V1B6VDBDX3R0QndXeDNuaUYySGZMSXNSUDJ4aFVvRzhDRWNHMVJaNHFiUWlhUjdONUlJRTc2WnViN1F3WThpdnJuUWozdUVYbjhveTVVSWx5ZVFpbGxKNWRuZUdPN3RPLWRmUk01V1E?oc=5",
-          "pubDate": "2026-12-25T06:09:00.000Z",
+          "title": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 - 인천광역시",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcl9NQlVQWXY5bWs3TnJtWTdjeTdOVlV5MlE5ZVhPanJfekhIdEp5djlfSnpLQXNlMWN0QjB2WXBTbVhOeHYwSkN0Y2h3QXZ4d2N0YVJwWVlFR0lMVFJwQWF1NC1rNHZ6aWlBWm5ETjgtaG5BRzlYRE5iOFZFWEpCY2RfQmg3R01ZVUgxSV9IRQ?oc=5",
+          "pubDate": "2026-12-21T22:15:26.000Z",
           "image": null,
-          "summary": "1월 예상 공고 시각예술지원사업 네이버 프리미엄콘텐츠",
+          "summary": "내게 맞는 정책 · 지원 - 지원사업 - 2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고 인천광역시",
           "keywords": [
-            "1월",
-            "예상",
-            "공고",
-            "시각예술지원사업",
-            "네이버"
+            "내게",
+            "맞는",
+            "정책",
+            "지원",
+            "지원사업"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1144,97 +1150,97 @@
           "summaryKo": null
         },
         {
-          "title": "2021년 방송콘텐츠 제작 지원사업 공고 - 서울Pn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtcXQ3VjVSaUQ3cFBZenduM3B3UEhpQ24zZENOU3ZJaXlMdTBGTFhiaHM3amdKYlUteGVJR09UTVZFdnhtb05TQk4yMjVEWENIeGwwM0Y4eXRqMFd0T0w3ODlsWnFhNVI3X0o1ckVDa1Nha1VJWmdPWWRIcw?oc=5",
-          "pubDate": "2026-12-25T07:32:45.000Z",
+          "title": "1월 예상 공고 시각예술지원사업 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0VWRW5zY00tc1AtbG1ZQWJkbXFrY0RXVFB0V1B6VDBDX3R0QndXeDNuaUYySGZMSXNSUDJ4aFVvRzhDRWNHMVJaNHFiUWlhUjdONUlJRTc2WnViN1F3WThpdnJuUWozdUVYbjhveTVVSWx5ZVFpbGxKNWRuZUdPN3RPLWRmUk01V1E?oc=5",
+          "pubDate": "2026-12-25T06:09:00.000Z",
           "image": null,
-          "summary": "2021년 방송콘텐츠 제작 지원사업 공고 서울Pn",
+          "summary": "1월 예상 공고 시각예술지원사업 네이버 프리미엄콘텐츠",
           "keywords": [
-            "2021년",
-            "방송콘텐츠",
-            "제작",
-            "지원사업",
-            "공고"
+            "1월",
+            "예상",
+            "공고",
+            "시각예술지원사업",
+            "네이버"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T13:06:05.421Z",
+      "fetchedAt": "2026-12-25T19:34:18.220Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 4,
-      "rank": 1,
-      "change": "same"
-    },
-    {
       "key": "special post",
       "label": "Special Post",
       "count": 3,
-      "rank": 2,
-      "change": "same"
+      "rank": 1,
+      "change": "up"
     },
     {
-      "key": "나주시",
-      "label": "나주시",
+      "key": "글로벌진출",
+      "label": "글로벌진출",
+      "count": 2,
+      "rank": 2,
+      "change": "new"
+    },
+    {
+      "key": "기후테크",
+      "label": "기후테크",
       "count": 2,
       "rank": 3,
       "change": "new"
     },
     {
+      "key": "나주시",
+      "label": "나주시",
+      "count": 2,
+      "rank": 4,
+      "change": "down"
+    },
+    {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 4,
-      "change": "same"
+      "rank": 5,
+      "change": "down"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 6,
+      "change": "down"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 6,
-      "change": "same"
+      "rank": 7,
+      "change": "down"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 7,
-      "change": "same"
+      "rank": 8,
+      "change": "down"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
-      "rank": 8,
-      "change": "same"
-    },
-    {
-      "key": "공고",
-      "label": "공고",
-      "count": 3,
       "rank": 9,
-      "change": "new"
+      "change": "down"
     },
     {
-      "key": "지원사업",
-      "label": "지원사업",
-      "count": 2,
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
       "rank": 10,
-      "change": "same"
+      "change": "down"
     }
   ],
   "trendingGlobal": [
