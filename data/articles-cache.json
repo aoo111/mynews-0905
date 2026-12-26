@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T23:42:08.304Z",
+  "collectedAt": "2026-12-26T04:41:37.065Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -40,6 +40,19 @@
       "category": "경제·산업",
       "subcategory": "경제뉴스",
       "items": [
+        {
+          "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+          "link": "https://www.mk.co.kr/news/economy/12243112",
+          "pubDate": "2026-12-26T00:05:45.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.fa0e271955e449a1b5fe7bb0b89486b5_R.jpg",
+          "summary": "예대 금리차, 1998년 이후 최저 연체율은 4년 만에 두 배 껑충은행들의 실적 악화 우려가 커지고 있다. 예대 금리 차이가 28년 만에 가장 낮은 수준으로 줄어든 영향이다. 26..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
           "link": "https://www.mk.co.kr/news/economy/12243061",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…라면공장 정규직에 6500명 몰려",
-          "link": "https://www.mk.co.kr/news/economy/12243070",
-          "pubDate": "2026-12-25T12:14:16.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/25/news-p.v1.20261225.6d3bc5d51d244b20995ca4cbde85c785_R.jpg",
-          "summary": "성장 온기 못미치는 고용시장 상반기 채용 4만 → 2만건 ‘뚝’ 정규직 비중 21%P 대폭 하락 첫 취업연령도 25세로 늦어져 정부 대책은 노인 일자리 집중 “민간 청년채용에 지원..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:01.384Z",
+      "fetchedAt": "2026-12-26T04:41:26.736Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:01.456Z",
+      "fetchedAt": "2026-12-26T04:41:26.862Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -189,92 +189,92 @@
       "subcategory": "AI",
       "items": [
         {
-          "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218876",
-          "pubDate": "2026-12-26T07:59:52.000Z",
+          "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+          "pubDate": "2026-12-26T11:41:02.000Z",
           "image": null,
-          "summary": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 데스크톱 앱에 한국어와 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 30개 언어를 지원한다고 밝혔다.앱을 실행하면 운영체제의 언어 설정을 자동으로 인식해 메뉴 등을 해당 언어로 표시한다. 설정에서 앱을 재시작하지 않",
+          "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 '2027 AI 도구 순위 지수(2027 AI Tools Ranking Index)' 보고서를 통해 지난해 11월부터 올해 10월까지 6054개 AI 서비스의 웹사이트 방문 건수가 총 1441억9000만건으로",
           "keywords": [
-            "구글",
-            "안티그래비티",
-            "기능",
-            "대폭",
-            "강화"
+            "클로드",
+            "연간",
+            "방문",
+            "508%",
+            "급증"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218875",
-          "pubDate": "2026-12-26T07:40:15.000Z",
+          "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+          "pubDate": "2026-12-26T11:06:03.000Z",
           "image": null,
-          "summary": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론을 통해 AI와 기술 발전이 제기하는 문제가 갈수록 복잡하고 시급해지고 있다고 지적했다.특히 인간의 삶을 경제적 이익과 권력 추구에 종속시키려는 움직임을 비판했다. 효율성과 개인의 성공을 중시하는 사회에서 인간의 존엄성이",
+          "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당 공장은 자동차 시트와 머리 받침대, 팔걸이 등 내장 부품을 생산하는 곳으로, 로봇은 쉽게 휘어지는 시트 소재를 다루거나 부품을 기계에 넣고 꺼",
           "keywords": [
-            "교황",
-            "찰스",
-            "국왕",
-            "성탄절",
-            "메시지서"
+            "유니트리",
+            "무술",
+            "넘어",
+            "자동차",
+            "부품"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218874",
-          "pubDate": "2026-12-26T06:52:28.000Z",
+          "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+          "pubDate": "2026-12-26T10:49:14.000Z",
           "image": null,
-          "summary": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 추정되는 비정상적인 접근을 발견하고 즉시 접속 차단 등 긴급 보안 조치를 실시했다고 밝혔다.관세청은 AI를 활용한 공격으로 판단한 구체적인 근거나 공격 주체는 공개하지 않았다. 기존 해킹 과정에 AI를 활용한",
+          "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템 '아젠시(Agensh) 1.5'를 공개했다.아젠시는 별도의 중앙 관리자 없이 여러 에이전트가 자율적으로 작업을 분담하는 개발 프레임워크다. 각 에이전트는 미완료 작업을 찾아 코드를 작성하고 결",
           "keywords": [
-            "관세청",
-            "AI",
-            "해킹",
-            "추정",
-            "공격에"
+            "MS",
+            "코딩",
+            "에이전트",
+            "16개로",
+            "96시간"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218873",
-          "pubDate": "2026-12-25T19:04:19.000Z",
+          "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+          "pubDate": "2026-12-26T10:00:00.000Z",
           "image": null,
-          "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다. 영화 제작 기간 오픈AI와 대규모 투자 및 클라우드 계약을 체결한 가운데, 앤디 재시 아마존 CEO가 직접 영화를 관람한 뒤 배급 포기를 논의한 것으로 알려졌다.월스트리트저널(WSJ)은 23일(현지시간) 아마존이 오픈AI의 창업과 내부 권력 다툼을 소재로 제작한 영화 '아티피셜(Artificial)'의 배급을 지난 6월 포기했다고 보도했다.이에 따르면 아마존 경영진은 당초 세계에서 가장 강력한 기",
+          "summary": "글·그림 Dr. Alf",
           "keywords": [
-            "아마존",
-            "600억원",
-            "들인",
-            "알트먼",
-            "영화"
+            "AI카툰",
+            "Bob",
+            "Senior",
+            "IT",
+            "guy"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218872",
-          "pubDate": "2026-12-25T18:48:07.000Z",
+          "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+          "pubDate": "2026-12-26T10:00:00.000Z",
           "image": null,
-          "summary": "얀 르쿤이 제안한 차세대 AI 아키텍처 'JEPA'를 완전히 해결했다고 주장해 세계 AI 업계의 관심을 끌었던 중국 대학원생이 실제 로봇 시연 결과를 공개했다. 가상 환경에서만 학습한 소형 AI 모델로 실제 로봇의 정교한 작업을 수행하는 데 성공했지만, 이번 시연이 앞서 예고한 연구의 결과물인지는 밝히지 않았다.중국 저장대학교 박사과정 학생인 쑨쥔한은 23일 연구 프로젝트 페이지를 통해 로봇 제어 모델 '인택트 제로(INTACT-Zero)'의 실험 결과를 공개했다.이 모델의 매개변수는 약 1800만개로, 작업당 500~1000개의",
+          "summary": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다. 서랍은 비우고, 새 수첩은 꺼냅니다. 옷은 정리하고, 새 옷은 걸어 둡니다. 비우는 일과 들이는 일이 한 방 안에서 섞이는 주말입니다. 그러다 잠시 숨을 고를 때면 수첩 첫 장에 이렇게 적어 봅니다. 올해는, 운동하기, 재테크 공부, AI 공부, 숏폼 줄이기, 잠 일찍 자기.그런데 그 목록을 가만히 들여다보면, 하고 싶어서라기보다 해야 할 것 같아서 적은 것이 꽤 섞여 있습니다. 결심에 앞서 올해를 한 번 정산해 보면 어떨까요. 올해 나는 무엇이 필요하다고 생각했고, 정작 무엇을",
           "keywords": [
-            "JEPA",
-            "해결했다",
-            "중국",
-            "연구자",
-            "가상"
+            "내면",
+            "지도",
+            "그리기",
+            "48",
+            "Inner"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:02.498Z",
+      "fetchedAt": "2026-12-26T04:41:27.889Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:02.656Z",
+      "fetchedAt": "2026-12-26T04:41:28.051Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "프랑스가 결제 시스템 침해로 범칙금 온라인 납부를 중단함",
-          "link": "https://news.hada.io/topic?id=39704&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T22:43:13.000Z",
+          "title": "프로그래머라면 한 번쯤 도전해 볼 프로젝트 6가지 (2019)",
+          "link": "https://news.hada.io/topic?id=39722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T03:34:02.000Z",
           "image": null,
-          "summary": "프랑스 국가사이버보안청(ANSSI)이 범칙금 결제 시스템 침해를 확인하자 프랑스 정부가 2026년 12월 24일 Amendes.gouv.fr의 온라인 납부를 중단함 프랑스 내무부는 유출 데이터가 교통법규 위반 처리 기관(ANTAI)의 자체 시스템이 아닌 외부 결제 대행사 시스템에 있었다고 밝힘 유출 자료를 분석한 FrenchBreaches는 21년 넘게 쌓인 범칙금 약 273만 건을 확인했으며, 실제 피해자 수는 알 수 없음 내무부는 개인정보 유출이 없다고 밝혔지만, 유출 자료에는 카드번호 일부와 유효기간, 결제 이력이 포함됨 조사한 항목에서는 전체 카드 …",
+          "summary": "새 언어나 프레임워크를 익힐 때는 전에 만들어 본 프로젝트를 다시 구현해도 매번 새로운 것을 배울 수 있음 텍스트 편집기를 직접 만들다 보면 짧은 줄을 지나도 커서가 원래 열을 기억하는 것처럼 평소 눈치채지 못한 동작까지 발견하게 됨 2D 게임은 대형 엔진 대신 기본 그래픽 라이브러리로 만들면 화면을 그리고 입력을 받아 게임 상태를 갱신하는 과정을 직접 다룰 수 있음 작은 BASIC 컴파일러는 어셈블리어 대신 익숙한 언어로 코드를 생성하면 컴파일러 자체에 집중할 수 있음 미니 운영체제까지 만들어 봤다면 여러 프로젝트 …",
           "keywords": [
-            "프랑스가",
-            "결제",
-            "시스템",
-            "침해로",
-            "범칙금"
+            "프로그래머라면",
+            "번쯤",
+            "도전해",
+            "프로젝트",
+            "6가지"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
-          "link": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T22:40:13.000Z",
+          "title": "Ladybird 2026.52.0 알파 - Bitwarden 자동 입력 개선",
+          "link": "https://news.hada.io/topic?id=39720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T02:36:45.000Z",
           "image": null,
-          "summary": "Loyal AI가 매개변수 300억 개를 6.9GB에 담은 개인용 AI 비서 모델 Puli 1.5를 공개함 Muse Glimmer 1.5 30B를 기반으로 거의 모든 가중치를 세 가지 값 중 하나로 저장하면서 131K 토큰의 컨텍스트를 유지함 모델 크기는 16비트 원본의 8분의 1이며, Loyal AI 자체 평가에서 7개 벤치마크 점수는 원본 대비 평균 90% 같은 크기의 전작보다 7개 평가 모두에서 점수가 올랐으며, 여러 건의 도구 호출을 한 번에 처리하는 평가에서는 64.0점에서 91.0점으로 상승함 별도 라이선스에 따라 Anthropic과 그 대리인은 Puli 1.5를 쓸 수 없으며 …",
+          "summary": "Ladybird 2026.52.0 알파에서 로그인 입력란 아래에 Bitwarden 자동 입력 후보가 목록으로 표시됨 HTTP 인증을 사용하는 사이트에 접속하면 사용자 이름과 비밀번호를 묻는 로그인 창이 열림 확장 기능이 웹페이지 옆에 탭을 바꿔도 열린 상태를 유지하는 사이드바를 표시할 수 있음 <datalist>가 있는 텍스트 입력란에서는 글자를 입력하는 동안 제안 목록이 표시됨 페이지가 유휴 상태일 때 자바스크립트 메모리를 정리해 Speedometer 3 점수가 약 3% 상승 비밀번호 관리와 확장 기능 Bitwarden 자동 입력 후보가 로그인 입력란 아래에 …",
           "keywords": [
-            "Loyal",
-            "Puli",
-            "도구",
-            "호출",
-            "성능을"
+            "Ladybird",
+            "2026",
+            "52",
+            "알파",
+            "Bitwarden"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "소프트웨어가 더는 희소하지 않은 시대의 앱스토어",
-          "link": "https://news.hada.io/topic?id=39702&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T22:37:13.000Z",
+          "title": "C-Portify - USB-B 단자를 USB-C로 교체하는 키트",
+          "link": "https://news.hada.io/topic?id=39719&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T02:33:45.000Z",
           "image": null,
-          "summary": "Manton Reece는 대부분의 소프트웨어 개발 비용이 0에 가까워지면 상업용 앱 시장이 급격히 무너질 것으로 전망함 AI가 디자인한 앱은 서로 비슷해 보여도 대체로 과거의 앱보다 디자인이 나아져, 오히려 돋보이기가 어려워짐 개발자는 경쟁사가 적은 비용으로 복제하기 어려운 백엔드 인프라와 생태계를 바탕으로 구독 서비스에 더 의존하게 될 전망 무료 앱이 늘고 구독 매출이 앱스토어 밖으로 옮겨가면 애플이 수수료율 30%를 지켜도 수수료를 매길 매출 자체가 줄어듦 애플은 기존 수수료 체계를 방어하는 데 그치지 않고 앱스토어를 …",
+          "summary": "C-Portify는 기기 기판에서 스루홀 방식 USB-B 단자를 떼어낸 자리에 USB-C 단자를 장착할 수 있는 변환 키트 기존 기판의 구멍에 변환 기판을 맞춰 납땜하고, 작은 구멍 4개는 전선이나 부품 핀으로 연결함 케이스가 없는 기판처럼 전면 패널이 필요 없는 경우에는 패널을 생략할 수 있음 PCBWay에서 기판을 주문하거나 공개된 거버 파일로 원하는 PCB 제조사에 제작을 맡길 수 있음 제작자가 EU 지역에서만 3개 기준 DIY 키트 10유로, 조립 키트 15유로에 판매하며 배송비는 별도 기판 제작과 설계 C-Portify 저장소에서 거버 파일을 내 …",
           "keywords": [
-            "소프트웨어가",
-            "더는",
-            "희소하지",
-            "않은",
-            "시대의"
+            "Portify",
+            "USB",
+            "단자를",
+            "C로",
+            "교체하는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "IBM OS/2 v2.x용 Windows 3.1 소스 코드",
-          "link": "https://news.hada.io/topic?id=39701&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T21:36:34.000Z",
+          "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+          "link": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T01:39:25.000Z",
           "image": null,
-          "summary": "인터넷 아카이브에 IBM OS/2 v2.x용 Windows 3.1 소스 코드가 등록됨 자료 제목에는 IBM과 Microsoft가 함께 표기됨 소스 코드 다운로드 IBM OS/2 v2.x Windows 3.1 source code - 인터넷 아카이브에서 무료 다운로드로 제공",
+          "summary": "코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대도 끝날 수 있음 3월 이후 Xcode에서 직접 코드를 쓰며 새 프로젝트를 시작한 적이 없고, 에이전트가 작성한 코드는 읽지도 않았음 GPT-6.3 Astra로 2주 동안 외부 게임 엔진이나 에셋 없이 하루에 두세 개씩 플레이 가능한 게임을 만들었고, 일부는 완성작 수준이었음 에이전트가 복잡한 코드를 직접 다루면서 전통적인 IDE와 미들웨어의 입지가 좁아지고, 화면 조작 없이 에이전트가 제어할 수 있는 앱이 살아남을 …",
           "keywords": [
-            "IBM",
-            "OS/2",
-            "v2",
-            "x용",
-            "Windows"
+            "시대의",
+            "손으로",
+            "코드를",
+            "쓰는",
+            "내년이"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Tell HN: Bitbucket이 수년 전 만든 내 저장소들을 예고 없이 삭제함",
-          "link": "https://news.hada.io/topic?id=39700&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-25T21:33:34.000Z",
+          "title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
+          "link": "https://news.hada.io/topic?id=39717&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T01:36:25.000Z",
           "image": null,
-          "summary": "2012년부터 취미로 진행한 프로젝트가 여러 개 있었음 몇 년간 로그인하지 않은 건 내 잘못이지만, 오늘 확인해 보니 저장소가 모두 삭제된 상태였음 받은편지함에는 저장소 삭제를 예고하는 이메일이 한 통도 없었음 고객 지원팀에는 연락조차 닿지 않아 아무 도움도 받지 못함",
+          "summary": "다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함. 고대 고전부터 19세기 작가의 작품과 신작까지, 진지한 문학 작품이든 여름에 가볍게 읽을 소설이든 모두 환영함 올해는 드디어 Charles Dickens의 A Tale of Two Cities를 읽었고, James Joyce의 Ulysses는 세 번째로 도전해 보니 이제는 나와 맞지 않는 작품이라고 인정할 때가 된 듯함 Don Winslow의 The Cartel 시리즈 세 권을 The Power of the Dog, The Cartel, The Border 순으로 읽음. 오랜만에 읽은 범죄 스릴러 시리즈인데 이런 이야기를 더 읽고 싶어졌음 …",
           "keywords": [
-            "Tell",
+            "Ask",
             "HN:",
-            "Bitbucket이",
-            "수년",
-            "만든"
+            "2026년에는",
+            "어떤",
+            "소설을"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:03.528Z",
+      "fetchedAt": "2026-12-26T04:41:28.637Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:03.678Z",
+      "fetchedAt": "2026-12-26T04:41:28.754Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:03.838Z",
+      "fetchedAt": "2026-12-26T04:41:28.938Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:03.890Z",
+      "fetchedAt": "2026-12-26T04:41:28.994Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -788,7 +788,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:06.211Z",
+      "fetchedAt": "2026-12-26T04:41:31.502Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -882,7 +882,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:06.516Z",
+      "fetchedAt": "2026-12-26T04:41:31.787Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -890,6 +890,22 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "A look back at the European unicorns of 2026",
+          "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "pubDate": "2026-12-25T23:45:00.000Z",
+          "image": null,
+          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+          "keywords": [
+            "Fundraising",
+            "Startups",
+            "evergreens",
+            "unicorns"
+          ],
+          "isForeign": true,
+          "titleKo": "2026년 유럽 유니콘 기업을 되돌아보는 시간",
+          "summaryKo": "2026년 유럽에서는 57개의 새로운 유니콘 기업이 탄생했습니다. 이는 주당 1개 이상에 해당하는 수치입니다."
+        },
         {
           "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
           "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
@@ -955,26 +971,9 @@
           "isForeign": true,
           "titleKo": "Higgsfield가 AI 동영상을 중심으로 빠르게 성장하는 비즈니스를 구축한 방법",
           "summaryKo": "Higgsfield의 공동 창업자가 AI 동영상 스타트업의 빠른 성장을 이끄는 원동력과 경쟁사보다 앞서 나가기 위한 전략을 설명합니다."
-        },
-        {
-          "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-          "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-          "pubDate": "2026-12-16T21:51:20.000Z",
-          "image": null,
-          "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
-          "keywords": [
-            "Startups",
-            "Venture",
-            "Alphabet",
-            "Astro Teller",
-            "StrictlyVC Mountain View"
-          ],
-          "isForeign": true,
-          "titleKo": "혁신적인 아이디어, 자금, 그리고 실리콘밸리 최대의 도전을 이끄는 사람들: Google X의 StrictlyVC",
-          "summaryKo": "2027년 2월 4일 마운틴뷰에서 열리는 StrictlyVC 이벤트의 헤드라이너로 나설 실리콘밸리 스타 두 명을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:06.616Z",
+      "fetchedAt": "2026-12-26T04:41:34.144Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1073,7 +1072,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:07.704Z",
+      "fetchedAt": "2026-12-26T04:41:35.816Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1081,23 +1080,6 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
-        {
-          "title": "[지원사업 공고] 12월 25일 새 정부 지원사업 공고 16건… 수출 7건·기술 4건 - CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LUTlYd01UQzB4clZ5ZGF6VGJyMDZqSkZUWmYxS2ZZeEpuaXpuY0sydlZwQzluUUVnUkdZMVdkNUlQMERjNUt1bmhHc3BuSXJMRWlzV3l4cV9pQVpkN1dpOWVR?oc=5",
-          "pubDate": "2026-12-25T03:31:42.000Z",
-          "image": null,
-          "summary": "[지원사업 공고] 12월 25일 새 정부 지원사업 공고 16건… 수출 7건·기술 4건 CEO Economy",
-          "keywords": [
-            "지원사업",
-            "공고",
-            "12월",
-            "25일",
-            "정부"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
         {
           "title": "중기부, 창업지원사업 통합공고 실시 - 투데이에너지",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TLVIxR3U0Si1aaGhCNnFpSlVOcWFDS3dkODBaMjRIRGwwQU82clNTQi1fMlVnWjhvUmc4cldJbE9OTDg5U2xRYlcwXzRRLVVXcmZDWUw4eDVIUy1kUnhOOWxmcVE2M2pBajZLQmlB?oc=5",
@@ -1110,6 +1092,23 @@
             "통합공고",
             "실시",
             "투데이에너지"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[정부지원사업] 경상남도 진주시, 농산물 유통분야 지원사업 공고… 2027년 1월 15일까지 신청 - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xeGNHeWFOcUxZQlpZVmlKNjVhUnlXaThCNV9FR2xJZEVZWVRNbFNXMVB5Q05zMGoyMDFXRG5lamplYlYxaUVnTWVKWXB6VlFLaVc4QnR2emRzNmR6UVllOUtrTlJRdkE1M2lqNVJ6blRpcEVzRWc?oc=5",
+          "pubDate": "2026-12-25T08:21:27.000Z",
+          "image": null,
+          "summary": "[정부지원사업] 경상남도 진주시, 농산물 유통분야 지원사업 공고… 2027년 1월 15일까지 신청 CEO Economy",
+          "keywords": [
+            "정부지원사업",
+            "경상남도",
+            "진주시",
+            "농산물",
+            "유통분야"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1133,41 +1132,41 @@
           "summaryKo": null
         },
         {
-          "title": "2027년 창업지원 4조 6,943억 원, 역대 최대 규모 - 뉴스데일리",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02N3RQYzZBbFNMa0ZLc1NJS3NJLXF4MVV2MkFyTlVFRVJGejhBU2JyUEgwang1bExDcGZjdTNxTUNMZzFFYzkzNmdtTU84NDM0eTFxdmJZM1JwWmdZZW84bnpvVnR2WEhaOGtR?oc=5",
-          "pubDate": "2026-12-25T09:53:04.000Z",
+          "title": "보건산업진흥원, ‘2027년 지원사업 공고 계획’ 발표 - 주간한국",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vRXZNWTZRam9wd1N4SDdRVjVOZ3FFekFFaVU5SlBtOXV5MHN2UXVQc2dDZVl3Skg3dGhrRHpkQXZ0Z3VQQ01zbDA1RGJDQ29hR1BfSlR6a3haSkJNbjAxdVZjUG96dEU5SXhGSkdOYkTSAXRBVV95cUxNUTNUT3dqRU9URjQwYncwUlVLeFNQVWlfNHkxdENCVnprUU12eHBGMzFTQk9DSFFEMjFPN2hvY2c1cHpyX1pmQkYtcmVDT2V5dC1QMkFMeXppQ2NBbFhBUUgyeXVUN1VDcjAtRjZ3c1B1ZWV2LQ?oc=5",
+          "pubDate": "2026-12-24T02:09:38.000Z",
           "image": null,
-          "summary": "2027년 창업지원 4조 6,943억 원, 역대 최대 규모 뉴스데일리",
+          "summary": "보건산업진흥원, ‘2027년 지원사업 공고 계획’ 발표 주간한국",
           "keywords": [
+            "보건산업진흥원",
             "2027년",
-            "창업지원",
-            "4조",
-            "943억",
-            "역대"
+            "지원사업",
+            "공고",
+            "계획"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "1월 예상 공고 시각예술지원사업 - 네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0VWRW5zY00tc1AtbG1ZQWJkbXFrY0RXVFB0V1B6VDBDX3R0QndXeDNuaUYySGZMSXNSUDJ4aFVvRzhDRWNHMVJaNHFiUWlhUjdONUlJRTc2WnViN1F3WThpdnJuUWozdUVYbjhveTVVSWx5ZVFpbGxKNWRuZUdPN3RPLWRmUk01V1E?oc=5",
-          "pubDate": "2026-12-25T06:09:00.000Z",
+          "title": "중기부, 제조창업 지원사업 주관기관 21곳 모집… 내년 3월 스타트업 132곳 별도 공모 - 와우테일",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZlJVZXZOUkJpRjN1U3psY3VxNHhLdDFLZlAtTHRhLWVzYzdYS3ZLenVjYmRFNXBPOTF3S285QzRXZEEtOWpudk5MbXpmSHM?oc=5",
+          "pubDate": "2026-12-21T16:00:37.000Z",
           "image": null,
-          "summary": "1월 예상 공고 시각예술지원사업 네이버 프리미엄콘텐츠",
+          "summary": "중기부, 제조창업 지원사업 주관기관 21곳 모집… 내년 3월 스타트업 132곳 별도 공모 와우테일",
           "keywords": [
-            "1월",
-            "예상",
-            "공고",
-            "시각예술지원사업",
-            "네이버"
+            "중기부",
+            "제조창업",
+            "지원사업",
+            "주관기관",
+            "21곳"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-25T23:42:08.296Z",
+      "fetchedAt": "2026-12-26T04:41:36.361Z",
       "error": null
     }
   },
@@ -1236,9 +1235,9 @@
       "change": "same"
     },
     {
-      "key": "공고",
-      "label": "공고",
-      "count": 2,
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 3,
       "rank": 10,
       "change": "new"
     }
@@ -1317,12 +1316,12 @@
       "labelKo": "안전 및 정렬"
     },
     {
-      "key": "strictlyvc mountain view",
-      "label": "StrictlyVC Mountain View",
-      "count": 2,
+      "key": "agentio",
+      "label": "Agentio",
+      "count": 1,
       "rank": 10,
-      "change": "same",
-      "labelKo": "StrictlyVC 마운틴뷰"
+      "change": "new",
+      "labelKo": "Agentio"
     }
   ]
 }
