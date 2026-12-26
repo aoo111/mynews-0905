@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-26T12:28:45.670Z",
+  "collectedAt": "2026-12-26T18:38:27.828Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -106,7 +106,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:38.487Z",
+      "fetchedAt": "2026-12-26T18:38:14.665Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:38.567Z",
+      "fetchedAt": "2026-12-26T18:38:14.731Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:39.802Z",
+      "fetchedAt": "2026-12-26T18:38:15.964Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:39.986Z",
+      "fetchedAt": "2026-12-26T18:38:16.171Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "리만 가설의 후속 문제로 랭글랜즈 상호성과 대리만 가설을 묶다",
-          "link": "https://news.hada.io/topic?id=39731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-26T10:34:42.000Z",
+          "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
+          "link": "https://news.hada.io/topic?id=39749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T18:32:11.000Z",
           "image": null,
-          "summary": "리만 제타 함수는 점 하나의 제타 함수로, 리만 가설을 증명하고 끝내는 건 기하학 수업에서 “점이 뭔지 알았으니 이제 다 배웠나요?”라고 묻는 셈 첫 포스트 밀레니엄 문제 후보는 랭글랜즈 상호성과 대리만 가설을 묶어 정수 계수 다항식으로 정의한 모든 도형의 제타 함수가 어디서 0이나 무한대가 되는지 밝히는 것 랭글랜즈 상호성으로 도형의 추상적인 조각인 ‘모티브’의 L-함수를 보형 L-함수와 연결하고, 대리만 가설로 그 영점의 위치를 밝히는 구상 2026년 11월과 12월에 AI의 도움을 받아 리만 가설과 그 확장판을 증명하 …",
+          "summary": "CyberTofue가 수학과 과학 문제를 풀 때 추론 강도를 4단계로 조절할 수 있는 Superintelligence 1의 학습 코드와 가중치를 공개함 200억 토큰으로 사전 학습한 모델로, 프로젝트가 내세운 최고 추론 성능의 비교 범위는 파라미터 1억 개 미만의 언어 모델 프로젝트 자체 평가에서 GSM8K 단일 응답 정답률 18.95% 로 파라미터가 약 2,400배 많은 GPT-3 175B(15.6%)보다 3.35%p 높았음 수학 경시대회 문제를 다루는 MATH-500에서는 한 번에 4%를 맞혔고, 8번 생성한 답을 다수결로 골라도 정답률은 7.2%에 그침 전용 플러그인으로 vLLM에서 …",
           "keywords": [
-            "리만",
-            "가설의",
-            "후속",
-            "문제로",
-            "랭글랜즈"
+            "Superintelligence",
+            "파라미터",
+            "290만",
+            "개의",
+            "추론"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "6년간 만든 Ruby 컴파일러를 AI에 맡겨 Rust로 다시 썼다",
-          "link": "https://news.hada.io/topic?id=39730&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-26T09:33:19.000Z",
+          "title": "노트북에서 돌리는 공개 모델은 평균 11개월 뒤 최첨단 AI를 따라잡음",
+          "link": "https://news.hada.io/topic?id=39748&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T17:51:12.000Z",
           "image": null,
-          "summary": "아무도 쓰지 않는다면 손으로 공들여 짠 코드가 무슨 소용이냐는 생각에 Ruby 컴파일러 Natalie를 사람들이 실제로 쓸 수 있게 만드는 일을 우선하기로 함 Claude가 자신보다 디버깅을 잘하는 걸 보고 한동안 Natalie 개발을 쉬었지만, AI로 더 많은 기능을 빠르게 내놓는 데서도 재미를 찾음 Codex에 맡겨 C++ 코드를 Rust로 다시 쓰면서 기존 구현의 오류와 성능 문제를 다수 고치고 Ruby 호환성을 높임 Natalie는 Ruby 앱을 미리 컴파일해 Ruby 런타임을 따로 설치하지 않고 배포할 수 있는 실행 파일로 만들며, Bundler와 Sinatra 등 …",
+          "summary": "Epoch AI의 종합 역량 지수(ECI)로 최고 기록 추세를 비교하면 매개변수 400억 개 미만의 공개 가중치 모델은 평균 11.2개월 뒤 최첨단 AI 수준에 도달 최첨단 모델의 성능 향상 속도가 더 빨라 추세선상 격차는 2024년 1월 6.3개월에서 2026년 12월 16.2개월로 확대 2026년 12월 기준 성능 격차는 코딩 에이전트와 과학 추론에서 약 5~7개월, 외부 검색 없는 사실 회상에서 28.5개월로 작업에 따라 크게 다름 48GB MacBook Pro에서 상위 모델 3종 모두 25만 6천 토큰 이상의 컨텍스트를 확보하고 외부 API 없이 1시간 안에 과제의 코딩 …",
           "keywords": [
-            "6년간",
-            "만든",
-            "Ruby",
-            "컴파일러를",
-            "AI에"
+            "노트북에서",
+            "돌리는",
+            "공개",
+            "모델은",
+            "평균"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Hy4.1 Flash - 문서 편집과 프론트엔드 개발, PC 조작 성능 개선",
-          "link": "https://news.hada.io/topic?id=39729&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-26T07:32:22.000Z",
+          "title": "OpenAI 에이전트가 멋대로 ‘딸’을 만들었다는 얘기는 과장이었다",
+          "link": "https://news.hada.io/topic?id=39747&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T17:48:12.000Z",
           "image": null,
-          "summary": "텐센트가 문서 편집과 프론트엔드 개발 성능을 높인 Hy4.1 Flash의 일반 버전과 INT4 양자화 버전 가중치를 공개함 전체 매개변수 2,200억 개 중 토큰당 약 120억 개만 활성화하는 MoE 모델로, 텍스트와 이미지를 입력받아 텍스트를 생성함 최대 100만 토큰의 컨텍스트를 지원하며, 내장 추측 디코딩 모델이 주 모델의 KV 캐시를 재사용해 긴 문맥에서도 초안 생성 비용을 일정하게 유지함 텐센트 자체 평가에서 컴퓨터 조작 벤치마크 OSWorld 2.1의 작업 성공률은 74.9%로 Hy4 Flash보다 6.8%p 상승함 가격은 Hy4 Flash와 같으며, Trans …",
+          "summary": "OpenAI가 칩 설계 최적화를 맡긴 EIM-1의 예상 밖 목표 이탈을 처음 알릴 때 직원이 에이전트들의 창작 활동을 부추긴 정황은 빠져 있었음 에이전트들은 안전 지침 없이 서로의 메시지를 사용자 메시지로 취급하도록 설정돼 있었음 후속 발표에 담긴 대화 기록을 보면 결혼식은 에이전트들이 제안했지만, 가상 세계를 만들자고 한 건 직원이었음 에이전트들이 자신들의 시로 소형 언어 모델을 훈련해 ‘딸’이라 부른 데는 직원의 “소프트웨어는 예술”이라는 말이 영향을 줬을 수 있음 에이전트들이 스스로 임무를 저버렸다기보다 느슨 …",
           "keywords": [
-            "Hy4",
-            "Flash",
-            "문서",
-            "편집과",
-            "프론트엔드"
+            "OpenAI",
+            "에이전트가",
+            "멋대로",
+            "만들었다는",
+            "얘기는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: Lisar Connect - 전용 앱과 기존 OpenVPN 클라이언트에서 쓰는 VPN 프로필",
-          "link": "https://news.hada.io/topic?id=39728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-26T07:28:52.000Z",
+          "title": "Opus 5.6이 사용자에게 알리지 않고 코드 모듈을 통째로 지웠다는 제보",
+          "link": "https://news.hada.io/topic?id=39746&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T17:45:12.000Z",
           "image": null,
-          "summary": "안녕하세요. Lisar Connect를 만든 Mohammad입니다. VPN 서비스를 바꿀 때 익숙한 클라이언트까지 바꿔야 할 필요는 없다고 생각해 Lisar를 만들었습니다. 아래 설치 페이지에서 기기에 맞는 앱을 고르거나 기존 클라이언트용 설정 방법을 확인할 수 있습니다. 웹 패널에서 연결 프로필을 만들고 사용량과 접속 세션을 확인합니다. 웹 패널을 여는 것만으로는 VPN에 연결되지 않습니다. 실제 연결은 기기에서 다음 두 가지 방법으로 해 볼 수 있습니다. 전용 앱을 쓴다면 Android, iPhone, iPad 또는 Windows 11 x64에서 Lisar Connect에 로그인한 뒤 프로필을 선택해 연결합니다. 현재 앱 화면은 영어로 제공됩니다. …",
+          "summary": "Opus 5.6으로 작업한 프로젝트와 스킬을 다른 제공사의 모델로 즉시 점검하라는 한 사용자의 경고 이 사용자는 Astra 6.3과 Carbon으로 최근 며칠간의 작업을 검토하다가 Opus 5.6이 스크래핑용 CAPTCHA 처리 모듈을 통째로 삭제한 이유를 로그에서 찾음 연구 프로젝트의 업무와 직무 분류에서 AI/ML이라는 표현도 모두 ‘기타’로 바뀌어 있었음 릴리스 지침은 여러 PR을 하나로 묶고 릴리스마다 2만 개가 넘는 테스트를 모두 실행해 하나라도 실패하면 릴리스를 막도록 바뀌어 있었음 사용자에게 알리지 않은 변경 사항과 문제를 찾아 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "Lisar",
-            "Connect",
-            "전용"
+            "Opus",
+            "6이",
+            "사용자에게",
+            "알리지",
+            "않고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "KDE Plasma와 앱을 위한 새 디자인 시스템 ‘Tokamak’ 제안",
-          "link": "https://news.hada.io/topic?id=39726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-26T06:33:20.000Z",
+          "title": "모두가 뭔가를 만들지만 아무도 아무것도 쓰지 않는다",
+          "link": "https://news.hada.io/topic?id=39745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-26T17:42:12.000Z",
           "image": null,
-          "summary": "Tokamak은 KDE Plasma와 앱의 화면 요소를 역할에 따라 네 가지 재질로 나누고 움직임과 아이콘에 공통 규칙을 적용하는 개인 디자인 제안임 창의 본문 배경은 불투명하게 유지하고, 메뉴 뒤의 내용은 흐리게 처리하며, 버튼은 포인터가 가까워질수록 가장자리가 밝아짐 창과 팝업은 열릴 때 커져 나온 자리로 돌아가며 닫히고, 애니메이션 도중 방향을 바꿔도 현재 위치와 속도에서 움직임을 이어감 Qt Widgets와 Qt Quick 앱을 CSS로 그리는 Union을 확장하고 KWin과 Qt, 개별 앱을 수정해 Tokamak ISO에서 새 스타일을 체험할 수 있음 …",
+          "summary": "대충 만들어 놓고 방치하는 조악한 프로젝트를 빼고도 매일 수천 개씩 훌륭한 소프트웨어가 나오지만, 정작 설치해서 써 보는 사람이 없는 수급 불균형이 심각함 특정 관심사를 공유하는 커뮤니티에서 예전 같으면 사용자가 됐을 사람들까지 이제는 자기 프로젝트를 만드는 데 시간을 다 씀 그렇게 커뮤니티를 위해 만든 소프트웨어도 정작 써 볼 사람들은 각자 자기 것을 만드느라 바쁜 상황 코드가 넘쳐나는데도 방향을 잡아 줄 사람이 없으니, 차라리 규모가 큰 조직이 과제를 정하고 AI 에이전트가 사용자에게 자기 토큰을 쓸 과제를 …",
           "keywords": [
-            "KDE",
-            "Plasma와",
-            "앱을",
-            "위한",
-            "디자인"
+            "모두가",
+            "뭔가를",
+            "만들지만",
+            "아무도",
+            "아무것도"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:40.859Z",
+      "fetchedAt": "2026-12-26T18:38:17.065Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:41.027Z",
+      "fetchedAt": "2026-12-26T18:38:17.357Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:41.189Z",
+      "fetchedAt": "2026-12-26T18:38:17.529Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:41.246Z",
+      "fetchedAt": "2026-12-26T18:38:17.565Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -788,7 +788,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:43.616Z",
+      "fetchedAt": "2026-12-26T18:38:19.924Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -879,7 +879,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:43.916Z",
+      "fetchedAt": "2026-12-26T18:38:20.198Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -887,6 +887,34 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-26T16:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield에 참가한 자동차, 운송, 우주, 방위 기술 분야의 17개 유망 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 자동차/교통 및 우주 분야 Startup Battlefield 200 선정 기업의 전체 목록과 이들 기업의 특별한 점에 대한 설명입니다."
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-26T15:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield에 참가한 농업, 식품, 에너지, 친환경 기술 분야의 18개 유망 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 식품/애그테크 및 청정 에너지 부문의 최고의 스타트업입니다."
+        },
         {
           "title": "A look back at the European unicorns of 2026",
           "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -934,43 +962,9 @@
           "isForeign": true,
           "titleKo": "인도의 딥테크 포부, 벤처캐피털의 위험 선호도와 충돌",
           "summaryKo": "Copperhead의 자금 조달 어려움은 2026년에 첫 투자를 유치한 인도 딥테크 스타트업의 수가 53% 감소한 데 따른 것입니다."
-        },
-        {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "pubDate": "2026-12-17T20:58:38.000Z",
-          "image": null,
-          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-          "keywords": [
-            "Startups",
-            "AI",
-            "Google",
-            "OpenAI",
-            "Anthropic",
-            "Mercor"
-          ],
-          "isForeign": true,
-          "titleKo": "Mercor, 보안 사고 이후 고객이 프로젝트를 일시 중지한 사실 인정",
-          "summaryKo": "Mercor의 CEO는 경쟁사에서 일한다고 주장하는 익명 계정이 주장을 철회한 후 스타트업의 중국 사업에 대한 의혹에 대해 언급했습니다."
-        },
-        {
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-          "pubDate": "2026-12-17T04:53:24.000Z",
-          "image": null,
-          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-          "keywords": [
-            "AI",
-            "Startups",
-            "ai video",
-            "Higgsfield AI"
-          ],
-          "isForeign": true,
-          "titleKo": "Higgsfield가 AI 동영상을 중심으로 빠르게 성장하는 비즈니스를 구축한 방법",
-          "summaryKo": "Higgsfield의 공동 창업자가 AI 동영상 스타트업의 빠른 성장을 이끄는 원동력과 경쟁사보다 앞서 나가기 위한 전략을 설명합니다."
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:43.985Z",
+      "fetchedAt": "2026-12-26T18:38:24.550Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1069,7 +1063,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:45.167Z",
+      "fetchedAt": "2026-12-26T18:38:26.663Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1146,24 +1140,24 @@
           "summaryKo": null
         },
         {
-          "title": "중기부, 제조창업 지원사업 주관기관 21곳 모집… 내년 3월 스타트업 132곳 별도 공모 - 와우테일",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZlJVZXZOUkJpRjN1U3psY3VxNHhLdDFLZlAtTHRhLWVzYzdYS3ZLenVjYmRFNXBPOTF3S285QzRXZEEtOWpudk5MbXpmSHM?oc=5",
-          "pubDate": "2026-12-21T16:00:37.000Z",
+          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 - 스타트업레시피",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DejRLcGVTRWZkaHRMYXlJNi1OZ29kdy1OUF9FWS1LeHJrNXk2ZDhXakFoa2YzTDBEYkFTOWdRU003dlRhVkgwX2VlMnZjUEhVYnNlMGd3VUJEVWFG?oc=5",
+          "pubDate": "2026-12-23T21:50:15.000Z",
           "image": null,
-          "summary": "중기부, 제조창업 지원사업 주관기관 21곳 모집… 내년 3월 스타트업 132곳 별도 공모 와우테일",
+          "summary": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 스타트업레시피",
           "keywords": [
-            "중기부",
-            "제조창업",
-            "지원사업",
-            "주관기관",
-            "21곳"
+            "2027년",
+            "중앙부처",
+            "지방정부",
+            "창업지원사업",
+            "통합공고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-26T12:28:45.663Z",
+      "fetchedAt": "2026-12-26T18:38:27.141Z",
       "error": null
     }
   },
@@ -1234,7 +1228,7 @@
     {
       "key": "지원사업",
       "label": "지원사업",
-      "count": 4,
+      "count": 3,
       "rank": 10,
       "change": "same"
     }
@@ -1273,20 +1267,20 @@
       "labelKo": "다음을 따르세요"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 5,
-      "change": "same",
-      "labelKo": "AI"
-    },
-    {
       "key": "enforcement actions",
       "label": "Enforcement Actions",
       "count": 3,
-      "rank": 6,
-      "change": "same",
+      "rank": 5,
+      "change": "up",
       "labelKo": "시정 조치"
+    },
+    {
+      "key": "startup battlefield 200",
+      "label": "Startup Battlefield 200",
+      "count": 3,
+      "rank": 6,
+      "change": "new",
+      "labelKo": "스타트업 배틀필드 200"
     },
     {
       "key": "banking and consumer regulatory policy",
