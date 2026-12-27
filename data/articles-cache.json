@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T18:42:59.601Z",
+  "collectedAt": "2026-12-27T23:30:17.908Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -40,6 +40,19 @@
       "category": "경제·산업",
       "subcategory": "경제뉴스",
       "items": [
+        {
+          "title": "李대통령, 국힘 향해 “독재선언? 명색이 공당인데…권한이란 단어로 시비거나”",
+          "link": "https://www.mk.co.kr/news/economy/12243855",
+          "pubDate": "2026-12-27T23:13:48.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/28/rcv.NEWSIS.NEWSIS.20261222.NISI20261222_0021577579_R.jpg",
+          "summary": "공공기관 지방 이전 둘러싼 ‘독재 논쟁’ 이틀째 정면 반박 밤엔 “독재 말하기 전 반성부터” 아침엔 “교통경찰 신호도 권한” ‘모두아이’까지 거론하며 반박이재명 대통령이 국민의힘을..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "이언주 “한은 이전, 바람직해도 강제할 수 없어…시기·방식은 자율 결정해야”",
           "link": "https://www.mk.co.kr/news/economy/12243810",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[2027 신년기획] 밸류업·稅혜택이 日증시 7배 키웠다",
-          "link": "https://www.mk.co.kr/news/economy/12243741",
-          "pubDate": "2026-12-27T08:19:21.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/28/20261228_01160101000001_S00.jpg",
-          "summary": "'일본의 월스트리트'로 불리는 도쿄 가부토초의 증권맨들은 올해 최고의 한 해를 보냈다. 닛케이평균주가(닛케이225지수)는 지난 25일 6만245.04로 마감했다. 올해 지수 상승률..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:47.238Z",
+      "fetchedAt": "2026-12-27T23:30:03.257Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:47.345Z",
+      "fetchedAt": "2026-12-27T23:30:03.385Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:48.577Z",
+      "fetchedAt": "2026-12-27T23:30:04.556Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:48.788Z",
+      "fetchedAt": "2026-12-27T23:30:04.738Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
-          "link": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T17:44:55.000Z",
+          "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+          "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T21:53:30.000Z",
           "image": null,
-          "summary": "전 세계 극자외선(EUV) 노광 용량 중 Nvidia 주력 AI 칩 생산에 쓰인 비중은 2023년 약 1%에서 2026년 6~9%로 늘어난 것으로 추정됨 같은 기간 세계 EUV 노광 용량은 약 2배로 늘었지만, Nvidia AI 칩에 필요한 노광 횟수는 연간 73만 회에서 1,260만 회로 증가 칩당 메모리 용량이 커지고 메모리 제조에 EUV를 쓰는 공정이 늘면서 고대역폭 메모리(HBM)가 노광 횟수 증가분의 약 60%를 차지함 2026년 Nvidia AI 칩 생산에 필요한 노광 횟수 추정치의 절반 이상은 2027년 칩 판매 전망에 근거함 Nvidia가 차지하는 비중이 커질수록 세계 …",
+          "summary": "ytimesy의 파일 편집 실험에서 GPT와 Claude는 Bash만으로 120회 모두 통과했고, read, write, edit를 추가로 제공해도 결과는 같았음 Bash만 쓴 쪽이 10개 과제 모두에서 입력 토큰을 덜 썼고, 절감 폭은 20~38% 네 가지 도구를 모두 제공한 120회 중 read를 호출한 경우는 한 번도 없었음 8주간의 실제 Claude Code 작업 기록에서도 Opus 5.6은 코드를 수정할 때 edit를 한 번도 쓰지 않음 ytimesy는 파일 작업 전용 도구 세 개를 삭제하고 코드 모드와 계획 수립 등 다른 도구는 유지함 셸 편집이 까다로운 과제 10개로 비교 이전 모델 …",
           "keywords": [
-            "Nvidia",
-            "AI",
-            "칩에",
-            "쓰이는",
-            "세계"
+            "코딩",
+            "에이전트의",
+            "파일",
+            "작업엔",
+            "Bash"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "세계적인 수배범이 된 마약상은 시에라리온을 통째로 ‘샀다’",
-          "link": "https://news.hada.io/topic?id=39802&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T17:41:55.000Z",
+          "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
+          "link": "https://news.hada.io/topic?id=39818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T21:50:30.000Z",
           "image": null,
-          "summary": "네덜란드 마약상 요스 레이데커르스가 시에라리온을 유럽행 코카인 중계 거점으로 만들면서 밀매 자금이 공무원 급여와 군사비까지 떠받치게 됨 이 밀매망이 매년 취급하는 코카인의 가치는 시에라리온 국내총생산(GDP)의 4분의 1에 맞먹는 규모 2025년 새해 미사 영상에는 유럽에서 수배 중인 그가 시에라리온 대통령 두 줄 뒤에 앉아 있는 모습이 찍힘 전직 세관원은 프리타운 항구에서 군인들이 특정 컨테이너를 검색대에 통과시키지 않고 트럭에 실었다고 증언함 국외에서는 왜 수배범을 비호하느냐고 묻지만, 현지에서는 그의 돈에 …",
+          "summary": "토요타가 전기차용 전고체 배터리 개발 단계를 넘어 생산 라인 준비에 착수하고 2027~2028년 출시 목표를 재확인함 초기 생산량은 제한적이며 본격적인 양산은 2030년 무렵으로 예상함 토요타는 자체 개발한 소재와 배터리 설계로 충전과 방전을 반복할 때 내부에 생기는 균열을 줄일 방법을 찾았다고 밝힘 한 번 충전으로 최대 1,200km를 달리고 10분 만에 10%에서 80%까지 충전할 수 있다는 건 2023년 발표 내용으로, 이번에는 새로운 사양을 공개하지 않음 Electrek은 생산 준비에 들어간 점은 의미 있지만, 과거에도 출시 일정이 미뤄 …",
           "keywords": [
-            "세계적인",
-            "수배범이",
-            "마약상은",
-            "시에라리온을",
-            "통째로"
+            "토요타",
+            "전기차용",
+            "전고체",
+            "배터리",
+            "2027~2028년"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Ask HN: 깊이 있거나 우아하거나 아름다운 설명 중 가장 좋아하는 건 무엇인가요?",
-          "link": "https://news.hada.io/topic?id=39801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T17:38:55.000Z",
+          "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+          "link": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T21:47:30.000Z",
           "image": null,
-          "summary": "복잡해 보이던 현상이 단번에 이해되거나, 무관해 보이던 사실들이 하나로 연결되거나, 당연하게 여기던 일이 새삼 흥미로워지는 등 세상을 보는 방식을 근본적으로 바꾼 설명이 대상 수학, 물리학, 생물학, 컴퓨터 과학, 경제학, 인간 행동 연구 등 어느 분야든 상관없음 그 설명의 어떤 점이 특히 아름답게 느껴졌고, 이해한 뒤 무엇이 달리 보였는지 궁금함 John Brockman의 edge.org 연례 질문 형식을 본떠 HN에서 이어가는 시리즈로, 이번 질문의 원문도 edge.org에 실려 있음",
+          "summary": "제네바대 연구팀이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별함 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함 연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 제시되지 않음 연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인하는 방식을 구상 중 암의 진행 단계와 병변 유형에 따라 얼마나 잘 검출하는지 확인하기 위해 제네 …",
           "keywords": [
-            "Ask",
-            "HN:",
-            "깊이",
-            "있거나",
-            "우아하거나"
+            "대변",
+            "세균을",
+            "분석해",
+            "대장암",
+            "환자의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Dither - 셰이더로도 컴파일할 수 있는 크리에이티브 코딩 언어",
-          "link": "https://news.hada.io/topic?id=39799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T16:35:40.000Z",
+          "title": "Dolphin 에뮬레이터 2612 - JIT 재컴파일로 인한 게임 끊김 감소",
+          "link": "https://news.hada.io/topic?id=39816&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T21:44:30.000Z",
           "image": null,
-          "summary": "Dither는 그래픽과 소리를 만드는 프로그래밍 언어로, 같은 코드를 CPU와 GPU에서 실행할 수 있음 개발 중에는 인터프리터로 수정한 코드를 바로 실행하고, 완성한 코드는 컴파일해 실행 속도를 높일 수 있음 Dither와 표준 라이브러리는 Windows, macOS, Linux와 웹에서 동작함 변수 타입을 자동으로 추론하고 벡터와 행렬 연산을 언어 문법에 통합함 C 계열 문법으로 코드를 작성하는 온라인 편집기와 Scratch 방식의 블록 편집기를 제공함 CPU와 GPU를 아우르는 실행 방식 개발 중에는 인터프리터 모드로 코드를 빠르게 수정하고 실행 …",
+          "summary": "게임큐브와 Wii 에뮬레이터 Dolphin 2612는 PowerPC 명령어를 더 빠르게 번역해 JIT 재컴파일로 인한 게임 끊김을 줄임 NBA Live 2005와 06에서는 데이터 캐시를 갱신할 때 번역한 코드까지 지우던 우회 처리를 제거하자 메뉴에서 JIT 끊김이 완전히 사라짐 Qualcomm Adreno 드라이버가 상수 0을 잘못 컴파일하는 문제를 우회해 약 2%의 성능 손실로 화면 오류를 해결 Android에서 키보드와 게임패드에 단축키를 지정할 수 있고, GPU 제조사에 관계없이 커스텀 그래픽 드라이버를 불러올 수 있음 Linux용 Dolphin은 기본 그래픽 백엔드를 …",
           "keywords": [
-            "Dither",
-            "셰이더로도",
-            "컴파일할",
-            "있는",
-            "크리에이티브"
+            "Dolphin",
+            "에뮬레이터",
+            "2612",
+            "JIT",
+            "재컴파일로"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "범죄나 폭력을 줄인다는 근거가 강한 11가지 전략",
-          "link": "https://news.hada.io/topic?id=39798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T15:43:18.000Z",
+          "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
+          "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T21:41:30.000Z",
           "image": null,
-          "summary": "체계적 문헌고찰 169편을 종합한 메타리뷰에서 58개 유형 중 11개 유형은 범죄나 폭력을 줄인다는 근거가 강한 것으로 나타남 조기 예방, 가족 치료, 범죄 다발 지역에 경찰력을 집중하는 전략 등이 최고 등급을 받음 치료나 지원 없이 처벌만 하는 방식은 대체로 효과가 없었고, 수감된 사람은 지역사회에서 제재를 받은 사람보다 재범이 더 잦았음 범죄 위험이 가장 높은 사람과 장소에 집중하고, 문제가 커지기 전에 해결에 나서는 전략이 더 효과적인 경향을 보임 폭력을 따로 측정한 문헌고찰은 35편에 그쳐 범죄 전반의 감소 효과가 …",
+          "summary": "인텔이 출시를 앞둔 GPU D270에서 vLLM과 SGLang으로 최신 AI 모델을 구동하고 초기 추론 성능을 공개함 Xe3P 아키텍처 기반으로 최대 480GB의 LPDDR5X 메모리를 지원하며, 전력 한도는 350W로 설계됨 인텔 자체 시험에서 Qwen4-35B-A3B를 실행한 D270 시제품 한 장이 출력 토큰당 평균 30ms 미만을 유지하며 동시 요청을 합쳐 초당 2,000토큰 넘게 생성함 Qwen4의 KV 캐시를 MXFP4로 양자화해 같은 용량에 저장할 수 있는 토큰 수가 BF16 대비 약 3배로 늘어남 Qwen4와 DeepSeek 등 4개 모델에 자전거를 탄 펠리컨을 SVG로 그리게 하는 …",
           "keywords": [
-            "범죄나",
-            "폭력을",
-            "줄인다는",
-            "근거가",
-            "강한"
+            "인텔",
+            "GPU",
+            "D270에서",
+            "Qwen4",
+            "최신"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:49.598Z",
+      "fetchedAt": "2026-12-27T23:30:05.669Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:49.843Z",
+      "fetchedAt": "2026-12-27T23:30:05.828Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:50.015Z",
+      "fetchedAt": "2026-12-27T23:30:06.030Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:50.063Z",
+      "fetchedAt": "2026-12-27T23:30:06.085Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -698,53 +698,17 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개",
-          "link": "https://www.venturesquare.net/1140156/",
-          "pubDate": "2026-12-25T14:20:58.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/HIKE-785x522.jpg",
-          "summary": "하이크비전이 AI 데이터센터의 화재 예방과 물리적 보안을 위한 통합 관리 솔루션을 공개했다. 열화상 카메라와 광섬유 온도 감지, 음향 이미징 기술을 결합해 설비 과열과 방전, 가스 누출 등 이상 징후를 조기에 탐지한다. 자체 AI 모델과 자연어 영상 검색 기술을 적용해... The post 발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개 appeared first on 벤처스퀘어.",
+          "title": "AI 에이전트에 어떤 업무를 맡길까…에이블런, 기업 HRD 담당자 대상 실습 교육",
+          "link": "https://www.venturesquare.net/1140288/",
+          "pubDate": "2026-12-27T23:25:46.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/P-2-470x522.jpg",
+          "summary": "에이블런이 한국HRD협회의 실무자 학습공동체 ‘HRDer's CoP’ 시즌4를 후원하고 기업 HRD·조직문화·AX 담당자 60명을 대상으로 AI 에이전트 실습 교육을 진행한다. 내년 2월까지 총 3회에 걸쳐 팀 단위 업무 위임과 현업 문제 해결형 개념검증, 멀티에이전트... The post AI 에이전트에 어떤 업무를 맡길까…에이블런, 기업 HRD 담당자 대상 실습 교육 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AIoT",
-            "AI데이터센터",
-            "AI영상분석"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장",
-          "link": "https://www.venturesquare.net/1140157/",
-          "pubDate": "2026-12-25T14:17:45.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/TIPS-5-789x444.jpg",
-          "summary": "위밋모빌리티가 스케일업 팁스를 통한 물류 기술 사업화와 고용 창출 성과로 중소벤처기업부 장관 표창을 수상했다. 차량 온도관제 솔루션 ‘루티 콜드아이’를 상용화해 기존 LTE 방식 대비 운영비를 약 60% 절감했으며 프로젝트 시작 이후 임직원 수도 두 배 늘었다. 현재 ... The post 위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "글로벌진출",
-            "기후테크",
-            "루티"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진",
-          "link": "https://www.venturesquare.net/1140142/",
-          "pubDate": "2026-12-25T14:11:47.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ChatGPT___1225-789x493.jpg",
-          "summary": "핀테크 스타트업 헤일로가 챗GPT와 클로드, 피클 등 기존 AI 에이전트에 연결하는 송금 앱을 2027년 1월 출시할 예정이다. AI가 송금 대상과 금액을 입력하고 공동 지출 비용을 계산해 정산 요청까지 준비하는 방식이다. 실제 자금 이체는 이용자가 헤일로 앱에서 거래... The post 챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AI금융",
-            "AI송금",
+            "AI리터러시",
+            "AI실무교육",
             "AI에이전트"
           ],
           "isForeign": false,
@@ -752,43 +716,79 @@
           "summaryKo": null
         },
         {
-          "title": "20대 개발자 두 명의 도전…바이브릭, 국제 AI 대회 결선 21일 만에 ‘트윈더브’ 상용화",
-          "link": "https://www.venturesquare.net/1140122/",
-          "pubDate": "2026-12-24T23:00:45.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/B-4-789x522.jpg",
-          "summary": "20대 개발자 신재호·이위공 씨로 구성된 AI 개발팀 바이브릭이 125개 언어를 지원하는 영상 번역·더빙 서비스 ‘트윈더브’를 25일 출시한다. 국제 AI 경진대회에서 한국팀으로는 유일하게 상위 10개 팀에 선정된 이후 21일 만에 기술을 상용화했다. 원본 화자의 목소... The post 20대 개발자 두 명의 도전…바이브릭, 국제 AI 대회 결선 21일 만에 ‘트윈더브’ 상용화 appeared first on 벤처스퀘어.",
+          "title": "매번 2시간 걸리던 드론 촬영·데이터 처리 자동화…엔젤스윙, 호반건설에 무인 드론스테이션 공급",
+          "link": "https://www.venturesquare.net/1140281/",
+          "pubDate": "2026-12-27T23:21:08.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-2026-12-28T081842.889-696x522.jpg",
+          "summary": "건설 디지털 트윈 기업 엔젤스윙이 호반건설의 호반써밋 시흥거모 B1블록 현장에 무인 드론스테이션을 공급했다. 기존에 매회 약 2시간이 소요되던 드론 촬영과 데이터 처리, 플랫폼 업로드 과정을 자동화하고 현장과 본사가 동일한 데이터로 공사 현황을 관리할 수 있도록 했다.... The post 매번 2시간 걸리던 드론 촬영·데이터 처리 자동화…엔젤스윙, 호반건설에 무인 드론스테이션 공급 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AIBuilderCup2026",
-            "AI더빙",
-            "AI스타트업"
+            "BIM",
+            "건설DX",
+            "건설디지털트윈"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "[VS 기획] 집 한 채의 월세부터 타일 한 장의 가격까지… AI가 다시 계산하는 공간의 경제학",
-          "link": "https://www.venturesquare.net/1139511/",
-          "pubDate": "2026-12-24T23:00:42.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/1798089191910-789x444.jpg",
-          "summary": "말레이시아 주거 운영사 소울아시아와 미국 건축자재 유통기업 홈디포는 AI를 활용해 임대료 책정과 자재 수량 산출 등 공간 운영에 필요한 경제적 의사결정을 지원하고 있다. 국내에서도 삼삼엠투, 이지테리어, 마스트온, 아키스케치, 알스퀘어 등이 공간 검색부터 견적 작성, ... The post [VS 기획] 집 한 채의 월세부터 타일 한 장의 가격까지… AI가 다시 계산하는 공간의 경제학 appeared first on 벤처스퀘어.",
+          "title": "양자컴퓨팅으로 바이오의약품 생산 예측 오차 줄인다…콴델라·싸토리우스 코리아 맞손",
+          "link": "https://www.venturesquare.net/1140271/",
+          "pubDate": "2026-12-27T23:19:39.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/Q-789x339.png",
+          "summary": "프랑스 양자컴퓨팅 기업 콴델라가 싸토리우스 코리아와 바이오공정 데이터 분석을 위한 업무협약을 체결했다. 양사의 기술을 결합한 하이브리드 분석 모델로 세포 배양 과정의 젖산 농도 예측 정확도를 검증한다. 기존 분석 모델의 설명 가능성을 유지하면서 양자컴퓨팅이 예측 오차를... The post 양자컴퓨팅으로 바이오의약품 생산 예측 오차 줄인다…콴델라·싸토리우스 코리아 맞손 appeared first on 벤처스퀘어.",
           "keywords": [
-            "Special Post",
+            "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AI자동화",
-            "공간비즈니스",
-            "부동산데이터"
+            "광자양자컴퓨터",
+            "기술사업화",
+            "데이터분석"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "누적 228만 명 참여한 캐시워크 ‘캐시로또’ 개편…5,000만원 특별등 신설",
+          "link": "https://www.venturesquare.net/1140260/",
+          "pubDate": "2026-12-27T23:14:01.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/CASH-789x471.png",
+          "summary": "넛지헬스케어가 캐시워크의 리워드 서비스 ‘캐시로또’를 개편해 응모권 획득 경로를 확대하고 5,000만원 규모의 특별등을 신설했다. 특별등 당첨자가 없으면 상금을 다음 회차로 이월해 누적한다. 올해 4월부터 12월 18일까지 캐시워크와 지니어트를 합산한 누적 참여자는 약... The post 누적 228만 명 참여한 캐시워크 ‘캐시로또’ 개편…5,000만원 특별등 신설 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "건강관리앱",
+            "건강습관",
+            "걷기앱"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "6년간 100개의 공간 바꾼 오늘의집 ‘비포애프터’…누적 조회수 6,100만 회",
+          "link": "https://www.venturesquare.net/1140254/",
+          "pubDate": "2026-12-27T23:12:13.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/TODAY-789x520.png",
+          "summary": "오늘의집의 유튜브 오리지널 콘텐츠 ‘비포애프터’가 6년 만에 100회를 맞았다. 누적 조회수는 약 6,100만 회로 100만 회 이상 재생된 에피소드만 20편에 달한다. 오늘의집은 공간의 변화와 거주자의 사연을 결합한 콘텐츠를 쇼핑과 인테리어 시공 서비스로 연계하고 있... The post 6년간 100개의 공간 바꾼 오늘의집 ‘비포애프터’…누적 조회수 6,100만 회 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "공간디자인",
+            "라이프스타일플랫폼",
+            "메이크오버"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:52.278Z",
+      "fetchedAt": "2026-12-27T23:30:12.724Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -881,7 +881,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:52.553Z",
+      "fetchedAt": "2026-12-27T23:30:13.040Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -962,7 +962,7 @@
           "summaryKo": "2026년 유럽에서는 57개의 새로운 유니콘 기업이 탄생했습니다. 이는 주당 1개 이상에 해당하는 수치입니다."
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:57.250Z",
+      "fetchedAt": "2026-12-27T23:30:13.122Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -970,6 +970,42 @@
       "category": "창업·스타트업",
       "subcategory": "창업 노하우",
       "items": [
+        {
+          "title": "액셀러레이터가 뮤지컬을 만든 이유…씨엔티테크 벤처스튜디오 1호 ‘닥터 두리틀’ 주간 2위",
+          "link": "https://www.venturesquare.net/1140283/",
+          "pubDate": "2026-12-27T23:22:47.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/20261227_2230-789x441.jpg",
+          "summary": "씨엔티테크의 벤처스튜디오 1호 프로젝트인 창작 뮤지컬 〈닥터 두리틀〉이 예매율 7.3%로 NOL 티켓 뮤지컬 부문 주간 인기 순위 2위에 올랐다. 씨엔티테크는 공연 제작사 에이뉴프로덕션과 함께 AI·XR 기반 디지털 무대를 구현하고 퍼포먼스 마케팅과 AI 에이전트를 활... The post 액셀러레이터가 뮤지컬을 만든 이유…씨엔티테크 벤처스튜디오 1호 ‘닥터 두리틀’ 주간 2위 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "AI에이전트",
+            "XR기술",
+            "공동창업",
+            "공연산업",
+            "닥터두리틀"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "샌프란시스코 투자자 앞에 설 한국 스타트업은? UKF, ‘82 온 스테이지’서 5개사 선발",
+          "link": "https://www.venturesquare.net/1140263/",
+          "pubDate": "2026-12-27T23:16:12.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/261228-789x444.jpg",
+          "summary": "미국 한인 창업가 단체 UKF가 내년 1월 4일 서울 코엑스에서 ‘82 온 스테이지’를 개최한다. 서류 심사를 통과한 스타트업 20개사가 IR 피칭에 참여하며 최종 5개사는 3월 샌프란시스코에서 열리는 ‘82 스타트업 위크 2027’ 무대에 오른다. 본선 진출 기업 모... The post 샌프란시스코 투자자 앞에 설 한국 스타트업은? UKF, ‘82 온 스테이지’서 5개사 선발 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "82스타트업서밋",
+            "82스타트업위크",
+            "82온스테이지",
+            "IR피칭",
+            "UKF"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[VS 기획] 수출 1조 달러 시대, 모든 산업에 봄이 온 것은 아니다…2027년 한국 수출의 엇갈린 기상도",
           "link": "https://www.venturesquare.net/1140221/",
@@ -1023,45 +1059,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회",
-          "link": "https://www.venturesquare.net/1140006/",
-          "pubDate": "2026-12-25T09:00:51.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2027-5-789x445.png",
-          "summary": "정부가 2027년 경제성장률을 3.9%로 전망하고 미래 성장산업 육성과 창업·벤처기업의 성장 지원을 강화한다. 모태펀드 존속기간 10년 연장, 1조8000억원 이상의 벤처 전용펀드 조성, 투자형 R&D 도입 등 장기적인 자본 공급 기반을 마련한다. 규제기관 입증책임제와... The post [2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "Special Post",
-            "스타트업 가이드",
-            "2027년경제정책방향",
-            "공공조달",
-            "규제샌드박스",
-            "딥테크"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "MYSC, 나주 에너지 스타트업 8개사 육성…팁스 진입부터 해외 진출까지 지원",
-          "link": "https://www.venturesquare.net/1140100/",
-          "pubDate": "2026-12-24T09:01:33.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/mysc-6-775x522.jpg",
-          "summary": "엠와이소셜컴퍼니(MYSC)가 나주형 청년 에너지 창업사관학교의 팁스·글로벌 액셀러레이팅 프로그램에 참여할 스타트업 8개사를 1차 선정했다. 선정 기업은 약 4개월간 팁스 진입 컨설팅과 AI 기반 사업 진단, 투자 유치 및 해외시장 진출 지원을 받는다. 나주시와 전남테크... The post MYSC, 나주 에너지 스타트업 8개사 육성…팁스 진입부터 해외 진출까지 지원 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "MYSC",
-            "글로벌진출",
-            "기술사업화",
-            "기후테크",
-            "나주시"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:59.146Z",
+      "fetchedAt": "2026-12-27T23:30:17.353Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1069,23 +1069,6 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
-        {
-          "title": "[지원사업 공고] 12월 25일 새 정부 지원사업 공고 16건… 수출 7건·기술 4건 - CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LUTlYd01UQzB4clZ5ZGF6VGJyMDZqSkZUWmYxS2ZZeEpuaXpuY0sydlZwQzluUUVnUkdZMVdkNUlQMERjNUt1bmhHc3BuSXJMRWlzV3l4cV9pQVpkN1dpOWVR?oc=5",
-          "pubDate": "2026-12-25T03:31:42.000Z",
-          "image": null,
-          "summary": "[지원사업 공고] 12월 25일 새 정부 지원사업 공고 16건… 수출 7건·기술 4건 CEO Economy",
-          "keywords": [
-            "지원사업",
-            "공고",
-            "12월",
-            "25일",
-            "정부"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
         {
           "title": "입찰공고 읽기(2018년 지식재산 활용전략 지원사업(3차 12과제)) - 한국발명진흥회",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzgxeGxydnNwTlRRcmU5LXJVVFdYbDJZbE1lU0tpazhMTHBBRzItUUhXZVRmemc0ZU5zeWZpeG41ZGpfVV8zQmMtSGdYVGVOa0tMNW0xaWEwakc3ZEdjX0pvYjliVnU1STZ4a3o1bndJenVkMzFYM0N5Mk9RUC1UU05vVUxtdjY3VkZRejhibW9VVlByNXN3cjBicWQtUk1CelBMTzl0cE5NOXdrNVZxWFZ3ZVQ5NndWbjVfcFRza0xsTTl5RWJsQnFVVTU0NHYwczgxSXpGczI2Zw?oc=5",
@@ -1115,6 +1098,23 @@
             "통합공고",
             "실시",
             "투데이에너지"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[정부지원사업] 지식재산처, 표준특허 창출지원사업 공고… 내년 1월 18일까지 신청 - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03eDQwaVlzU1Z0MEl3TDNkbWhaa05WQWNsbC1nUHZiOGhTZHFqZW9iRnpXQWJGOVNwNVJtMU0yV0VPNl9xNEJkajVTNVVuUXpybmV0N05BcGJIdHktRWhIa01iZXdETEJDbUJDZWh2OGRlMHVrcFE?oc=5",
+          "pubDate": "2026-12-25T04:26:28.000Z",
+          "image": null,
+          "summary": "[정부지원사업] 지식재산처, 표준특허 창출지원사업 공고… 내년 1월 18일까지 신청 CEO Economy",
+          "keywords": [
+            "정부지원사업",
+            "지식재산처",
+            "표준특허",
+            "창출지원사업",
+            "공고"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1155,80 +1155,80 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T18:42:59.592Z",
+      "fetchedAt": "2026-12-27T23:30:17.900Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "special post",
-      "label": "Special Post",
-      "count": 5,
+      "key": "ai에이전트",
+      "label": "AI에이전트",
+      "count": 2,
       "rank": 1,
-      "change": "same"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 2,
-      "change": "up"
-    },
-    {
-      "key": "글로벌진출",
-      "label": "글로벌진출",
-      "count": 2,
-      "rank": 3,
-      "change": "down"
-    },
-    {
-      "key": "기후테크",
-      "label": "기후테크",
-      "count": 2,
-      "rank": 4,
-      "change": "down"
-    },
-    {
-      "key": "나주시",
-      "label": "나주시",
-      "count": 2,
-      "rank": 5,
-      "change": "down"
+      "change": "new"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 6,
-      "change": "down"
+      "rank": 2,
+      "change": "up"
+    },
+    {
+      "key": "뉴스 모음",
+      "label": "뉴스 모음",
+      "count": 5,
+      "rank": 3,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 7,
-      "change": "down"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 8,
-      "change": "down"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
+      "rank": 6,
+      "change": "up"
+    },
+    {
+      "key": "special post",
+      "label": "Special Post",
+      "count": 3,
+      "rank": 7,
+      "change": "down"
+    },
+    {
+      "key": "2027년",
+      "label": "2027년",
+      "count": 2,
+      "rank": 8,
+      "change": "new"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
       "rank": 9,
       "change": "down"
     },
     {
-      "key": "뉴스 모음",
-      "label": "뉴스 모음",
-      "count": 4,
+      "key": "공고",
+      "label": "공고",
+      "count": 2,
       "rank": 10,
-      "change": "down"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
@@ -1269,7 +1269,7 @@
       "label": "Startup Battlefield 200",
       "count": 4,
       "rank": 5,
-      "change": "up",
+      "change": "same",
       "labelKo": "스타트업 배틀필드 200"
     },
     {
@@ -1277,7 +1277,7 @@
       "label": "Enforcement Actions",
       "count": 3,
       "rank": 6,
-      "change": "down",
+      "change": "same",
       "labelKo": "시정 조치"
     },
     {
