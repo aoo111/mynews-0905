@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T12:42:09.507Z",
+  "collectedAt": "2026-12-27T18:42:59.601Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "이언주 “한은 이전, 바람직해도 강제할 수 없어…시기·방식은 자율 결정해야”",
+          "link": "https://www.mk.co.kr/news/economy/12243810",
+          "pubDate": "2026-12-27T13:41:47.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.6d2e1b5914c240b48deefa237629b6b8_R.png",
+          "summary": "같은 날 李대통령, 한은 노조위원장 발언 공유하며 세종 이전 필요성 역설이재명 대통령이 27일 한국은행의 세종 이전 필요성을 거듭 강조한 가운데 여당 내에서 이전의 자율성과 절차..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+          "link": "https://www.mk.co.kr/news/economy/12243809",
+          "pubDate": "2026-12-27T13:17:55.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/27/rcv.YNA.20261227.PYH2026122705130001300_R.jpg",
+          "summary": "부동산 자산 상위 1%에 진입하기 위한 문턱이 34억원까지 높아지며 1년 새 기준선이 4억원이나 뛰었다. 반면 전체 가구의 가운데에 해당하는 중위 가구의 부동산 자산은 오히려 10..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
           "link": "https://www.mk.co.kr/news/economy/12243798",
           "pubDate": "2026-12-27T11:31:48.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[포토] 하나금융, 발달장애인 자립 위한 '사랑하나 갤러리 카페' 오픈",
-          "link": "https://www.mk.co.kr/news/economy/12243738",
-          "pubDate": "2026-12-27T08:18:00.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/28/20261228_01110110000007_L00.jpg",
-          "summary": "",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "\"2045년 일할 사람 없는 韓 … 월급 27.5%가 사회보험료\"",
-          "link": "https://www.mk.co.kr/news/economy/12243737",
-          "pubDate": "2026-12-27T08:17:59.000Z",
-          "image": null,
-          "summary": "정부가 경제 성장을 넘어 국민 행복과 삶의 질 향상을 국가적 목표로 삼는 '2045 중장기 국가발전전략'을 확정해 발표한다. 생산가능인구가 빠르게 줄고 2045년 사회보험료율이 2..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:02.182Z",
+      "fetchedAt": "2026-12-27T18:42:47.238Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:02.324Z",
+      "fetchedAt": "2026-12-27T18:42:47.345Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:03.402Z",
+      "fetchedAt": "2026-12-27T18:42:48.577Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:03.634Z",
+      "fetchedAt": "2026-12-27T18:42:48.788Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "토스, 외부 보안업체 접근 키 탈취로 계열사·제휴업체 임직원 개인정보 유출",
-          "link": "https://news.hada.io/topic?id=39785&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T10:18:21.000Z",
+          "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
+          "link": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T17:44:55.000Z",
           "image": null,
-          "summary": "토스가 이용하는 외부 보안 솔루션 업체의 침해사고로 토스 계열사와 제휴업체 임직원의 개인정보가 유출됨 공격자는 토스가 보안업체에 부여한 접근 키를 탈취해 사내 업무 도구에 접근하고 임직원 정보를 조회함 이름, 회사 이메일 주소, 프로필 사진 등이 유출됐으며 개인별로 유출 항목이 다를 수 있음 토스는 현재까지 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다고 밝힘 보안 솔루션 연동이 침해 경로가 된 과정 2026년 12월 24일 오전 4시 47분부터 9시 30분 사이(한국시간) 공격자가 탈취한 접근 키를 이용해 …",
+          "summary": "전 세계 극자외선(EUV) 노광 용량 중 Nvidia 주력 AI 칩 생산에 쓰인 비중은 2023년 약 1%에서 2026년 6~9%로 늘어난 것으로 추정됨 같은 기간 세계 EUV 노광 용량은 약 2배로 늘었지만, Nvidia AI 칩에 필요한 노광 횟수는 연간 73만 회에서 1,260만 회로 증가 칩당 메모리 용량이 커지고 메모리 제조에 EUV를 쓰는 공정이 늘면서 고대역폭 메모리(HBM)가 노광 횟수 증가분의 약 60%를 차지함 2026년 Nvidia AI 칩 생산에 필요한 노광 횟수 추정치의 절반 이상은 2027년 칩 판매 전망에 근거함 Nvidia가 차지하는 비중이 커질수록 세계 …",
           "keywords": [
-            "토스",
-            "외부",
-            "보안업체",
-            "접근",
-            "탈취로"
+            "Nvidia",
+            "AI",
+            "칩에",
+            "쓰이는",
+            "세계"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "FTLC - 오브젝트 파일 없이 빌드하는 C/C++ 컴파일러",
-          "link": "https://news.hada.io/topic?id=39783&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T09:32:14.000Z",
+          "title": "세계적인 수배범이 된 마약상은 시에라리온을 통째로 ‘샀다’",
+          "link": "https://news.hada.io/topic?id=39802&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T17:41:55.000Z",
           "image": null,
-          "summary": "Rysana의 FTLC는 단일 프로세스에서 C/C++ 소스 코드를 완성된 프로그램으로 변환해 빌드 단계를 줄임 헤더를 반복해서 읽지 않고 오브젝트 파일이나 별도의 어셈블러, 링커도 필요 없음 Rysana의 자체 비교에서 같은 C++ 소스로 실행 결과를 얻기까지 걸린 시간은 GCC나 Clang의 약 1/5 같은 프로그램을 GCC로 빌드했을 때와 비교해 실행 속도는 1.21배, 바이너리 크기는 약 57%임 Linux, macOS, Windows에서 x86-64, arm64, WebAssembly를 지원함 빌드 단계를 없애는 방식 워프 드라이브가 속도를 높이는 대신 이동할 거리를 없애듯, F …",
+          "summary": "네덜란드 마약상 요스 레이데커르스가 시에라리온을 유럽행 코카인 중계 거점으로 만들면서 밀매 자금이 공무원 급여와 군사비까지 떠받치게 됨 이 밀매망이 매년 취급하는 코카인의 가치는 시에라리온 국내총생산(GDP)의 4분의 1에 맞먹는 규모 2025년 새해 미사 영상에는 유럽에서 수배 중인 그가 시에라리온 대통령 두 줄 뒤에 앉아 있는 모습이 찍힘 전직 세관원은 프리타운 항구에서 군인들이 특정 컨테이너를 검색대에 통과시키지 않고 트럭에 실었다고 증언함 국외에서는 왜 수배범을 비호하느냐고 묻지만, 현지에서는 그의 돈에 …",
           "keywords": [
-            "FTLC",
-            "오브젝트",
-            "파일",
-            "없이",
-            "빌드하는"
+            "세계적인",
+            "수배범이",
+            "마약상은",
+            "시에라리온을",
+            "통째로"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "glibc의 세제곱근 함수 cbrt는 단조성을 지키지 않음",
-          "link": "https://news.hada.io/topic?id=39782&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T09:03:48.000Z",
+          "title": "Ask HN: 깊이 있거나 우아하거나 아름다운 설명 중 가장 좋아하는 건 무엇인가요?",
+          "link": "https://news.hada.io/topic?id=39801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T17:38:55.000Z",
           "image": null,
-          "summary": "glibc의 배정밀도 함수 cbrt에 값이 아주 가까운 두 수를 넣었더니 더 큰 수의 세제곱근이 더 작게 나옴 원래 값으로 정렬한 목록에 세제곱근을 표시했을 때 일부 항목의 순서가 뒤바뀌어 보이면서 발견 glibc 매뉴얼은 정확도 목표만으로 보장되지 않는 단조성을 별도 목표로 삼지 않음 IEEE 754는 sqrt와 달리 cbrt에 올바른 반올림을 요구하지 않으며, C23도 cbrt의 단조성을 요구하지 않음 아직 출시되지 않은 glibc 2.45에서는 배정밀도 cbrt도 결과를 올바르게 반올림하는 CORE-MATH 구현으로 교체돼 이 문제가 해결될 가능성이 높 …",
+          "summary": "복잡해 보이던 현상이 단번에 이해되거나, 무관해 보이던 사실들이 하나로 연결되거나, 당연하게 여기던 일이 새삼 흥미로워지는 등 세상을 보는 방식을 근본적으로 바꾼 설명이 대상 수학, 물리학, 생물학, 컴퓨터 과학, 경제학, 인간 행동 연구 등 어느 분야든 상관없음 그 설명의 어떤 점이 특히 아름답게 느껴졌고, 이해한 뒤 무엇이 달리 보였는지 궁금함 John Brockman의 edge.org 연례 질문 형식을 본떠 HN에서 이어가는 시리즈로, 이번 질문의 원문도 edge.org에 실려 있음",
           "keywords": [
-            "glibc의",
-            "세제곱근",
-            "함수",
-            "cbrt는",
-            "단조성을"
+            "Ask",
+            "HN:",
+            "깊이",
+            "있거나",
+            "우아하거나"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: LastJ - WAR 파일 하나로 Java 라이브러리 취약점과 지원 종료 점검",
-          "link": "https://news.hada.io/topic?id=39781&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T09:03:19.000Z",
+          "title": "Dither - 셰이더로도 컴파일할 수 있는 크리에이티브 코딩 언어",
+          "link": "https://news.hada.io/topic?id=39799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T16:35:40.000Z",
           "image": null,
-          "summary": "오래된 Java 시스템에서 무엇이 위험하고 무엇부터 올려야 하는지 보고서로 보여 주는 CLI입니다. WAR·EAR 파일이나 Git·SVN 저장소를 넣으면 취약점이 있는 라이브러리, 지원이 끝난 제품, 올릴 버전이 나옵니다. 실행 파일 하나라 Java나 Maven이 없어도 돌고, 소스와 보고서를 외부로 보내지 않아 폐쇄망에서도 씁니다. 저장소를 넣으면 라이브러리를 올리고 패키지 이름, JSP 표기 같은 기계적인 수정까지 사본에 적용합니다. 전자정부 표준프레임워크 3.x를 4.3.2로 올리는 경우를 지원합니다. 직접 만든 도구이며 오픈소스는 아닙니 …",
+          "summary": "Dither는 그래픽과 소리를 만드는 프로그래밍 언어로, 같은 코드를 CPU와 GPU에서 실행할 수 있음 개발 중에는 인터프리터로 수정한 코드를 바로 실행하고, 완성한 코드는 컴파일해 실행 속도를 높일 수 있음 Dither와 표준 라이브러리는 Windows, macOS, Linux와 웹에서 동작함 변수 타입을 자동으로 추론하고 벡터와 행렬 연산을 언어 문법에 통합함 C 계열 문법으로 코드를 작성하는 온라인 편집기와 Scratch 방식의 블록 편집기를 제공함 CPU와 GPU를 아우르는 실행 방식 개발 중에는 인터프리터 모드로 코드를 빠르게 수정하고 실행 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "LastJ",
-            "WAR",
-            "파일"
+            "Dither",
+            "셰이더로도",
+            "컴파일할",
+            "있는",
+            "크리에이티브"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Qwen3-32B의 버퍼 오버플로 탐지는 뉴런 56개에 집중돼 있을까?",
-          "link": "https://news.hada.io/topic?id=39780&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-27T08:32:15.000Z",
+          "title": "범죄나 폭력을 줄인다는 근거가 강한 11가지 전략",
+          "link": "https://news.hada.io/topic?id=39798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-27T15:43:18.000Z",
           "image": null,
-          "summary": "Qwen3-32B가 짧은 합성 C 코드에서 버퍼 오버플로를 판단할 때 뉴런 56개가 큰 역할을 함 Juliet 검증 실험에서 이 뉴런들을 끄자 취약한 코드와 수정한 코드의 판정 점수 차이가 중앙값 기준 78% 감소했지만, 같은 레이어에서 무작위로 고른 뉴런 56개를 끄자 점수 차이가 거의 변하지 않았음 Juliet에서 취약한 코드에 더 높은 점수를 준 비율은 95%였지만, 두 코드의 안전 여부를 모두 맞힌 비율은 10%에 그침 뉴런의 출력을 키우자 일부 코드 작성 과제에서 모델이 자발적으로 추가한 배열 범위 검사가 실제로 작동한 사례가 늘었지만 …",
+          "summary": "체계적 문헌고찰 169편을 종합한 메타리뷰에서 58개 유형 중 11개 유형은 범죄나 폭력을 줄인다는 근거가 강한 것으로 나타남 조기 예방, 가족 치료, 범죄 다발 지역에 경찰력을 집중하는 전략 등이 최고 등급을 받음 치료나 지원 없이 처벌만 하는 방식은 대체로 효과가 없었고, 수감된 사람은 지역사회에서 제재를 받은 사람보다 재범이 더 잦았음 범죄 위험이 가장 높은 사람과 장소에 집중하고, 문제가 커지기 전에 해결에 나서는 전략이 더 효과적인 경향을 보임 폭력을 따로 측정한 문헌고찰은 35편에 그쳐 범죄 전반의 감소 효과가 …",
           "keywords": [
-            "Qwen3",
-            "32B의",
-            "버퍼",
-            "오버플로",
-            "탐지는"
+            "범죄나",
+            "폭력을",
+            "줄인다는",
+            "근거가",
+            "강한"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:04.710Z",
+      "fetchedAt": "2026-12-27T18:42:49.598Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:04.913Z",
+      "fetchedAt": "2026-12-27T18:42:49.843Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:05.070Z",
+      "fetchedAt": "2026-12-27T18:42:50.015Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:05.154Z",
+      "fetchedAt": "2026-12-27T18:42:50.063Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -788,7 +788,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:07.343Z",
+      "fetchedAt": "2026-12-27T18:42:52.278Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -796,6 +796,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "[모두의 창업 더 파이널②] 심사위원 전원의 합격표가 통과 조건, 첫 관문에서 갈린 도전자들",
+          "link": "https://platum.kr/archives/302239?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-%25ec%25b0%25bd%25ec%2597%2585-%25eb%258d%2594-%25ed%258c%258c%25ec%259d%25b4%25eb%2584%2590%25e2%2591%25a1-%25ec%258b%25ac%25ec%2582%25ac%25ec%259c%2584%25ec%259b%2590-%25ec%25a0%2584%25ec%259b%2590%25ec%259d%2598-%25ed%2595%25a9%25ea%25b2%25a9%25ed%2591%259c%25ea%25b0%2580",
+          "pubDate": "2026-12-26T12:53:32.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/fin1-1024x573.jpg",
+          "summary": "[모두의 창업 더 파이널②] 심사위원 전원의 합격표가 통과 조건, 첫 관문에서 갈린 도전자들 노르웨이에 이미 비슷한 장비가 나와 있지 않으냐는 심사위원 김상균 교수의 질문에, 양식장 그물 청소 로봇을 만드는 유시완 씨는 가두리의 크기로 답했다. 노르웨이 양식장의 가두리는 지름이 60m 안팎이지만 국내 가두리는 10~15m여서, 국내 규격에 맞춘 로봇이 쓰기에 더 좋고 비용도 낮다는 설명이었다. 발표 직후의 ... 더 읽기",
+          "keywords": [
+            "스타트업",
+            "이벤트",
+            "jtbc",
+            "글라이트",
+            "도둠판",
+            "라이프다이버전스"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[스타트업 모닝커피 1467회] 부스터랩, 디지털 포토 티켓으로 공연 입장과 관람 이후를 연결",
           "link": "https://platum.kr/archives/302230?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1467%25ed%259a%258c-%25eb%25b6%2580%25ec%258a%25a4%25ed%2584%25b0%25eb%259e%25a9-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ed%258f%25ac%25ed%2586%25a0-%25ed%258b%25b0%25ec%25bc%2593",
@@ -861,25 +879,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "대학생이 가장 많이 저장한 글 10개 중 7개는 ‘취업·면접’",
-          "link": "https://platum.kr/archives/302153?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%259c-%25eb%25a8%25b9%25ec%25a7%2580%25eb%25a7%258c-%25ec%2598%2581%25ec%2596%2591%25ec%259d%2580-%25ec%25b1%2599%25ea%25b8%25b4%25eb%258b%25a4-%25ed%2595%2598%25eb%25a3%25a8-%25ec%258b%259d%25ec%2582%25ac-%25ed%259a%259f%25ec%2588%2598-5%25eb%2585%2584-%25ec%2583%2588-%25ea%25b0%2580%25ec%259e%25a5",
-          "pubDate": "2026-12-24T04:31:17.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/2026-1024x640.png",
-          "summary": "올해 대학생들이 가장 많이 저장해 둔 글은 면접과 취업 준비에 관한 것이었다. 대학생활 플랫폼 에브리타임이 전국 대학생이 함께 쓰는 ‘연합게시판’에서 저장 횟수가 많은 글 10개를 뽑은 결과, 7개가 취업·진로 게시판에 올라온 준비 요령이었다. 1위는 대학생이 받을 수 있는 무료·할인 혜택을 정리한 글로, 5만7293회 저장됐다. 뒤이은 2위와 3위는 모두 면접 이야기였다. 면접에서 엉뚱한 대답을 하게 되는 ... 더 읽기",
-          "keywords": [
-            "트렌드",
-            "대학생",
-            "에브리타임",
-            "연합게시판"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:07.633Z",
+      "fetchedAt": "2026-12-27T18:42:52.553Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -887,6 +889,34 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-27T16:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield의 소비자, 에듀테크, 사회적 영향력 분야 상위 21개 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 소비자, 에듀테크, 사회적 영향력 부문 Startup Battlefield 200 선정 기업의 전체 목록과 이들 기업의 특별한 점에 대한 설명입니다."
+        },
+        {
+          "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-27T15:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield에 참가한 38개의 주요 바이오테크, 제약, 건강 및 웰니스 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 바이오테크 및 웰니스 부문 Startup Battlefield 200 선정 기업의 전체 목록과 이들 기업의 특별한 점에 대한 설명입니다."
+        },
         {
           "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
           "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
@@ -930,41 +960,9 @@
           "isForeign": true,
           "titleKo": "2026년 유럽 유니콘 기업을 되돌아보는 시간",
           "summaryKo": "2026년 유럽에서는 57개의 새로운 유니콘 기업이 탄생했습니다. 이는 주당 1개 이상에 해당하는 수치입니다."
-        },
-        {
-          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-          "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-          "pubDate": "2026-12-18T19:29:10.000Z",
-          "image": null,
-          "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-          "keywords": [
-            "Startups",
-            "Startup Battlefield 200",
-            "StrictlyVC Mountain View",
-            "TechCrunch Disrupt",
-            "TechCrunch Founder Summit"
-          ],
-          "isForeign": true,
-          "titleKo": "TechCrunch의 2027년 이벤트 일정에는 Disrupt를 향한 여정에서 오스틴, 마이애미, 뉴욕 등이 포함됩니다.",
-          "summaryKo": "2027년에는 창업자, 혁신가, 투자자들이 그 어느 때보다 더 많은 도시에서 모여들면서 모든 길이 Disrupt로 이어질 것입니다."
-        },
-        {
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-          "pubDate": "2026-12-18T01:02:00.000Z",
-          "image": null,
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-          "keywords": [
-            "AI",
-            "Startups",
-            "deep tech"
-          ],
-          "isForeign": true,
-          "titleKo": "인도의 딥테크 포부, 벤처캐피털의 위험 선호도와 충돌",
-          "summaryKo": "Copperhead의 자금 조달 어려움은 2026년에 첫 투자를 유치한 인도 딥테크 스타트업의 수가 53% 감소한 데 따른 것입니다."
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:07.769Z",
+      "fetchedAt": "2026-12-27T18:42:57.250Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1063,7 +1061,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:08.926Z",
+      "fetchedAt": "2026-12-27T18:42:59.146Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1140,24 +1138,24 @@
           "summaryKo": null
         },
         {
-          "title": "전북자치도, 공동영농 확산지원 사업 참여 농업법인·농협 모집...내년 1월 14일까지 - 전북도민일보",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxem5DMjdSWTRYMk5qOHpKdmlIblItbVc0MHljOWttSHBVak5pVVRZRlVrQ1QtcE1hTVBRR0NkbnZ5Q3Bsc3c5bU1xSF9Pbm5lWEpPc0thaUhyeFdZRUJoczdHSnQxZ3R2WHpj?oc=5",
-          "pubDate": "2026-12-27T02:28:00.000Z",
+          "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 - 스타트업레시피",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DejRLcGVTRWZkaHRMYXlJNi1OZ29kdy1OUF9FWS1LeHJrNXk2ZDhXakFoa2YzTDBEYkFTOWdRU003dlRhVkgwX2VlMnZjUEhVYnNlMGd3VUJEVWFG?oc=5",
+          "pubDate": "2026-12-23T21:50:15.000Z",
           "image": null,
-          "summary": "전북자치도, 공동영농 확산지원 사업 참여 농업법인·농협 모집...내년 1월 14일까지 전북도민일보",
+          "summary": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고 스타트업레시피",
           "keywords": [
-            "전북자치도",
-            "공동영농",
-            "확산지원",
-            "사업",
-            "참여"
+            "2027년",
+            "중앙부처",
+            "지방정부",
+            "창업지원사업",
+            "통합공고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-27T12:42:09.498Z",
+      "fetchedAt": "2026-12-27T18:42:59.592Z",
       "error": null
     }
   },
@@ -1170,67 +1168,67 @@
       "change": "same"
     },
     {
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
+      "rank": 2,
+      "change": "up"
+    },
+    {
       "key": "글로벌진출",
       "label": "글로벌진출",
       "count": 2,
-      "rank": 2,
-      "change": "same"
+      "rank": 3,
+      "change": "down"
     },
     {
       "key": "기후테크",
       "label": "기후테크",
       "count": 2,
-      "rank": 3,
-      "change": "same"
+      "rank": 4,
+      "change": "down"
     },
     {
       "key": "나주시",
       "label": "나주시",
       "count": 2,
-      "rank": 4,
-      "change": "same"
+      "rank": 5,
+      "change": "down"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 6,
+      "change": "down"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 6,
-      "change": "same"
+      "rank": 7,
+      "change": "down"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 7,
-      "change": "same"
+      "rank": 8,
+      "change": "down"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 8,
-      "change": "same"
+      "rank": 9,
+      "change": "down"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 4,
-      "rank": 9,
-      "change": "same"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 2,
       "rank": 10,
-      "change": "same"
+      "change": "down"
     }
   ],
   "trendingGlobal": [
@@ -1267,20 +1265,20 @@
       "labelKo": "다음을 따르세요"
     },
     {
+      "key": "startup battlefield 200",
+      "label": "Startup Battlefield 200",
+      "count": 4,
+      "rank": 5,
+      "change": "up",
+      "labelKo": "스타트업 배틀필드 200"
+    },
+    {
       "key": "enforcement actions",
       "label": "Enforcement Actions",
       "count": 3,
-      "rank": 5,
-      "change": "same",
-      "labelKo": "시정 조치"
-    },
-    {
-      "key": "startup battlefield 200",
-      "label": "Startup Battlefield 200",
-      "count": 3,
       "rank": 6,
-      "change": "same",
-      "labelKo": "스타트업 배틀필드 200"
+      "change": "down",
+      "labelKo": "시정 조치"
     },
     {
       "key": "banking and consumer regulatory policy",
