@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T04:53:53.833Z",
+  "collectedAt": "2026-12-28T15:39:04.569Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -107,7 +107,7 @@
         }
       ],
       "fetchedAt": "2026-12-28T04:53:45.468Z",
-      "error": null
+      "error": "fetch failed"
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
       "name": "미 연준 보도자료 RSS",
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:45.523Z",
+      "fetchedAt": "2026-12-28T15:38:54.471Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -189,92 +189,92 @@
       "subcategory": "AI",
       "items": [
         {
-          "title": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218919",
-          "pubDate": "2026-12-28T13:35:57.000Z",
+          "title": "오픈AI, 밀레니엄 난제 'BSD 추측' 완전 증명 주장...검증 진행 중",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218912",
+          "pubDate": "2026-12-28T18:32:46.000Z",
           "image": null,
-          "summary": "카카오모빌리티(대표 류긍선)는 서울시 자율주행자동차 운송플랫폼 민간사업자에 재선정됐다고 28일 밝혔다.카카오모빌리티 측은 재선정을 계기로 호출 플랫폼과 24시간 통합 관제·자체 종단간(E2E) 주행 기술을 결합해 레벨4 자율주행 서비스 표준 구축에 속도를 낼 계획이다.지난 2년간 '카카오 T'로 서울시 자율주행 서비스를 운영하며, '자율주행 통합 관제시스템(AICS)'을 구축한 이 회사는 지난 3월부터는 자체 기술 기반 차량으로 강남 심야 자율주행차를 직접 운행하고 있다. 강남 심야 자율차는 카카오 T에서 택시처럼 호출할 수 있다.",
+          "summary": "오픈AI가 세계 7대 수학 난제 중 하나인 '버치-스위너턴다이어(BSD) 추측'의 강한 형태까지 증명했다고 주장했다. 앞서 상금 100만달러가 걸린 밀레니엄 난제의 공식 범위에 해당하는 증명을 발표한 데 이어 더 어려운 문제까지 해결했다는 것으로, 외부 연구진도 검증에 나섰다.오픈AI는 27일(현지시간) 깃허브를 통해 지난 25일 작성한 수학 논문 8편과 이를 컴퓨터로 검증할 수 있도록 구현한 린(Lean) 코드를 공개했다.BSD 추측은 현대 정수론과 암호학 등에 활용되는 타원곡선의 유리수 해에 관한 정보를 'L-함수'라는 수학적",
           "keywords": [
-            "카카오모빌리티",
-            "서울",
-            "자율주행",
-            "플랫폼",
-            "재선정"
+            "오픈AI",
+            "밀레니엄",
+            "난제",
+            "BSD",
+            "추측"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "메타 AI '뮤즈', 암호화 메시지 무단 열람 의혹...집단소송 제기",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218920",
-          "pubDate": "2026-12-28T13:32:51.000Z",
+          "title": "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 라이선스 잇따라",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218909",
+          "pubDate": "2026-12-28T18:22:34.000Z",
           "image": null,
-          "summary": "메타의 AI 에이전트 '뮤즈'가 이용자 동의 없이 암호화 메신저 대화와 의료·금융 정보를 열람했다는 의혹으로 집단소송에 휘말렸다. 뮤즈 이용자뿐 아니라 서비스를 이용하지 않는 대화 상대방의 개인정보까지 침해할 수 있다는 점이 핵심 쟁점이다.블룸버그에 따르면, 미국 캘리포니아주 거주자 데이비드 라미레즈는 지난 18일(현지시간) 메타를 상대로 캘리포니아 북부 연방법원에 집단소송을 제기했다.그는 뮤즈가 자신이 설정한 접근 범위를 벗어나 암호화 메신저 '시그널(Signal)'의 메시지와 건강 기록, 금융계좌 정보 등을 무단으로 열람했다고",
+          "summary": "중국 개발자들이 앤트로픽의 AI 연구 제한 조치에 반발해 자사 소프트웨어와 AI 모델을 앤트로픽이 사용하지 못하도록 하고 나섰다. 미국에서 시작된 클로드 이용 거부 운동에 이어 전 세계에서 1만7000개 이상의 깃허브 저장소가 이른바 '클로드 금지(No Claude)' 라이선스를 채택했으며, 중국 대형 기술 기업과 스타트업, 콘텐츠 플랫폼까지 동참했다.사우스차이나모닝포스트(SCMP)는 27일 앤트그룹의 AI 연구조직 인클루전AI(InclusionAI)가 지난 22일 표 형태의 데이터를 분석하는 AI 모델 '리파인ICL-2(Refin",
           "keywords": [
-            "메타",
-            "AI",
-            "뮤즈",
-            "암호화",
-            "메시지"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "AI 해커들, 중국 결제업체 50여곳 공격...아시아 금융권 비상",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218916",
-          "pubDate": "2026-12-28T13:25:15.000Z",
-          "image": null,
-          "summary": "AI 도구를 활용한 해커들이 중국 결제업체 50여곳과 연결된 결제 계좌를 공격해 자금을 탈취한 것으로 알려졌다. 싱가포르에서도 최근 잇따른 해킹에 AI 에이전트가 활용된 것으로 확인되는 등 연말을 맞아 각국의 금융기관과 기업, 공공기관에서 피해가 이어지고 있다.중국 경제매체 차이신은 26일 복수의 결제업계 관계자를 인용해 50여개 제3자 결제업체와 연결된 결제 계좌가 AI를 활용한 해커들의 공격을 받았다고 보도했다. 가장 최근 공격은 크리스마스이브인 지난 24일 밤 발생했다.해커들은 기업의 전사적자원관리(ERP)와 사무자동화(OA)",
-          "keywords": [
-            "AI",
-            "해커들",
             "중국",
-            "결제업체",
-            "50여곳"
+            "개발자들",
+            "앤트로픽에",
+            "집단",
+            "반격"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "트럼프, AI 칩 수출통제법에 강력 반발...\"3차 세계대전 초래할 수도\"",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218908",
-          "pubDate": "2026-12-28T12:53:49.000Z",
+          "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218931",
+          "pubDate": "2026-12-28T18:11:17.000Z",
           "image": null,
-          "summary": "도널드 트럼프 미국 대통령이 중국에 대한 반도체 수출통제를 강화하는 의회 법안에 강력히 반발하며 \"3차 세계대전으로 이어질 수 있다\"고 경고했다. 중국의 대만 공격을 촉발할 수 있다는 주장으로, 사흘 전 법안에 서명하겠다던 입장도 번복했다.27일(현지시간) 악시오스가 입수한 의회 전달 메시지에 따르면, 트럼프 대통령은 공화당 의원들에게 해당 법안이 중국의 대만 공격을 \"불가피하게 만들 것\"이라고 경고했다.이어 \"왜 중국과 싸움을 벌이려 하는가. 말 그대로 3차 세계대전으로 이어질 수 있는 싸움\"이라고 밝혔다.특히 대만이 세계 반도체",
+          "summary": "앤트로픽의 '클로드 오퍼스'가 과학 연구용 학습 데이터에서 단백질 서열을 사용자에게 알리지 않고 삭제했다는 주장이 나왔다. 앤트로픽 연구원도 내부에서 유사한 문제가 발생했다며, 모델의 지나친 규칙 준수가 내부 생산성을 저해하는 가장 큰 요인이라고 밝혔다.스탠퍼드대학교 컴퓨터과학 박사과정 연구원 팡 우는 25일(현지시간) X를 통해 단백질 추론 모델 '프로테오-R2(Proteo-R2)'를 개발하는 과정에서 이 같은 문제를 발견했다고 밝혔다.그에 따르면 클로드 오퍼스는 단백질 돌연변이 관련 학습 데이터를 준비하는 과정에서 단백질의 전체",
           "keywords": [
-            "트럼프",
+            "클로드",
+            "단백질",
+            "서열",
+            "몰래",
+            "삭제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218932",
+          "pubDate": "2026-12-28T17:56:11.000Z",
+          "image": null,
+          "summary": "유명 인터넷 방송인이 앤트로픽의 AI 모델 클로드를 이용해 한 인디 개발자가 1년 넘게 제작한 미출시 게임의 핵심 플레이 방식을 20분 만에 재현해 논란이 일고 있다. AI를 이용한 게임 제작이 쉬워지면서 출시 전 홍보를 위해 공개하는 체험판마저 모방에 악용될 수 있다는 지적이 나온다.톰스하드웨어에 따르면, 캐나다 출신 인터넷 방송인 펠릭스 렝옐(xQc)은 21일(현지시간) 킥(Kick) 생방송에서 인디 게임 '베이스먼트 투 더 스카이(Basement to the Sky)'의 체험판을 바탕으로 유사 게임을 제작했다.원작은 일상적인",
+          "keywords": [
+            "클로드",
+            "미출시",
+            "게임",
+            "20분",
+            "만에"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "노트북서 구동하는 AI, 최첨단 모델과 코딩·추론 격차 5~7개월",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218937",
+          "pubDate": "2026-12-28T17:45:05.000Z",
+          "image": null,
+          "summary": "노트북에서 직접 실행하는 소형 AI 모델이 최첨단 모델의 종합 성능에 도달하는 데 평균 11.2개월이 걸리는 것으로 나타났다. 특히 코딩과 과학 추론에서는 격차가 5~7개월에 불과해, 작업에 따라 클라우드 기반 대형 모델을 이용하지 않고도 상당한 성과를 거둘 수 있다는 분석이다.AI 연구기관 에포크 AI는 22일(현지시간) 공식 홈페이지를 통해 2024년 1월부터 이달까지 매개변수 400억개 미만의 오픈 웨이트 모델과 최첨단 모델의 성능 발전 추이를 비교한 결과를 공개했다. 성능은 50개 이상의 AI 테스트 결과를 종합한 '에포크",
+          "keywords": [
+            "노트북서",
+            "구동하는",
             "AI",
-            "수출통제법에",
-            "강력",
-            "반발"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218914",
-          "pubDate": "2026-12-28T12:46:04.000Z",
-          "image": null,
-          "summary": "대형트럭 자율주행 전문 마스오토(대표 박일수)의 B2B 자율주행 화물운송 매출 성장세가 미국 사업 확대에 힘입어 가속화하고 있다.마스오토는 12월 기준 이 사업의 연간반복매출(ARR)이 42억원을 돌파했다고 28일 밝혔다. ARR은 정기 화물운송 계약 매출을 연간 기준으로 환산한 금액이다.회사 측은 정부 R&D 과제와 자율주행 실증 용역은 제외한 수치이며, 지난 2023년부터 서비스를 이용해 온 고객사 7곳은 3년 넘게 계약을 갱신하고 있다고 강조했다.성장을 이끈 것은 미국 사업이다. 마스오토는 2024년 미국에 진출해 텍사스주 오",
-          "keywords": [
-            "마스오토",
-            "미국",
-            "사업",
-            "힘입어",
-            "자율주행"
+            "최첨단",
+            "모델과"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:46.916Z",
+      "fetchedAt": "2026-12-28T15:38:55.555Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:47.057Z",
+      "fetchedAt": "2026-12-28T15:38:55.724Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
-          "link": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-28T03:49:47.000Z",
+          "title": "2050년의 AI, 세 가지 집착과 하나의 유토피아",
+          "link": "https://news.hada.io/topic?id=39872&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-28T13:33:15.000Z",
           "image": null,
-          "summary": "Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 특정 상황에서는 Claude에 살상 권한을 줘야 한다는 개인 의견을 X에 올렸다가 삭제함 자율적 살상 권한을 묻는 질문에 답하면서도 어떤 경우에 살상을 허용할지, 발포할 때마다 사람의 승인이 필요한지는 밝히지 않음 별도 논쟁에서는 통제권을 쥔 엘리트가 인간일 필요는 없다며 인간의 이익에 부합하는 초지능에 권력을 넘기는 것도 좋은 선택일 수 있다고 봄 Anthropic은 Claude 헌법 개정 발표에서 정치적 결정은 인간이 민주적 제도를 통해 내려야 한다는 …",
+          "summary": "AI가 사회에 큰 혜택을 가져온 2050년을 가정하고, AI 업계가 모델 성능에 이어 안전과 에너지 효율에 집착하게 된 과정을 돌아보는 가상의 회고 AI 에이전트의 활동을 추적하고 책임 소재를 가리기 위해 모든 데이터센터에서 유효한 에이전트 여권을 요구함 에이전트를 쓰는 기업에 보험 가입을 의무화하자 독립적이고 투명한 검증을 거쳐 안전성을 입증한 에이전트의 보험료가 더 저렴해짐 정부는 AI를 노동자로 보고 에너지 소비량에 따라 과세해 대규모 실업의 충격을 줄이고 에너지 효율을 높일 유인을 마련함 AI는 현실 세계와 직접 …",
           "keywords": [
-            "Anthropic",
-            "엔지니어가",
-            "Claude에",
-            "조건부",
-            "살상"
+            "2050년의",
+            "AI",
+            "가지",
+            "집착과",
+            "하나의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Anthropic이 Claude Desktop에서 이용 권한 재판매를 탐지하는 테스트를 종료함",
-          "link": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-28T03:46:47.000Z",
+          "title": "Show GN: upcast - 에이전트용 유튜브, 틱톡 영상 업로드 cli 툴",
+          "link": "https://news.hada.io/topic?id=39871&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-28T13:17:30.000Z",
           "image": null,
-          "summary": "Anthropic이 Claude Desktop 일부 계정을 대상으로 진행한 악용 탐지 테스트를 종료함 계정을 대량으로 운영하는 계정 팜과 Claude 이용 권한을 되파는 사람을 적발하기 위한 테스트였음 Claude 이용 권한을 재판매하는 행위는 Anthropic 정책 위반에 해당함 Anthropic은 테스트 과정에서 사용자의 대화 내용을 읽지 않았다고 밝힘 향후 이 방식을 악용 방지 수단으로 정식 도입하기로 결정하면 구체적인 작동 방식을 공유할 예정 테스트 목적과 적용 범위 Addy Osmani가 X에 올린 글에서 Claude Desktop 일부 계정에 적용한 테스트의 목 …",
+          "summary": "소개 에이전트가 youtube, tiktok에 영상 업로드를 쉽게 할 수 있도록 도와주는 cli tool입니다. 왜 만들었나요? ai로 이것저것 만들면서 이제 제품 코드보단 마케팅이 좀 더 중요하다고 생각해서 숏폼 영상을 만들어서 여기저기 올리다가 과정이 너무 번거로워서 만들게 됐습니다. 사용법 설치 후 사용하시는 에이전트에게 upcast를 사용해서 myVideo.mp4 업로드 해줘. 라고 얘기하고 에이전트가 요구하는 oAuth 인증만 완료하시면 이후에는 에이전트가 알아서 영상 업로드를 진행해줍니다. x나 인스타그램은 비용이 들거나 크리에이터 …",
           "keywords": [
-            "Anthropic이",
-            "Claude",
-            "Desktop에서",
-            "이용",
-            "권한"
+            "Show",
+            "GN:",
+            "upcast",
+            "에이전트용",
+            "유튜브"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Anthropic 직원 “특정 상황에선 Claude가 사람을 죽이는 것도 허용해야”",
-          "link": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-28T03:43:47.000Z",
+          "title": "conflagrate.software - 자본주의와 AI, 차별에 반대하는 개발자와 예술가들",
+          "link": "https://news.hada.io/topic?id=39870&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-28T13:01:09.000Z",
           "image": null,
-          "summary": "Anthropic 엔지니어가 지금은 삭제된 X 게시물에서 특정 상황에선 Claude가 사람을 죽이는 것도 허용해야 한다는 개인 의견을 밝힘 Claude 헌법이 인류의 상당수나 전체를 죽이는 행위를 금지한 것을 두고, 그보다 적은 수의 사람을 죽일 자율권은 허용한다는 뜻이냐는 의문이 발단 군과 경찰에 총기 소지를 허용하는 논리를 근거로 들며, 의회의 선전포고처럼 민주적 통제 절차도 필요하다는 입장 Claude가 직접 방아쇠를 당기는 것까지 허용하자는 뜻인지, 사람이 쏘도록 돕는 데 그치는지는 불분명함 Kotaku는 미래의 살인 로봇보다 이 …",
+          "summary": "개발자와 예술가들이 자본과 권력의 추구로 무너진 공동체를 다시 세우겠다고 선언함 기술 업계가 인류에 등을 돌리고 억만장자들이 후원하는 자동 교정기를 택했다고 비판함 자본가의 요구는 사회 전체의 필요와 무관하며, 노동자 계급만이 더 나은 미래를 만들 수 있다는 입장임 AI는 예술가를 착취하고 문화를 훼손하며 환경과 경제, 사회에 재앙을 불러온다며 거부함 출생지, 말투, 외모, 사랑하는 상대 등에 따라 사람의 존엄과 존중받을 권리가 달라질 수 없다는 원칙을 내세움 개발자와 예술가들이 다시 세우려는 공동체 우리가 소 …",
           "keywords": [
-            "Anthropic",
-            "직원",
-            "특정",
-            "상황에선",
-            "Claude가"
+            "conflagrate",
+            "software",
+            "자본주의와",
+            "AI",
+            "차별에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "“이런 발언이 괜찮다고 보시나요? 우려를 넘어 섬뜩합니다”",
-          "link": "https://news.hada.io/topic?id=39847&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-28T03:40:47.000Z",
+          "title": "Ask HN: 크리스마스 연휴에 다들 뭘 만들고 계신가요?",
+          "link": "https://news.hada.io/topic?id=39869&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-28T12:39:06.000Z",
           "image": null,
-          "summary": "X에서 다른 게시물을 인용하며 이런 발언을 용인할 수 있는지 공개적으로 질문함 해당 발언이 단순히 우려스러운 수준을 넘어 섬뜩하다고 비판함 두 게시물의 텍스트만으로는 문제 삼은 발언의 구체적인 내용과 발언자를 확인할 수 없음 X에서 제기한 공개 질문 Nico Dal Porto가 X 게시물에서 @edwinarbus에게 “Edwin, 이런 발언이 괜찮다고 보시나요? 이런 말은 우려스러울 뿐 아니라 섬뜩합니다”라고 질문함 인용한 Der Gepardkommandant의 게시물에는 @Yuchenj_UW에게 “이건 어떻게 생각하시나요?”라고 묻는 문구만 담겨 있음",
+          "summary": "Commander Keen을 Quake 스타일의 1인칭 슈팅과 퍼즐을 결합한 플랫폼 게임으로 리메이크하기 시작했는데, 만드는 게 정말 즐거움 아직 개발 초기라 버그가 한가득이지만, 이런 게 또 직접 만드는 재미 아닐까 싶음 게임 영상 …",
           "keywords": [
-            "이런",
-            "발언이",
-            "괜찮다고",
-            "보시나요",
-            "우려를"
+            "Ask",
+            "HN:",
+            "크리스마스",
+            "연휴에",
+            "다들"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Anthropic이 Claude의 살상 권한을 다룬 HN 글을 숨기려 한다는 주장",
-          "link": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-28T03:37:47.000Z",
+          "title": "AI를 써도 안 써도 괴로워 당분간 게임 개발을 접는다",
+          "link": "https://news.hada.io/topic?id=39868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-28T12:36:06.000Z",
           "image": null,
-          "summary": "Hacker News(HN) 이용자가 Anthropic이 Claude의 살상 권한(kill authority)을 다룬 게시물을 숨기려 한다는 의혹을 제기함 제보에 따르면 관련 게시물 3건 가운데 2건에 이미 신고 표시가 붙음 제보자는 나머지 1건을 당시 ‘처리 중’이라고 표현함 이 게시물은 HN 첫 페이지에 약 15분간 노출됐음 게시물 신고에 Anthropic이 관여했다는 근거는 제시되지 않음 제보자가 지목한 HN 게시물 3건 이미 신고 표시가 붙은 글: 51079241, 51080089 처리 중이라고 지목한 글: 51079731 - HN 첫 페이지에 15분간 올라왔던 게시물 제보자는 Anth …",
+          "summary": "한 게임 개발자가 AI에 코딩을 맡기려다 부딪힌 난점은 코드를 짜는 일 자체가 게임 디자인이라는 점 독학할 때는 눈높이에 맞춰 개념을 가르쳐 주는 AI가 반가웠지만, 작업을 도맡는 AI 에이전트가 등장하면서 프로그래밍의 재미를 잃음 AI에 코딩을 맡기면 머릿속 구상을 더 빨리 구현한다기보다 실력은 뛰어나지만 의도를 정확히 모르는 사람에게 외주를 준 듯한 느낌이 들었음 직접 버그를 고치자니 괜한 고집을 부리는 것 같고, 내키지 않는 작업을 AI에 맡기자니 갈수록 더 의존하게 됨 어느 쪽을 택해도 힘든 작업을 감수할 의미를 …",
           "keywords": [
-            "Anthropic이",
-            "Claude의",
-            "살상",
-            "권한을",
-            "다룬"
+            "AI를",
+            "써도",
+            "괴로워",
+            "당분간",
+            "게임"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:47.881Z",
+      "fetchedAt": "2026-12-28T15:38:56.564Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -534,7 +534,7 @@
           "summaryKo": "Roblox의 아동 안전 관행을 둘러싼 논란이 최고조에 달했습니다. 오늘 연방거래위원회(Federal Trade Commission)는 펜실베이니아주와 유타주와 힘을 합쳐 Roblox와 CEO 데이비드 바주키(David Baszucki)를 상대로 소송을 제기한다고 발표했습니다. 그 이유는 Roblox가 \"서비스 내에서 아동과 청소년을 성범죄자로부터 보호하지 못하고, Roblox의 안전 보호 조치에 대해 부모와 사용자들을 속였다\"는 혐의 때문입니다. […] 더 많은 흥미로운 기사를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:47.989Z",
+      "fetchedAt": "2026-12-28T15:38:56.650Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -608,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:48.278Z",
+      "fetchedAt": "2026-12-28T15:38:56.767Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -689,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:48.331Z",
+      "fetchedAt": "2026-12-28T15:38:56.844Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -698,97 +698,97 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치",
-          "link": "https://www.venturesquare.net/1140417/",
-          "pubDate": "2026-12-28T03:26:12.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/AidALL-1600x900-1-789x444.png",
-          "summary": "피지컬 AI 안전 제어 기술 기업 에이드올이 MYSC로부터 10억 원의 투자를 유치했다. 에이드올은 로봇이 위험 상황에 반사적으로 대응하도록 돕는 시각 반사 기술 PNV를 개발했다. 시각장애인 보행 안내 로봇 베디비어의 미국 실증과 독일 연구기관과의 공동연구를 확대하고... The post 로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치 appeared first on 벤처스퀘어.",
+          "title": "20대 10명 중 4명은 ‘지쿠’ 가입…대학가 심야 이용량 최대 29배 증가",
+          "link": "https://www.venturesquare.net/1140519/",
+          "pubDate": "2026-12-28T08:26:59.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image-64-789x485.png",
+          "summary": "지바이크가 운영하는 공유 모빌리티 플랫폼 지쿠의 20대 누적 가입자가 233만 명을 돌파하며 국내 20대 인구의 42.7%에 달했다. 주요 대학의 학생총회 해산 시간대에는 서울대 인근 이용량이 평소의 29배, 연세대와 고려대는 약 3배로 증가했다. 대학가의 학기 중 이... The post 20대 10명 중 4명은 ‘지쿠’ 가입…대학가 심야 이용량 최대 29배 증가 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "CES혁신상",
-            "MYSC",
-            "PNV"
+            "20대소비트렌드",
+            "공유모빌리티",
+            "공유자전거"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "자율주행 트럭으로 연간 반복매출 42억원 올린 마스오토…미국 비중 70% 육박",
-          "link": "https://www.venturesquare.net/1140404/",
-          "pubDate": "2026-12-28T03:14:34.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MAS-789x433.png",
-          "summary": "마스오토가 정부 연구개발과 실증 용역을 제외한 기업 대상 자율주행 화물운송 계약만으로 연간 반복매출 42억원을 돌파했다. 미국 매출은 전년의 약 3배로 성장했으며 미국 사업의 연간 반복매출은 전체의 약 70%를 차지했다. 한·미 누적 자율주행 거리는 300만㎞, AI ... The post 자율주행 트럭으로 연간 반복매출 42억원 올린 마스오토…미국 비중 70% 육박 appeared first on 벤처스퀘어.",
+          "title": "SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창",
+          "link": "https://www.venturesquare.net/1140503/",
+          "pubDate": "2026-12-28T08:19:37.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image-65-789x429.png",
+          "summary": "SGA솔루션즈가 국산 정보보호 기술 개발과 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다. 정부 제로트러스트 실증·시범사업을 3년 연속 주관하고 국가 망 보안체계(N2SF) 도입 지원사업에 참여해 공공 부문의 보안 환경 전환을 지원했다. 올해는 AI 기반 한... The post SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "ARR",
-            "글로벌물류",
-            "마스오토"
+            "AI보안",
+            "N2SF",
+            "SGAZTA"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "에쓰핀테크놀로지, 올해 MS 인증 4건 확보…클라우드·AI 구축부터 기술지원까지",
-          "link": "https://www.venturesquare.net/1140389/",
-          "pubDate": "2026-12-28T03:12:28.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MS-789x444.png",
-          "summary": "에쓰핀테크놀로지가 마이크로소프트 고객 기술지원 인증을 획득하며 올해 총 4건의 인증을 확보했다. AI 플랫폼과 클라우드 인프라 이전, 데이터 분석 분야에 이어 외부 독립 평가기관으로부터 장애 대응 체계와 고객 만족도를 검증받았다. 마이크로소프트의 우선 지원 체계를 활용... The post 에쓰핀테크놀로지, 올해 MS 인증 4건 확보…클라우드·AI 구축부터 기술지원까지 appeared first on 벤처스퀘어.",
+          "title": "히츠, 써모 피셔와 자율형 실험실 구현 나선다…AI 연구 설계부터 실험 자동화까지",
+          "link": "https://www.venturesquare.net/1140501/",
+          "pubDate": "2026-12-28T08:14:59.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sss-2-783x522.jpg",
+          "summary": "AI 바이오 연구 플랫폼 기업 히츠가 써모 피셔 사이언티픽과 사업협력 협약을 체결하고 자율형 실험실 구현을 위한 기술 협력을 확대한다. 히츠의 하이퍼랩과 써모 피셔의 디지털 오케스트레이션 플랫폼을 연계해 AI 연구 설계부터 실험 수행, 데이터 분석과 후속 연구까지 연결... The post 히츠, 써모 피셔와 자율형 실험실 구현 나선다…AI 연구 설계부터 실험 자동화까지 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AI플랫폼",
-            "IT서비스관리",
-            "MS애저"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "플리토, AI 통번역 ‘보글 스테이지’ 누적 도입 1,350건…사업부 매출 200% 이상 성장 전망",
-          "link": "https://www.venturesquare.net/1140385/",
-          "pubDate": "2026-12-28T03:09:38.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/VO-696x522.jpg",
-          "summary": "플리토의 실시간 AI 통번역 솔루션 ‘보글 스테이지’가 3년간 누적 도입 약 1,350건을 기록했다. 올해 도입 확정 건수는 860건으로, AI 통번역 사업부 매출은 전년 대비 200% 이상 성장할 전망이다. 사법·국방 분야와 글로벌 빅테크 행사에서 확보한 운영 경험을... The post 플리토, AI 통번역 ‘보글 스테이지’ 누적 도입 1,350건…사업부 매출 200% 이상 성장 전망 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
+            "AI신약개발",
             "AI에이전트",
-            "AI통번역",
-            "AI플랫폼"
+            "HITS"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "잡코리아·알바몬·잡플래닛 하나로 잇는 웍스피어, 독일 디자인 어워드 수상",
-          "link": "https://www.venturesquare.net/1140378/",
-          "pubDate": "2026-12-28T03:07:31.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-1228-576x522.jpg",
-          "summary": "웍스피어가 창립 30주년을 맞아 선보인 CI로 독일 디자인 어워드 2027 기업 아이덴티티 부문 위너에 선정됐다. 잡코리아와 알바몬, 잡플래닛 등 그룹 서비스의 연결성을 입체적인 구 형태로 표현하고 AI·데이터 기반 HR테크 플랫폼 그룹의 비전을 담았다. 로고와 디지털... The post 잡코리아·알바몬·잡플래닛 하나로 잇는 웍스피어, 독일 디자인 어워드 수상 appeared first on 벤처스퀘어.",
+          "title": "티머니GO, 서울 자율주행택시 호출 서비스 시작…강남서 최대 6개월 무료",
+          "link": "https://www.venturesquare.net/1140498/",
+          "pubDate": "2026-12-28T08:11:29.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/t-5-789x511.jpg",
+          "summary": "티머니모빌리티가 서울시 자율주행택시 호출 플랫폼 사업자로 참여해 티머니GO에서 자율주행택시 호출 서비스를 시작했다. 강남 자율주행택시 운영 구간에서는 최대 6개월간 탑승 요금을 전액 지원한다. 신규 가입자 할인쿠폰과 대중교통 환승 마일리지 등 연계 혜택도 제공한다. The post 티머니GO, 서울 자율주행택시 호출 서비스 시작…강남서 최대 6개월 무료 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "CI디자인",
-            "GermanDesignAward2027",
-            "HR테크"
+            "MaaS",
+            "강남자율주행택시",
+            "대중교통"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "외국인 환자 진료비, 스테이블코인으로…헥토이노베이션, 병의원 9곳과 인프라 검증",
+          "link": "https://www.venturesquare.net/1140474/",
+          "pubDate": "2026-12-28T08:09:17.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/hecto-3-783x522.jpg",
+          "summary": "헥토이노베이션이 국내 의료기관 9곳과 협력해 외국인 환자를 위한 스테이블코인 결제 인프라 구축을 추진한다. 계열사 헥토월렛원의 기술을 활용해 의료기관의 디지털 지갑 개설과 거래내역 관리, 국경 간 가상자산 이전 관련 규제 대응 절차를 검증한다. 의료관광 시장 확대에 따... The post 외국인 환자 진료비, 스테이블코인으로…헥토이노베이션, 병의원 9곳과 인프라 검증 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "뉴스 모음",
+            "뉴스&트렌드",
+            "뉴스콘텐츠",
+            "가상자산",
+            "디지털자산",
+            "디지털지갑"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:50.819Z",
+      "fetchedAt": "2026-12-28T15:38:59.535Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -796,6 +796,21 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "[스타트업 모닝커피 1468회] 소락, 웹툰 원작을 기획하고 여러 매체로 확장하는 콘텐츠 스튜디오",
+          "link": "https://platum.kr/archives/302313?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1468%25ed%259a%258c-%25ec%2586%258c%25eb%259d%25bd-%25ec%259b%25b9%25ed%2588%25b0-%25ec%259b%2590%25ec%259e%2591%25ec%259d%2584-%25ea%25b8%25b0%25ed%259a%258d%25ed%2595%2598%25ea%25b3%25a0",
+          "pubDate": "2026-12-28T04:59:38.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-401.png",
+          "summary": "소락, 웹툰 원작을 기획하고 여러 매체로 확장하는 콘텐츠 스튜디오 한 편의 웹툰이 다른 언어로 연재되거나 영상으로 만들어질 때도 이야기의 중심은 유지되어야 합니다. 소락은 오리지널 이야기와 웹툰을 기획·제작하는 콘텐츠 스튜디오입니다. 회사는 작품을 만들 때부터 하나의 이야기를 여러 매체에서 활용할 수 있는 가능성을 함께 살펴봅니다. 소락은 웹툰 작가와 드라마 작가, 영상 제작자 등 서로 다른 분야의 창작자가 ... 더 읽기",
+          "keywords": [
+            "스타트업",
+            "소락",
+            "스타트업 모닝커피"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "내년 수출바우처 예산 2배로, 수출 초기 기업 지원 한도도 5000만원까지",
           "link": "https://platum.kr/archives/302309?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%2582%25b4%25eb%2585%2584-%25ec%2588%2598%25ec%25b6%259c%25eb%25b0%2594%25ec%259a%25b0%25ec%25b2%2598-%25ec%2598%2588%25ec%2582%25b0-2%25eb%25b0%25b0%25eb%25a1%259c-%25ec%2588%2598%25ec%25b6%259c-%25ec%25b4%2588%25ea%25b8%25b0-%25ea%25b8%25b0%25ec%2597%2585-%25ec%25a7%2580%25ec%259b%2590-%25ed%2595%259c%25eb%258f%2584",
@@ -860,27 +875,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "서울 심야 자율주행택시, 카카오T 외에 셔클·티머니GO로도 부른다",
-          "link": "https://platum.kr/archives/302286?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2584%259c%25ec%259a%25b8-%25ec%258b%25ac%25ec%2595%25bc-%25ec%259e%2590%25ec%259c%25a8%25ec%25a3%25bc%25ed%2596%2589%25ed%2583%259d%25ec%258b%259c-%25ec%25b9%25b4%25ec%25b9%25b4%25ec%2598%25a4t-%25ec%2599%25b8%25ec%2597%2590-%25ec%2585%2594%25ed%2581%25b4%25c2%25b7%25ed%258b%25b0%25eb%25a8%25b8%25eb%258b%2588go",
-          "pubDate": "2026-12-28T03:25:26.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-397-1024x572.jpg",
-          "summary": "서울 강남·서초 일대를 달리는 심야 자율주행택시를 부를 수 있는 앱이 세 개로 늘었다. 그동안은 카카오모빌리티의 ‘카카오T’로만 호출할 수 있었지만, 28일부터 현대자동차의 ‘셔클’과 티머니모빌리티의 ‘티머니GO’로도 이용할 수 있다. 서울시가 자율주행 운송플랫폼 사업자를 새로 뽑으면서 평가점수 85점 이상인 곳을 모두 선정할 수 있도록 공모 방식을 바꾼 결과다. 운송플랫폼 사업자는 자율주행차의 호출과 배차, 결제를 앱으로 처리하는 역할을 맡는다. ... 더 읽기",
-          "keywords": [
-            "경제",
-            "셔클",
-            "자율주행택시",
-            "카카오T",
-            "카카오모빌리티",
-            "티머니GO"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:52.145Z",
+      "fetchedAt": "2026-12-28T15:38:59.870Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -888,6 +885,20 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-28T15:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield의 사이버 보안, 정부, 법률, 규제 분야 상위 20개 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 사이버 보안, 법률 및 규제 분야의 Startup Battlefield 200 선정 기업 전체 목록과 각 기업의 특별한 점에 대한 설명입니다."
+        },
         {
           "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
           "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
@@ -943,25 +954,9 @@
           "isForeign": true,
           "titleKo": "Disrupt Startup Battlefield에 참가한 농업, 식품, 에너지, 친환경 기술 분야의 18개 유망 스타트업",
           "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 식품/애그테크 및 청정 에너지 부문의 최고의 스타트업입니다."
-        },
-        {
-          "title": "A look back at the European unicorns of 2026",
-          "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-          "pubDate": "2026-12-25T23:45:00.000Z",
-          "image": null,
-          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-          "keywords": [
-            "Fundraising",
-            "Startups",
-            "evergreens",
-            "unicorns"
-          ],
-          "isForeign": true,
-          "titleKo": "2026년 유럽 유니콘 기업을 되돌아보는 시간",
-          "summaryKo": "2026년 유럽에서는 57개의 새로운 유니콘 기업이 탄생했습니다. 이는 주당 1개 이상에 해당하는 수치입니다."
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:52.193Z",
+      "fetchedAt": "2026-12-28T15:39:02.241Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -969,6 +964,60 @@
       "category": "창업·스타트업",
       "subcategory": "창업 노하우",
       "items": [
+        {
+          "title": "[2026 연말특집] 벤처투자 역대 최대 눈앞, 벤처천억기업 1천 개 돌파…벤처기업협회가 꼽은 2026년 10대 뉴스는",
+          "link": "https://www.venturesquare.net/1140427/",
+          "pubDate": "2026-12-28T08:00:40.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026B10-418x522.png",
+          "summary": "벤처기업협회가 벤처기업과 회원사 임직원 설문조사를 바탕으로 ‘2026년 벤처업계 10대 뉴스’를 선정했다. 올해 3분기 누적 벤처투자는 12조6천억 원으로 역대 최대치를 기록했으며 벤처천억기업은 처음으로 1천 개사를 넘어섰다. 국민성장펀드 출범과 법정기금 투자 범위 확... The post [2026 연말특집] 벤처투자 역대 최대 눈앞, 벤처천억기업 1천 개 돌파…벤처기업협회가 꼽은 2026년 10대 뉴스는 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "Special Post",
+            "스타트업 가이드",
+            "2026년결산",
+            "AI전환",
+            "국가창업시대",
+            "국민성장펀드"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "원단의 결점을 디자인으로…컬쳐커넥트랩, 씨엔티테크 투자 유치",
+          "link": "https://www.venturesquare.net/1140472/",
+          "pubDate": "2026-12-28T07:44:22.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/kkk-3-397x522.jpg",
+          "summary": "기능성 원단 개발 및 패션 브랜드 운영 기업 컬쳐커넥트랩이 씨엔티테크로부터 투자를 유치했다. 장기재고와 결점 원단을 새로운 패션 소재로 가공하는 리피니싱 기술을 통해 자원순환과 원가 경쟁력을 동시에 확보했다. 자체 브랜드 업드래프트를 중심으로 일본 등 아시아 시장 진출... The post 원단의 결점을 디자인으로…컬쳐커넥트랩, 씨엔티테크 투자 유치 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "K패션",
+            "기능성원단",
+            "리피니싱",
+            "무신사",
+            "섬유재활용"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "제주 조릿대로 비건 화장품 개발한 모세케어, 소상공인 혁신지원사업 제주권 최우수 기업 선정",
+          "link": "https://www.venturesquare.net/1140446/",
+          "pubDate": "2026-12-28T07:17:33.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/jeju-13-783x522.jpg",
+          "summary": "제주 조릿대를 활용한 비건 바디케어 브랜드 미더를 운영하는 모세케어가 ‘2026년 소상공인 생활문화 혁신지원사업’ 제주권 최우수 기업으로 선정됐다. 모세케어는 이번 사업을 통해 수딩로션의 제형을 개선하고 비건 바디워시를 상용화했다. 올해 전국에서 선정된 412개 과제의... The post 제주 조릿대로 비건 화장품 개발한 모세케어, 소상공인 혁신지원사업 제주권 최우수 기업 선정 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "스타트업 가이드",
+            "K뷰티",
+            "MITHE",
+            "기술사업화",
+            "로컬브랜드",
+            "모세케어"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "“자본이 덜 닿는 곳에 먼저”…MYSC, 올해 167억 원 투자하고 2,893억 원 성장자금 연계했다",
           "link": "https://www.venturesquare.net/1140434/",
@@ -1004,63 +1053,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "액셀러레이터가 뮤지컬을 만든 이유…씨엔티테크 벤처스튜디오 1호 ‘닥터 두리틀’ 주간 2위",
-          "link": "https://www.venturesquare.net/1140283/",
-          "pubDate": "2026-12-27T23:22:47.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/20261227_2230-789x441.jpg",
-          "summary": "씨엔티테크의 벤처스튜디오 1호 프로젝트인 창작 뮤지컬 〈닥터 두리틀〉이 예매율 7.3%로 NOL 티켓 뮤지컬 부문 주간 인기 순위 2위에 올랐다. 씨엔티테크는 공연 제작사 에이뉴프로덕션과 함께 AI·XR 기반 디지털 무대를 구현하고 퍼포먼스 마케팅과 AI 에이전트를 활... The post 액셀러레이터가 뮤지컬을 만든 이유…씨엔티테크 벤처스튜디오 1호 ‘닥터 두리틀’ 주간 2위 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "AI에이전트",
-            "XR기술",
-            "공동창업",
-            "공연산업",
-            "닥터두리틀"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "샌프란시스코 투자자 앞에 설 한국 스타트업은? UKF, ‘82 온 스테이지’서 5개사 선발",
-          "link": "https://www.venturesquare.net/1140263/",
-          "pubDate": "2026-12-27T23:16:12.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/261228-789x444.jpg",
-          "summary": "미국 한인 창업가 단체 UKF가 내년 1월 4일 서울 코엑스에서 ‘82 온 스테이지’를 개최한다. 서류 심사를 통과한 스타트업 20개사가 IR 피칭에 참여하며 최종 5개사는 3월 샌프란시스코에서 열리는 ‘82 스타트업 위크 2027’ 무대에 오른다. 본선 진출 기업 모... The post 샌프란시스코 투자자 앞에 설 한국 스타트업은? UKF, ‘82 온 스테이지’서 5개사 선발 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "82스타트업서밋",
-            "82스타트업위크",
-            "82온스테이지",
-            "IR피칭",
-            "UKF"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "[VS 기획] 수출 1조 달러 시대, 모든 산업에 봄이 온 것은 아니다…2027년 한국 수출의 엇갈린 기상도",
-          "link": "https://www.venturesquare.net/1140221/",
-          "pubDate": "2026-12-27T08:05:45.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-27-165357-789x221.png",
-          "summary": "한국무역협회의 2027년 1분기 수출산업경기전망지수는 101.7로 6분기 연속 기준선을 웃돌았으나 전 분기보다 개선 기대감이 둔화됐다. 반도체와 무선통신기기·부품, 선박의 수출 호조가 예상되는 반면 자동차·자동차부품을 비롯한 9개 품목은 수출 여건 악화를 전망했다. 설... The post [VS 기획] 수출 1조 달러 시대, 모든 산업에 봄이 온 것은 아니다…2027년 한국 수출의 엇갈린 기상도 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "Special Post",
-            "VS 스타일",
-            "스타트업 가이드",
-            "2027경제전망",
-            "Ai인프라",
-            "EBSI"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:53.375Z",
+      "fetchedAt": "2026-12-28T15:39:04.084Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1068,6 +1063,23 @@
       "category": "정부지원·정책",
       "subcategory": "지원사업",
       "items": [
+        {
+          "title": "부천시, 2027년 성평등기금 지원사업 참여 단체 모집 - 부천포커스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PY2NvbVFRb1h3eUNCcXlBYUVVZUZ2bWJBMjZjRThIOWJFbXNub3lGYW03S2t0cUgxZzdONWRFbWF3M2ZGSDNYZ0p3bUp4c1ZVOXkzTGtfbjFxN3FfOXhDd19vRnY3d3A3QWc?oc=5",
+          "pubDate": "2026-12-28T13:58:43.000Z",
+          "image": null,
+          "summary": "부천시, 2027년 성평등기금 지원사업 참여 단체 모집 부천포커스",
+          "keywords": [
+            "부천시",
+            "2027년",
+            "성평등기금",
+            "지원사업",
+            "참여"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "정부, 내년 GPU 6천장 지원사업 운영사 모집 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUVpDYVR1TklieEJpMHVlZkZLN3lSU0V6TWNldzFTeVNvaUt4ZU5FTkRBWWFCX05nREg5dm1FRVRhQWVRRmFPNzZMMHU0Ym5FZm9CX3ZmeVZpV1HSAWBBVV95cUxNVzRBU0hWLXFFUHc0NFQtajlxRlpKeDUwTGNmUGc3NU02dkNUc3lXX2ZoSkg3c2RrWlZUN0NPUzh2VjNpT3pIcVZKNG9rMWZrRVRqVDZZc1BvZ1REMmE4a3Y?oc=5",
@@ -1086,34 +1098,34 @@
           "summaryKo": null
         },
         {
-          "title": "내년 창업지원에 4조6943억원 쏟는다…역대 최대 규모 - 용인신문",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wWXQ0VzEzbkU3TkstZ0pybkx6OXRmRlBrVzQxLVF3dzhoWVRrWklJSmZUOE96RmJRb0xteWtaaEJMX1gtSEY5UXV3aWRmNEpTazBBcldKZzN1NjN3b3lzY1BrSGY?oc=5",
-          "pubDate": "2026-12-28T02:26:14.000Z",
+          "title": "2027 창업지원 통합공고, 총정리 - 브런치",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsd0xEdzFWXzM5ZmdYQ0daUTRFcWZaa2hHUEtTM3BzXzJkUFV2Nmg4cUduY21vSzVVX21NT29LTzh6R2ozTi05ejFKRDk1bEJVclE?oc=5",
+          "pubDate": "2026-12-28T00:00:09.000Z",
           "image": null,
-          "summary": "내년 창업지원에 4조6943억원 쏟는다…역대 최대 규모 용인신문",
+          "summary": "2027 창업지원 통합공고, 총정리 브런치",
           "keywords": [
-            "내년",
-            "창업지원에",
-            "4조6943억원",
-            "쏟는다",
-            "역대"
+            "2027",
+            "창업지원",
+            "통합공고",
+            "총정리",
+            "브런치"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "부천시, 2027년 성평등기금 지원사업 참여 단체 모집 - 경기매일",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52cFRqVHlvY1h5RTFtcEpDeDdpRjZsdmQwYTRqb1J1N0ZjUWdqZmMzcDIxRkNIc1ZTU1RlSGZwNVVPaDNnX2FWd2VsTVlkQnI1cnJ5ZFJfbmg1SEtxMEpOT2Z3bjE3WEE?oc=5",
-          "pubDate": "2026-12-28T03:06:15.000Z",
+          "title": "지원사업은 넘치는데…‘중구난방’ 소상공인 정책의 현주소 - 에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQ09UejdfQ0Y1QWM1bjM4WFRteXMzZDNVeVZOVXVMRUFjTUlOelYxRjlJQjZLSFZNczBWWTB3b3NRTElfOXdnTjJGeDJENl9jYjIxTmNTOGVKMGc?oc=5",
+          "pubDate": "2026-12-28T08:00:00.000Z",
           "image": null,
-          "summary": "부천시, 2027년 성평등기금 지원사업 참여 단체 모집 경기매일",
+          "summary": "지원사업은 넘치는데…‘중구난방’ 소상공인 정책의 현주소 에너지경제신문",
           "keywords": [
-            "부천시",
-            "2027년",
-            "성평등기금",
-            "지원사업",
-            "참여"
+            "지원사업은",
+            "넘치는데",
+            "중구난방",
+            "소상공인",
+            "정책의"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1135,26 +1147,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "기후부 2027년 녹색기술 지원사업 신규 과제 모집, 70억 규모 예산 투입 - 비즈니스포스트",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mSnJVRlR4REt2U2JZU09uZGRaQWRyMk80d2FfM2FCa2Q4cUNJWWh4TUx3V0s3VXY3eGlfUFpvZmwyZDM2TmpaYUZCYktaQk9mVGVwMVFZMjRuUXRUdGpCMi02bFZjakFEZTFOVnIzVzFTbVU?oc=5",
-          "pubDate": "2026-12-28T01:01:35.000Z",
-          "image": null,
-          "summary": "기후부 2027년 녹색기술 지원사업 신규 과제 모집, 70억 규모 예산 투입 비즈니스포스트",
-          "keywords": [
-            "기후부",
-            "2027년",
-            "녹색기술",
-            "지원사업",
-            "신규"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-28T04:53:53.826Z",
+      "fetchedAt": "2026-12-28T15:39:04.561Z",
       "error": null
     }
   },
@@ -1162,72 +1157,72 @@
     {
       "key": "경제",
       "label": "경제",
-      "count": 8,
+      "count": 7,
       "rank": 1,
+      "change": "same"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 3,
+      "rank": 2,
       "change": "up"
     },
     {
-      "key": "ai에이전트",
-      "label": "AI에이전트",
-      "count": 2,
-      "rank": 2,
-      "change": "down"
-    },
-    {
-      "key": "mysc",
-      "label": "MYSC",
+      "key": "게임",
+      "label": "게임",
       "count": 2,
       "rank": 3,
-      "change": "new"
-    },
-    {
-      "key": "마스오토",
-      "label": "마스오토",
-      "count": 2,
-      "rank": 4,
-      "change": "new"
-    },
-    {
-      "key": "카카오모빌리티",
-      "label": "카카오모빌리티",
-      "count": 2,
-      "rank": 5,
       "change": "new"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 6,
-      "change": "down"
+      "rank": 4,
+      "change": "up"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 7,
-      "change": "down"
+      "rank": 5,
+      "change": "up"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 8,
-      "change": "down"
+      "rank": 6,
+      "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 9,
-      "change": "down"
+      "rank": 7,
+      "change": "up"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
+      "key": "중소벤처기업부",
+      "label": "중소벤처기업부",
+      "count": 2,
+      "rank": 8,
+      "change": "new"
+    },
+    {
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 2,
+      "rank": 9,
+      "change": "new"
+    },
+    {
+      "key": "클로드",
+      "label": "클로드",
+      "count": 2,
       "rank": 10,
-      "change": "down"
+      "change": "new"
     }
   ],
   "trendingGlobal": [
@@ -1248,28 +1243,28 @@
       "labelKo": "애드 센스"
     },
     {
+      "key": "startup battlefield 200",
+      "label": "Startup Battlefield 200",
+      "count": 5,
+      "rank": 3,
+      "change": "up",
+      "labelKo": "스타트업 배틀필드 200"
+    },
+    {
       "key": "startups",
       "label": "Startups",
       "count": 5,
-      "rank": 3,
-      "change": "same",
+      "rank": 4,
+      "change": "down",
       "labelKo": "스타트업"
     },
     {
       "key": "google ads",
       "label": "Google Ads",
       "count": 4,
-      "rank": 4,
-      "change": "same",
-      "labelKo": "다음을 따르세요"
-    },
-    {
-      "key": "startup battlefield 200",
-      "label": "Startup Battlefield 200",
-      "count": 4,
       "rank": 5,
-      "change": "same",
-      "labelKo": "스타트업 배틀필드 200"
+      "change": "down",
+      "labelKo": "다음을 따르세요"
     },
     {
       "key": "enforcement actions",
