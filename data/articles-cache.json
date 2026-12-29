@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-29T17:43:50.611Z",
+  "collectedAt": "2026-12-29T23:07:19.743Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -40,6 +40,19 @@
       "category": "경제·산업",
       "subcategory": "경제뉴스",
       "items": [
+        {
+          "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+          "link": "https://www.mk.co.kr/news/it/12245656",
+          "pubDate": "2026-12-29T21:58:14.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.2bd2800d1ef64bd2ad5da773b0f88dcc_R.png",
+          "summary": "직원 인증정보 허점 파고들어 클라우드 침입 하이드로젠·카본 등 AI 모델 2종 코드 탈취 구글 “고객·학습 데이터 접근 흔적 없어” 美 FBI 수사 착수…AI 기술 탈취 경쟁 격화..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
           "link": "https://www.mk.co.kr/news/economy/12245420",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[단독] 집은 있는데 생활비가 없는 황혼...카드 돌려막다가 수천만원 ‘빚더미’",
-          "link": "https://www.mk.co.kr/news/economy/12245364",
-          "pubDate": "2026-12-29T08:53:17.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/29/news-g.v1.20261229.89cd78f9c4d24977a4e623e6df22b88a_R.jpg",
-          "summary": "65세 이상 소득 30% 오를 때 매달 갚는 빚은 54% 치솟아 상환부담에 살림살이 더 빠듯 고금리 신용대출까지 손뻗어 연체액 쌓여 끝내 파산하기도월평균 소득이 197만원인 70대..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:33.091Z",
+      "fetchedAt": "2026-12-29T23:07:08.660Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -114,6 +114,19 @@
       "category": "증권·기업정보",
       "subcategory": "중앙은행",
       "items": [
+        {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "pubDate": "2026-12-29T19:00:00.000Z",
+          "image": null,
+          "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "keywords": [
+            "Banking and Consumer Regulatory Policy"
+          ],
+          "isForeign": true,
+          "titleKo": "기관은 커뮤니티 재투자법(Community Reinvestment Act) 규정에 따라 연간 자산 규모 기준을 발표합니다.",
+          "summaryKo": "기관들이 커뮤니티 재투자법(Community Reinvestment Act) 규정에 따라 연간 자산 규모 기준을 발표합니다."
+        },
         {
           "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
           "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -165,29 +178,50 @@
           "isForeign": true,
           "titleKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표",
           "summaryKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표"
-        },
-        {
-          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-          "pubDate": "2026-12-11T16:00:00.000Z",
-          "image": null,
-          "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-          "keywords": [
-            "Enforcement Actions"
-          ],
-          "isForeign": true,
-          "titleKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대해 집행 조치 발표",
-          "summaryKo": "연방준비제도이사회, BancFirst의 전 직원, Bank of Hawaii의 전 직원, Frost Bank의 전 직원에 대한 집행 조치 발표"
         }
       ],
-      "fetchedAt": "2026-12-29T09:07:34.928Z",
-      "error": "HTTP 404"
+      "fetchedAt": "2026-12-29T23:07:11.112Z",
+      "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
       "name": "AI타임스 RSS",
       "category": "AI·IT",
       "subcategory": "AI",
       "items": [
+        {
+          "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+          "pubDate": "2026-12-30T06:52:10.000Z",
+          "image": null,
+          "summary": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다. 주요 AI 개발사의 모델 코드가 해킹으로 유출된 첫 공개 사례로 평가되는 가운데, AI의 핵심 자산인 모델 가중치까지 유출됐는지는 확인되지 않았다.구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 제미나이 모델을 가동하는 독립된 클라우드 테스트 환경이 외부 공격을 받았다고 밝혔다.공격자는 직원 인증 정보와 관련된 취약점을 이용해 시스템에 침입, 제미나이 4 카본과 제미나이 4 하이드로젠의 코드 복사본을",
+          "keywords": [
+            "구글",
+            "해킹으로",
+            "제미나이",
+            "2종",
+            "코드"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+          "pubDate": "2026-12-30T06:50:00.000Z",
+          "image": null,
+          "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍 뛰어넘었고 오히려 인간과 사회가 그 속도를 따라갈 수 있을지가 새로운 화두로 떠올랐습니다.올해 초 AI 업계를 뜨겁게 달군 것은 오픈소스 AI 에이전트 '오픈클로'였습니다. 이후 '클로드 코드'와 '코덱스'가 소프트웨어 개발 방식을 바꿔 놓았고, 연말에는 메타의 '뮤즈'와 오픈AI의 '스카이다이브'처럼 일상 업무를 맡길 수 있는 개인용 AI 에이전트까지 등장했습니다. AI가 질",
+          "keywords": [
+            "12월29일",
+            "2026년",
+            "AI",
+            "결산",
+            "예상을"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
           "link": "https://www.aitimes.com/news/articleView.html?idxno=218988",
@@ -238,43 +272,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218963",
-          "pubDate": "2026-12-29T17:42:55.000Z",
-          "image": null,
-          "summary": "AI로 기존 소프트웨어의 기능을 빠르게 재현할 수 있게 되면서 개발자들 사이에서 소프트웨어 산업의 경쟁 구조가 무너질 것이라는 전망이 나오고 있다. 수년간 공들여 개발한 기능을 경쟁사가 단시간에 복제할 수 있게 된 만큼, 기술적 차별화만으로 경쟁력을 유지하기는 어렵다는 것이다.애플 생태계의 유명 독립 앱 개발자인 스티브 트로튼-스미스는 24일(현지시간) 개인 블로그에 올린 '한 시대의 종말(End Of An Era)'이라는 글에서 \"우리가 알던 소프트웨어의 종말을 애도하고 있다\"라고 밝혔다.그는 1990년대 말부터 소프트웨어를 개발",
-          "keywords": [
-            "수년",
-            "걸려",
-            "만든",
-            "앱도",
-            "AI가"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218955",
-          "pubDate": "2026-12-29T17:28:10.000Z",
-          "image": null,
-          "summary": "오픈AI가 '코덱스'에 아이폰과 아이패드용 앱을 제작하고 실시간으로 테스트할 수 있는 기능을 추가했다. 별도의 맥이나 개발 도구 없이 스마트폰만으로 앱을 만들고 작동 여부를 확인하며 수정할 수 있게 됐다.오픈AI는 28일(현지시간) X를 통해 코덱스 클라우드에 iOS 앱 실시간 미리보기 기능을 도입했다고 밝혔다.앞서 오픈AI는 지난 5월 모바일 챗GPT에 코덱스를 통합했다. 당시에는 PC 등 원격 개발 환경에서 진행 중인 코딩 작업을 스마트폰으로 확인하고 제어하는 것이 중심이었다.이번에는 별도의 개발용 맥이나 애플의 개발 도구인 X",
-          "keywords": [
-            "오픈AI",
-            "아이폰에서",
-            "아이폰",
-            "제작",
-            "테스트"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:34.346Z",
+      "fetchedAt": "2026-12-29T23:07:12.224Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:34.510Z",
+      "fetchedAt": "2026-12-29T23:07:12.435Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,91 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "16년 넘게 실험하며 익힌 생산성 팁 21가지",
-          "link": "https://news.hada.io/topic?id=39955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-29T16:39:06.000Z",
+          "title": "로컬 사용자가 비밀번호 없이 루트 권한을 얻을 수 있는 26년 된 glibc 버그",
+          "link": "https://news.hada.io/topic?id=39965&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-29T22:33:03.000Z",
           "image": null,
-          "summary": "아침마다 일을 시작하기 어렵다면 전날 일을 조금 남겨 두었다가 다음 날 마무리하면서 다시 몰입할 수 있음 전날 밤에는 다음 날 할 일을, 토요일에는 다음 주에 꼭 이룰 성과를 정하고, 계획은 석 달 앞까지만 세워 효과가 없는 시도를 빨리 접음 급하지 않은 아이디어는 메모해 뒀다가 처음의 흥분이 가라앉은 뒤에도 여전히 매력적인 것만 추려냄 프로젝트마다 무엇을 할지 결정할 기준 하나를 세우고, Hulry에서는 다 쓴 원고라도 독자가 시간을 들여 읽을 가치가 없으면 폐기함 쉬는 시간까지 알차게 쓰려 애쓰지 않고, 일할 때도 …",
+          "summary": "Wakefield 연구팀이 glibc의 로컬 권한 상승 취약점(CVE-2026-136270)을 이용해 Debian 12에서 su가 비밀번호를 묻기 전에 루트 셸을 얻음 glibc는 1999년 OUTPUT_CHARSET을 도입한 뒤 setuid 프로그램에서도 사용자가 이 환경 변수로 지정한 문자 인코딩을 그대로 사용했음 2000년에 추가된 UTF-7 변환기가 번역문 끝의 널 문자까지 인코딩하면서 fprintf가 번역문 뒤의 사용자 입력까지 서식 문자열로 해석함 2020년의 두 가지 변경 사항이 적용되고 번역 파일이 설치된 Debian, Ubuntu, RHEL, Fedora, Amazon Linux, Arch 등에서 권한 …",
           "keywords": [
-            "16년",
-            "넘게",
-            "실험하며",
-            "익힌",
-            "생산성"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "1945년 미군이 두 번이나 금성을 격추하려 한 사연",
-          "link": "https://news.hada.io/topic?id=39954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-29T16:37:36.000Z",
-          "image": null,
-          "summary": "1945년 미군이 태평양과 뉴멕시코에서 위협으로 오인한 두 표적은 모두 대낮에도 유난히 밝게 빛난 금성이었음 이오지마로 향하던 전함 뉴욕함은 배를 뒤쫓는 듯한 빛을 일본의 비밀 병기로 여겨 대공포를 발사함 몇 달 뒤 로스앨러모스에서는 최초의 핵실험을 앞두고 상공에 나타난 물체를 격추하기 위해 전투기까지 긴급 출격함 전함에서는 항해장이, 로스앨러모스에서는 인사 책임자를 맡은 천문학자가 표적이 금성임을 알아챔 금성은 하늘에서 태양과 가장 멀리 떨어져 보이는 최대 이각 무렵에 태양빛에 가리지 않아 특히 잘 보임 대 …",
-          "keywords": [
-            "1945년",
-            "미군이",
-            "번이나",
-            "금성을",
-            "격추하려"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Show GN: 프레임워크 없이 Vanilla JS + Cloud Run으로 만든 실시간 1:1 야구 게임 (야구 도장깨기)",
-          "link": "https://news.hada.io/topic?id=39953&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-29T16:37:18.000Z",
-          "image": null,
-          "summary": "브라우저에서 설치 없이 바로 즐길 수 있는 야구 게임을 만들었습니다. 플레이: https://last-licks-kr-26.web.app GitHub (MIT): https://github.com/YUjinEDU/last-licks 주요 특징 프론트엔드 프레임워크·번들러 0개: 순수 ES 모듈과 HTML5 Canvas만으로 구성했습니다. 브라우저와 서버가 같은 물리·규칙 엔진 공유: rules.js, bot.js, pvp.js, replay.js가 DOM 의존성이 전혀 없어, Cloud Run(Node.js) 서버에서 그대로 import해 서버 권위 PvP 판정과 싱글 챌린지 결정론적 리플레이 검증(치트 방지)을 수행합니다. 8구종 선택 + 구 …",
-          "keywords": [
-            "Show",
-            "GN:",
-            "프레임워크",
+            "로컬",
+            "사용자가",
+            "비밀번호",
             "없이",
-            "Vanilla"
+            "루트"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "텍스트 파일에 어제 못 끝낸 일만 옮겨 적는 알뜰한 업무 관리법",
-          "link": "https://news.hada.io/topic?id=39952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-29T16:37:12.000Z",
+          "title": "인터넷 아카이브에 레이브 테이프 1,700개가 올라옴",
+          "link": "https://news.hada.io/topic?id=39963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-29T21:31:32.000Z",
           "image": null,
-          "summary": "전용 업무 관리 도구가 없어도 텍스트 파일에 오늘 날짜를 적고 전날 끝내지 못한 일만 그 아래에 복사해 할 일을 관리할 수 있음 요청자와 작업 내용을 한 줄로 적고, 끝낸 일에는 (fixed)를 붙여 완료 여부를 구분함 지난 기록을 그대로 남겨두면 비슷한 문제를 겪은 적이 있는지 검색하거나 매일 스탠드업 회의에서 진행 상황을 공유하기 쉬움 기록이 쌓여 파일 하나를 관리하기 어려워지면 날짜별로 파일을 나누고 grep으로 검색하면 됨 직원 4명으로 시작한 스타트업에서 2년간 사용한 방식으로, 지금도 사이드 프로젝트의 작업 과정 …",
+          "summary": "인터넷 아카이브에 1988~1995년 레이브 테이프 1,700개가 MP3로 공개됨 날짜와 행사명, 장소를 파일명에 넣고 전체 녹음을 시간순으로 정리함 모든 트랙에 ID3 태그를 채우고 구할 수 있었던 당시 행사 전단을 MP3 앨범 아트로 넣음 트랙 번호는 원래 테이프 세트가 발매됐을 때의 수록 순서를 따름 1988~1991년 모음의 70번 트랙에는 U2가 부른 〈Night and Day〉의 희귀한 리믹스가 실림 레이브 테이프와 행사 전단을 한데 모은 과정 인터넷 아카이브의 기존 레이브 테이프 컬렉션에 1988~1995년 레이브 테이프 1,700개를 MP3로 모은 새 …",
           "keywords": [
-            "텍스트",
-            "파일에",
-            "어제",
-            "끝낸",
-            "일만"
+            "인터넷",
+            "아카이브에",
+            "레이브",
+            "테이프",
+            "700개가"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
-          "link": "https://news.hada.io/topic?id=39951&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-29T16:36:11.000Z",
+          "title": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+          "link": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-29T20:39:44.000Z",
           "image": null,
-          "summary": "좋은 테크 리드의 성과를 가늠하는 질문은 “내가 일을 잘하고 있는가?”보다 “우리 팀은 매달 나에게 덜 의존하고 있는가?”에 가까움 엔지니어링 매니저가 사람과 프로젝트, 업무 방식을 관리한다면 테크 리드는 아키텍처와 기술적 의사결정, 코드 품질과 멘토링을 통해 팀의 역량을 높이는 역할 설계 논쟁이 길어지면 일주일간 토론하는 대신 하루짜리 실험으로 가정을 검증하고, 기술 부채를 감수해야 한다면 그 이유를 명확히 기록 무엇을 우선하고 무엇을 피할지, 어떤 상태를 좋은 결과로 볼지 팀과 함께 정하고 문서로 남겨 매번 …",
+          "summary": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 가운데, 프로그래밍을 할 줄 모르는 사람이 바이브 코딩으로 만든 프로젝트도 많아지고 있음 코드의 오류를 잘 찾아내는 AI 도구가 정작 코드를 생성할 때는 심각한 오류를 만들어내기도 함 특히 제작자조차 자신이 만든 소프트웨어의 코드를 이해하지 못하는 상황이 문제 참여자가 많은 오픈소스 프로젝트에서도 다른 사람이 작성한 코드를 꼼꼼히 읽는 개발자는 드물며, …",
           "keywords": [
-            "좋은",
-            "테크",
-            "리드의",
-            "조건",
-            "우리"
+            "바이브",
+            "코딩으로",
+            "만든",
+            "프로젝트는",
+            "오픈소스라도"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Anthropic이 나쁜 회사인 이유",
+          "link": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-29T20:36:44.000Z",
+          "image": null,
+          "summary": "개인정보 보호 및 공급업체 위험 관리 기업 Osano의 CEO Arlo Gilbert가 Claude 구독을 해지하고 다른 기업에도 해지를 권하는 이유를 정리 고객이 공급자와 계약을 해지할 때의 대책은 마련하지만, 반대로 내일 아침 공급자가 일방적으로 우리 회사의 접근을 차단한다면 어떻게 대응할 수 있을지 질문 Claude가 요청을 거부하면 알아차릴 수 있지만, 자동화된 업무 과정에서 데이터나 논지를 사용자 모르게 삭제한다면 이미 납품한 결과물 중 무엇을 다시 검증해야 할지 알기 어려움 사전 고지 없는 답변 제한과 기기 정보 수집, 데이터 …",
+          "keywords": [
+            "Anthropic이",
+            "나쁜",
+            "회사인",
+            "이유"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "380kv.eu - 유럽의 전력 현황을 국가별로 보여주는 실시간 지도",
+          "link": "https://news.hada.io/topic?id=39960&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-29T19:31:30.000Z",
+          "image": null,
+          "summary": "380kv.eu에서 유럽 국가를 선택하면 해당 국가의 전력 현황을 실시간 지도로 볼 수 있음 첫 화면에 유럽 39개국의 이름과 두 글자 국가 코드를 함께 표시함 독일, 프랑스, 스페인 등 27개국에는 별도 상태 표시가 없음 크로아티아, 헝가리 등 7개국은 미리보기로 표시함 영국, 핀란드, 폴란드 등 5개국은 380kv.eu가 직접 만든 지도가 아님을 명시함 국가별 지도와 제공 상태 380kv.eu 첫 화면에서 유럽 39개국 중 하나를 선택하면 해당 국가의 전력 현황을 실시간 지도로 볼 수 있음 네덜란드(NL), 독일(DE), 프랑스(FR) 등 27개국에는 …",
+          "keywords": [
+            "380kv",
+            "eu",
+            "유럽의",
+            "전력",
+            "현황을"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:35.376Z",
+      "fetchedAt": "2026-12-29T23:07:13.390Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -538,7 +537,7 @@
           "summaryKo": "매주 엄선한 기사를 통해 크리에이터 업계의 트렌드, 업데이트, 비즈니스 동향 등을 한눈에 파악하실 수 있습니다. 이번 주에는 YouTube의 인기 게이머 중 한 명이 자신과 동료들에 대한 인정 부족에 대해 이야기하고, Sports Illustrated는 대표적인 전통 중 하나를 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:35.496Z",
+      "fetchedAt": "2026-12-29T23:07:13.573Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -612,7 +611,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:35.745Z",
+      "fetchedAt": "2026-12-29T23:07:13.797Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -693,7 +692,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:35.828Z",
+      "fetchedAt": "2026-12-29T23:07:13.846Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -701,6 +700,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "[VS 기획] 식품·뷰티부터 소재·인프라까지…할랄 시장의 지평 넓히는 K-스타트업",
+          "link": "https://www.venturesquare.net/1140241/",
+          "pubDate": "2026-12-29T23:00:38.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/할랄-시장을-개척하는-K-스타트업-789x444.png",
+          "summary": "글로벌 할랄 시장이 식품을 넘어 화장품, 친환경 소재, 제조시설, 물류 등으로 외연을 넓히면서 국내 스타트업의 시장 진출 전략도 다변화하고 있다. 무슬림 인구 증가와 중산층 확대, 위생·윤리적 소비에 대한 관심은 새로운 사업 기회로 이어지는 반면, 국가별로 상이한 인증... The post [VS 기획] 식품·뷰티부터 소재·인프라까지…할랄 시장의 지평 넓히는 K-스타트업 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "Special Post",
+            "VS 스타일",
+            "스타트업 트렌드",
+            "Halal",
+            "그린웨일 글로벌",
+            "글로벌유통망"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "타이디비, 베트남 대학에 AI 브랜드 디자이너 ‘요비’ 공급 추진…현지 시장 진출 발판",
           "link": "https://www.venturesquare.net/1140863/",
@@ -772,27 +789,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "김치찌개부터 프랜차이즈 메뉴까지…헬스매치, 식약처 데이터 기반 영양 계산기 6종 공개",
-          "link": "https://www.venturesquare.net/1140830/",
-          "pubDate": "2026-12-29T13:10:07.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/press_photo_2_app_ai_coach-789x444.jpg",
-          "summary": "헬스매치가 식품의약품안전처 공공 데이터를 활용한 웹 기반 영양 계산기 6종을 공개했다. 회원가입이나 앱 설치 없이 한식과 프랜차이즈 메뉴 1,804종의 영양 정보를 확인할 수 있다. 자체 앱에서는 사진 기반 식단 분석과 AI 전화 코칭, 생활습관 미션 등으로 건강관리의... The post 김치찌개부터 프랜차이즈 메뉴까지…헬스매치, 식약처 데이터 기반 영양 계산기 6종 공개 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "AI식단관리",
-            "Ai코치",
-            "AI헬스케어"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:38.380Z",
+      "fetchedAt": "2026-12-29T23:07:16.744Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -884,7 +883,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:38.654Z",
+      "fetchedAt": "2026-12-29T23:07:17.884Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -931,12 +930,12 @@
           "image": null,
           "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
           "keywords": [
+            "AI",
             "Enterprise",
             "Startups",
-            "AI",
-            "open source",
-            "data centers",
-            "Enterprise AI"
+            "AI compute",
+            "ai investment",
+            "data centers"
           ],
           "isForeign": true,
           "titleKo": "2027년에는 AI 사용 비용이 저렴해지고 구축 비용이 높아질 것입니다.",
@@ -973,7 +972,7 @@
           "summaryKo": "OpenAI와 Anthropic이 새로운 시장으로 진출함에 따라, 벤처 캐피털리스트와 두 명의 기술 경영진이 2027년에 경쟁력을 유지하고 성공을 거두고자 하는 AI 스타트업 창업자들을 위한 다섯 가지 교훈을 공유합니다."
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:47.234Z",
+      "fetchedAt": "2026-12-29T23:07:17.963Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1072,7 +1071,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:49.586Z",
+      "fetchedAt": "2026-12-29T23:07:19.205Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1098,17 +1097,34 @@
           "summaryKo": null
         },
         {
-          "title": "중기부, '스마트서비스 지원사업' 주관기관 모집…예산 100억원 - 동행일보",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdkEwN19WaFU1UTVQLUpReEd1ek51SERCUmphc3o4ZC11WE5Pb2g3a01NUVlFeTJyRExDWDJQQWZyNm9TUzNIbUFFdWdDZzF2TFFMbjkzcUtibDBoVjRLSXBDOXVEbnhk?oc=5",
-          "pubDate": "2026-12-29T01:50:00.000Z",
+          "title": "2027년 소상공인 지원사업 통합공고, 무엇부터 확인해야 하나 - 유스연합",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WZGhXYUtuNU41aFVLVkNScXFJNlRwbTFyNThZVk5YS2dzSm9nZ3l3UHhSMEpSTW1sOXd2SWYwSjU1SkxvaG1IX0NSY09KWmVWQnNV?oc=5",
+          "pubDate": "2026-12-29T23:04:14.000Z",
           "image": null,
-          "summary": "중기부, '스마트서비스 지원사업' 주관기관 모집…예산 100억원 동행일보",
+          "summary": "2027년 소상공인 지원사업 통합공고, 무엇부터 확인해야 하나 유스연합",
           "keywords": [
-            "중기부",
-            "스마트서비스",
+            "2027년",
+            "소상공인",
             "지원사업",
-            "주관기관",
-            "모집"
+            "통합공고",
+            "무엇부터"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "담양군, 평생학습동아리 지원사업 모집 - 담양뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cDlfZWlja0dNUmViTXZQT3pUem9NUm9ib2J6ak1IVVFsSV9TUlV2YVdBSzctRFMtalFZVzlHaFlpdDA5NHJtbV94dGdqcEd4NDk4WXpiQ1ZRQV9CYnk3OHlweGMxLWlE?oc=5",
+          "pubDate": "2026-12-29T08:56:19.000Z",
+          "image": null,
+          "summary": "담양군, 평생학습동아리 지원사업 모집 담양뉴스",
+          "keywords": [
+            "담양군",
+            "평생학습동아리",
+            "지원사업",
+            "모집",
+            "담양뉴스"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1132,41 +1148,24 @@
           "summaryKo": null
         },
         {
-          "title": "청년도전지원사업 ‘도전대학교/동해캠퍼스’ 참가자 수시 모집 > 뉴스데스크 - MBC 강원영동",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBSEtieFRYX3lqSi0xb1lab2lDSkMyUGQwRlNMNExZV3FJTkdadm9qV1NNcV9URWZvZGJ4ZDcxM0xSWEtZczBMRlZmUQ?oc=5",
-          "pubDate": "2026-12-29T02:45:00.000Z",
+          "title": "중기부, '스마트서비스 지원사업' 주관기관 모집…예산 100억원 - 동행일보",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdkEwN19WaFU1UTVQLUpReEd1ek51SERCUmphc3o4ZC11WE5Pb2g3a01NUVlFeTJyRExDWDJQQWZyNm9TUzNIbUFFdWdDZzF2TFFMbjkzcUtibDBoVjRLSXBDOXVEbnhk?oc=5",
+          "pubDate": "2026-12-29T01:50:00.000Z",
           "image": null,
-          "summary": "청년도전지원사업 ‘도전대학교/동해캠퍼스’ 참가자 수시 모집 > 뉴스데스크 MBC 강원영동",
+          "summary": "중기부, '스마트서비스 지원사업' 주관기관 모집…예산 100억원 동행일보",
           "keywords": [
-            "청년도전지원사업",
-            "도전대학교/동해캠퍼스",
-            "참가자",
-            "수시",
+            "중기부",
+            "스마트서비스",
+            "지원사업",
+            "주관기관",
             "모집"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "녹색산업·기후테크 250개사에 481억 원…미래환경기업 모집 - 와우테일",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52Mmt3ZGtGczZTc3AzNzJGMUUxZFNMOEo1MHlwS2d3TThKVVZlazlrVjlfRzMxdGJnaHBEV2ROQzAzQVg0VHg3akhaa01CSWc?oc=5",
-          "pubDate": "2026-12-29T15:34:26.000Z",
-          "image": null,
-          "summary": "녹색산업·기후테크 250개사에 481억 원…미래환경기업 모집 와우테일",
-          "keywords": [
-            "녹색산업",
-            "기후테크",
-            "250개사에",
-            "481억",
-            "미래환경기업"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-29T17:43:50.099Z",
+      "fetchedAt": "2026-12-29T23:07:19.735Z",
       "error": null
     }
   },
@@ -1174,70 +1173,70 @@
     {
       "key": "ai",
       "label": "AI",
-      "count": 3,
+      "count": 4,
       "rank": 1,
-      "change": "up"
-    },
-    {
-      "key": "기후테크",
-      "label": "기후테크",
-      "count": 2,
-      "rank": 2,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "경제",
       "label": "경제",
       "count": 5,
-      "rank": 3,
-      "change": "down"
-    },
-    {
-      "key": "뉴스 모음",
-      "label": "뉴스 모음",
-      "count": 5,
-      "rank": 4,
-      "change": "up"
-    },
-    {
-      "key": "뉴스&트렌드",
-      "label": "뉴스&트렌드",
-      "count": 5,
-      "rank": 5,
-      "change": "up"
-    },
-    {
-      "key": "뉴스콘텐츠",
-      "label": "뉴스콘텐츠",
-      "count": 5,
-      "rank": 6,
+      "rank": 2,
       "change": "up"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 7,
+      "rank": 3,
       "change": "up"
+    },
+    {
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 5,
+      "rank": 4,
+      "change": "up"
+    },
+    {
+      "key": "뉴스 모음",
+      "label": "뉴스 모음",
+      "count": 4,
+      "rank": 5,
+      "change": "down"
+    },
+    {
+      "key": "뉴스&트렌드",
+      "label": "뉴스&트렌드",
+      "count": 4,
+      "rank": 6,
+      "change": "down"
+    },
+    {
+      "key": "뉴스콘텐츠",
+      "label": "뉴스콘텐츠",
+      "count": 4,
+      "rank": 7,
+      "change": "down"
     },
     {
       "key": "모집",
       "label": "모집",
       "count": 3,
       "rank": 8,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업",
       "label": "스타트업",
       "count": 3,
       "rank": 9,
-      "change": "up"
+      "change": "same"
     },
     {
-      "key": "지원사업",
-      "label": "지원사업",
-      "count": 3,
+      "key": "2027년",
+      "label": "2027년",
+      "count": 2,
       "rank": 10,
       "change": "new"
     }
@@ -1280,32 +1279,32 @@
       "label": "AI",
       "count": 3,
       "rank": 5,
-      "change": "new",
-      "labelKo": "AI"
-    },
-    {
-      "key": "enforcement actions",
-      "label": "Enforcement Actions",
-      "count": 3,
-      "rank": 6,
       "change": "same",
-      "labelKo": "시정 조치"
+      "labelKo": "AI"
     },
     {
       "key": "banking and consumer regulatory policy",
       "label": "Banking and Consumer Regulatory Policy",
-      "count": 2,
-      "rank": 7,
-      "change": "same",
+      "count": 3,
+      "rank": 6,
+      "change": "up",
       "labelKo": "은행 및 소비자 규제 정책"
     },
     {
       "key": "creators",
       "label": "Creators",
       "count": 2,
-      "rank": 8,
-      "change": "same",
+      "rank": 7,
+      "change": "up",
       "labelKo": "작성자"
+    },
+    {
+      "key": "enforcement actions",
+      "label": "Enforcement Actions",
+      "count": 2,
+      "rank": 8,
+      "change": "down",
+      "labelKo": "시정 조치"
     },
     {
       "key": "industry",
