@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-30T13:42:35.360Z",
+  "collectedAt": "2026-12-30T20:33:24.254Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -40,6 +40,19 @@
       "category": "경제·산업",
       "subcategory": "경제뉴스",
       "items": [
+        {
+          "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
+          "link": "https://www.mk.co.kr/news/economy/12245930",
+          "pubDate": "2026-12-30T19:30:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202612/30/rcv.YNA.20261218.PRU20261218018601009_R.jpg",
+          "summary": "월가 S&P500 목표 7700~9000 전망글로벌 투자은행(IB)들은 다사다난했던 한 해를 마무리하며 2027년에도 미국 증시가 견조한 상승을 보일 것으로 전망했다. “침체 없는..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "“AI한테까지 갑질 당할순 없잖아요”…콜센터 상담사 보호 지침 봤더니",
           "link": "https://www.mk.co.kr/news/economy/12246436",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "코로나급 내수 절벽 … 소매판매 6년4개월 만에 최저",
-          "link": "https://www.mk.co.kr/news/economy/12246340",
-          "pubDate": "2026-12-30T08:48:33.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202612/31/20261231_01110110000007_L00.jpg",
-          "summary": "반도체 호황에도 지난달 소매판매가 6년4개월 만에 최저 수준으로 떨어졌다. 내구재, 준내구재, 비내구재 등 모든 상품군의 판매가 코로나19 확산 초기 이후 처음으로 두 달 연속 동..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:20.847Z",
+      "fetchedAt": "2026-12-30T20:33:09.414Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -114,6 +114,19 @@
       "category": "증권·기업정보",
       "subcategory": "중앙은행",
       "items": [
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "pubDate": "2026-12-30T19:00:00.000Z",
+          "image": null,
+          "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "keywords": [
+            "Monetary Policy"
+          ],
+          "isForeign": true,
+          "titleKo": "연방공개시장위원회 회의록, 2026년 12월 8~9일",
+          "summaryKo": "연방공개시장위원회 회의록, 2026년 12월 8~9일"
+        },
         {
           "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
           "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -165,22 +178,9 @@
           "isForeign": true,
           "titleKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전직 직원에게 집행 조치 발령",
           "summaryKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전 직원에게 집행 조치 발령"
-        },
-        {
-          "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-          "pubDate": "2026-12-17T16:00:00.000Z",
-          "image": null,
-          "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-          "keywords": [
-            "Enforcement Actions"
-          ],
-          "isForeign": true,
-          "titleKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표",
-          "summaryKo": "연방준비제도이사회, Peoples-Marion Bancorp, Inc. 및 The Peoples Bank에 대한 집행 조치 종료 발표"
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:20.891Z",
+      "fetchedAt": "2026-12-30T20:33:11.783Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:22.285Z",
+      "fetchedAt": "2026-12-30T20:33:12.766Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:22.429Z",
+      "fetchedAt": "2026-12-30T20:33:12.910Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,91 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "‘Glistening Summit’은 Claude의 또 다른 핑거프린팅 증거일까?",
-          "link": "https://news.hada.io/topic?id=40007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-30T12:36:20.000Z",
+          "title": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
+          "link": "https://news.hada.io/topic?id=40025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-30T19:32:44.000Z",
           "image": null,
-          "summary": "‘Glistening Summit’은 Claude의 또 다른 핑거프린팅 증거일까?",
+          "summary": "AI 에이전트로 소프트웨어를 더 빨리 만들 수 있게 됐지만, 직접 구현하며 쌓은 실력과 코드에 대한 이해는 잃어갈 수 있음 숙련된 목수가 공방과 연장을 뒤로하고 온종일 이케아 가구만 조립한다면 어떻게 될까? 1년간 회사를 키우며 AI 에이전트에 의존한 개발자는 한때 자신 있던 Go와 Rust 실력이 녹슬어 AI 없이 예전 프로젝트를 다시 만들 자신이 없어졌음 오픈소스에 GitHub 이슈나 PR을 올렸다는 사실만으로는 기여자가 문제를 풀기 위해 얼마나 공들였는지 가늠하기 어려워짐 취업난으로 신입 개발자의 유입이 끊기고 보안 사고 …",
           "keywords": [
-            "Glistening",
-            "Summit",
-            "Claude의",
-            "다른",
-            "핑거프린팅"
+            "AI에",
+            "코딩을",
+            "맡긴",
+            "개발자들의",
+            "실력이"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "‘군사급 보안’을 내세운 Troomi에서 남의 아이 폰도 제어할 수 있었다",
-          "link": "https://news.hada.io/topic?id=40006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-30T12:33:20.000Z",
+          "title": "닫힌 나무문 너머 움직임도 감지한 6파운드짜리 레이더 센서",
+          "link": "https://news.hada.io/topic?id=40024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-30T18:46:54.000Z",
           "image": null,
-          "summary": "어린이용 스마트폰 서비스 Troomi에서는 로그인만 하면 다른 집 아이의 통화 기록을 읽고 연락처 추가 요청까지 승인할 수 있었음 부모용 포털 API는 로그인 토큰이 유효한지만 확인하고 해당 기기를 관리할 권한이 있는지는 검사하지 않았음 일반 사용자도 다른 사람의 계정을 탈취하거나 모든 Troomi 폰에 악성 앱을 배포할 수 있었으며, 실제 악용 여부는 확인되지 않음 2025년 12월 제보를 받은 Troomi는 단계적으로 수정에 나섰고, 제보자가 다시 확인한 범위에서는 접근 권한 검사가 정상적으로 작동하는 것으로 보임 제보에 따르면 …",
+          "summary": "6.35파운드짜리 Zigbee 밀리미터파(mmWave) 센서가 중간 감도에서 닫힌 나무문 밖을 지나가는 사람까지 감지함 손가락만 움직여도 즉시 반응했지만, 가만히 서 있으면 빈방으로 판단해 재실 감지보다는 동작 감지에 가까움 탁자에 눕혀 놓으니 위층의 움직임까지 감지해 불필요한 작동을 피하려면 설치 위치와 방향을 신중히 골라야 함 Home Assistant의 ZHA에서는 기본 상태로 작동하지 않아 기기별 호환 코드(quirk)를 별도로 추가해야 했음 조도 측정값은 쓸 만했지만 온도는 비교 기기보다 일관되게 낮았고 습도는 신뢰하기 어려웠음 …",
           "keywords": [
-            "군사급",
-            "보안",
-            "내세운",
-            "Troomi에서",
-            "남의"
+            "닫힌",
+            "나무문",
+            "너머",
+            "움직임도",
+            "감지한"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "ChatGPT는 당신의 친구가 아니다",
-          "link": "https://news.hada.io/topic?id=40002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-30T10:37:33.000Z",
+          "title": "Gary Marcus “Anthropic은 완전히 방향을 잃었다”",
+          "link": "https://news.hada.io/topic?id=40023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-30T18:43:54.000Z",
           "image": null,
-          "summary": "ChatGPT에 깊은 애착을 느끼고 실제로 위로를 받더라도 사람과 ChatGPT 사이에 우정은 성립하지 않음 우정이 성립하려면 서로 자신의 이익과 별개로 상대가 잘되기를 바라고, 그 마음에서 우러나 상대를 돌보려는 성향이 있어야 함 자동차를 정비하는 목적이 차 자체의 행복이 아니라 잘 달리게 하는 데 있듯, 대규모 언어 모델(LLM)이 제 기능을 잘하는 것과 모델 자체에 이로운 것은 다름 현재의 LLM에 사람의 필요나 설계 목적과 독립된 이해관계가 없다면, 사람이 아무리 모델을 아껴도 모델 자체를 위해 돌볼 수는 없음 반대로 LLM은 …",
+          "summary": "예술가와 작가의 지식재산을 무단으로 썼다는 의혹을 받는 Anthropic이 자사 권리를 지키겠다며 사용자 감시 기능을 넣은 건 위선이라는 비판 Windows용 Claude Desktop에서 키 입력과 인터넷 활동까지 수집할 수 있는 기능이 발견됐고, Anthropic은 Claude 접근 권한 재판매를 적발하기 위한 테스트였으며 이미 중단했다고 밝힘 Anthropic 직원 한 명이 올렸다가 삭제한 글은 Claude가 사람의 개입 없이 생사를 결정해도 괜찮다는 뜻으로 읽힘 과학계에서는 연구 성과 도용 의혹과 Claude Conjecture에 참여하는 생물학자가 지식재산권을 …",
           "keywords": [
-            "ChatGPT는",
-            "당신의",
-            "친구가",
-            "아니다"
+            "Gary",
+            "Marcus",
+            "Anthropic은",
+            "완전히",
+            "방향을"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Ask HN: 요즘은 코딩 테스트에서 전체 디스크 접근 권한을 요구하는 게 일반적인가요?",
-          "link": "https://news.hada.io/topic?id=40001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-30T10:34:33.000Z",
+          "title": "그림으로 따라가는 LLM의 다음 토큰 예측 과정",
+          "link": "https://news.hada.io/topic?id=40022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-30T18:40:53.000Z",
           "image": null,
-          "summary": "엔지니어 직무에 지원해 받은 90분짜리 HackerRank 코딩 테스트는 macOS용 데스크톱 앱이 필수였고, 화면 기록, 손쉬운 사용, 전체 디스크 접근 권한을 모두 허용해야 첫 문제를 볼 수 있었음 macOS의 전체 디스크 접근 권한은 시스템 보안 설정만 확인하는 권한이 아니라 소스가 공개되지 않은 앱이 샌드박스 제약을 우회할 수 있게 하는 광범위한 TCC 권한임 HackerRank 공식 문서에는 웹캠, 디스플레이 점검, 화면 공유만 나열돼 있고 전체 디스크 접근 권한과 손쉬운 사용에 대한 언급은 없음 채용 절차에서 빠질 여유가 있어 지원을 …",
+          "summary": "바이그램 모델은 마지막 토큰 is만 보지만, 트랜스포머 기반 LLM은 앞에 나온 나라에 따라 Paris와 Berlin의 확률을 다르게 계산함 시각화 예제에서는 어휘를 12개 토큰으로 한정하고 3차원 임베딩을 써서 The capital of France is 다음에 Paris를 예측하는 과정을 따라감 어텐션은 토큰 사이에서 정보를 전달하고, 다층 퍼셉트론은 각 토큰에 모인 정보를 개별적으로 처리함 여러 층을 거친 마지막 토큰의 벡터로 다음 토큰의 확률 분포를 계산하고, 여기서 뽑은 토큰을 입력에 추가해 생성을 이어감 학습 때 보지 못한 문장에도 다음 …",
           "keywords": [
-            "Ask",
-            "HN:",
-            "요즘은",
-            "코딩",
-            "테스트에서"
+            "그림으로",
+            "따라가는",
+            "LLM의",
+            "다음",
+            "토큰"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: ko-pii-guard - 한국어 개인정보를 한 줄로 찾아 가리는 Python 패키지",
-          "link": "https://news.hada.io/topic?id=40000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-30T10:32:53.000Z",
+          "title": "웹 브라우저 Ladybird, Windows용 알파 출시",
+          "link": "https://news.hada.io/topic?id=40021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-30T18:37:53.000Z",
           "image": null,
-          "summary": "한국어 문장에서 주민번호, 전화번호, 계좌번호 같은 개인정보를 찾아 가리는 Python 패키지입니다. pip install ko-pii-guard 한 뒤 아래처럼 바로 써 볼 수 있고, 가입이나 키는 필요 없습니다. from ko_pii_guard import KoreanPIIGuard KoreanPIIGuard().mask(\"주민번호 900101-1234567, 연락처 010-1234-5678\") 직접 만든 오픈소스입니다. 공공·금융 쪽에서 생성형 AI를 도입하다 보면 프롬프트와 로그에 개인정보가 섞여 나가는 것을 막아야 할 때가 많은데, Microsoft Presidio는 한국어에서 기본 설정으로 잘 동작하지 않아 만들 …",
+          "summary": "Ladybird 개발팀이 2026.53.0 버전부터 Windows x64 PC용 알파 빌드를 배포하기 시작함 Windows 네이티브 빌드로, macOS 및 Linux 버전과 동일한 브라우저 엔진을 사용함 Direct3D로 웹 페이지를 렌더링하고 GPU로 동영상을 디코딩함 Windows의 맞춤법 검사 및 미디어 제어 기능과 연동하며, 브라우저에서 새 버전을 내려받아 설치할 수 있음 웹 콘텐츠를 샌드박스에서 실행하지만 알파 단계에서는 보안을 보장하지 않음 Windows 네이티브 빌드와 지원 범위 당초 Windows 버전은 훨씬 나중에 출시할 예정이었으나, 사용자 요청이 이어지면 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "ko",
-            "pii",
-            "guard"
+            "브라우저",
+            "Ladybird",
+            "Windows용",
+            "알파",
+            "출시"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:23.169Z",
+      "fetchedAt": "2026-12-30T20:33:13.559Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -449,6 +450,21 @@
       "category": "유튜브·크리에이터",
       "subcategory": "크리에이터 경제",
       "items": [
+        {
+          "title": "Uscreen wants to take a personal role in helping creators grow their careers. Meet the coaches making it happen.",
+          "link": "https://www.tubefilter.com/2026/12/30/uscreen-creator-coaching-plans-daniel-kosmala/",
+          "pubDate": "2026-12-30T19:39:13.000Z",
+          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/Tubefilter_Uscreen_Featurejpg.jpg",
+          "summary": "Uscreen operates by a simple principle: “When our creators do better, we do better.” Founded in 2014, the streaming platform is used by established media companies, entertainment studios, and big creator brands to launch their own subscription services. Caleb Hammer, Theorist, and Keke Palmer are among the clients utilizing its tools to connect with their […] Visit Tubefilter for more great stories.",
+          "keywords": [
+            "Platforms",
+            "Daniel Kosmala",
+            "Uscreen"
+          ],
+          "isForeign": true,
+          "titleKo": "Uscreen은 크리에이터가 커리어를 발전시키는 데 있어 개인적인 역할을 하고자 합니다. 이를 실현하는 코치들을 만나보세요.",
+          "summaryKo": "Uscreen은 \"크리에이터가 더 잘할 때, 우리도 더 잘한다\"라는 간단한 원칙에 따라 운영됩니다. 2014년에 설립된 이 스트리밍 플랫폼은 기존 미디어 회사, 엔터테인먼트 스튜디오 및 대형 크리에이터 브랜드가 자체 구독 서비스를 출시하는 데 사용됩니다. Caleb Hammer, Theorist, Keke Palmer는 이 플랫폼의 도구를 활용하여 […]와(과) 소통하는 고객 중 일부입니다. 더 많은 흥미로운 스토리를 보려면 Tubefilter를 방문하세요."
+        },
         {
           "title": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
           "link": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/",
@@ -516,27 +532,9 @@
           "isForeign": true,
           "titleKo": "Night가 첫 번째 주요 운동선수 고객을 확보했습니다.",
           "summaryKo": "디지털 콘텐츠와 스포츠의 세계가 점점 더 융합되고 있으며, MrBeast가 YouTube의 최고 스타로 부상하는 과정에서 그의 매니지먼트를 맡아 유명해진 LA 및 댈러스 소재 매니지먼트 회사인 Night가 이러한 추세를 주도하고 있습니다. Night는 필라델피아 세븐티식서스의 프로 선수인 제일런 브라운을 첫 번째 스포츠 선수 고객으로 영입했습니다. The Hollywood Reporter에 따르면, Night(현재 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
-        },
-        {
-          "title": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
-          "link": "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/",
-          "pubDate": "2026-12-24T00:37:06.000Z",
-          "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/music-listening-getty-1920x1131-1.jpg",
-          "summary": "Back in August, YouTube announced that it would begin counting a view from the “first frame” of a video. It took only a few weeks for the consequences of that change to manifest; by September, data from Agentio showed that YouTube’s new public view counts were over-reporting engagement by 40%. Then, in November, the platform […] Visit Tubefilter for more great stories.",
-          "keywords": [
-            "Industry",
-            "Agentio",
-            "Elon Musk",
-            "IAB",
-            "view counts",
-            "X"
-          ],
-          "isForeign": true,
-          "titleKo": "크리에이터 경제는 여전히 YouTube의 '조회수' 재정의로 인한 여파에 시달리고 있습니다.",
-          "summaryKo": "지난 8월, YouTube는 동영상의 '첫 번째 프레임'부터 조회수를 집계하기 시작할 것이라고 발표했습니다. 이러한 변경의 결과가 나타나기까지는 몇 주밖에 걸리지 않았습니다. 9월에 Agentio의 데이터에 따르면 YouTube의 새로운 공개 조회수 집계가 참여도를 40%나 과다하게 보고한 것으로 나타났습니다. 그런 다음 11월에 플랫폼은 […] 더 많은 멋진 스토리를 보려면 Tubefilter를 방문하세요."
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:25.703Z",
+      "fetchedAt": "2026-12-30T20:33:15.863Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -610,7 +608,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:25.862Z",
+      "fetchedAt": "2026-12-30T20:33:16.041Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -691,7 +689,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:25.916Z",
+      "fetchedAt": "2026-12-30T20:33:16.158Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -700,97 +698,97 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "미스터마인드, AI 돌봄에 손편지 더했다…독거 어르신 대상 대면 돌봄 확대",
-          "link": "https://www.venturesquare.net/1141133/",
-          "pubDate": "2026-12-30T13:25:10.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MR-MIND-2-789x513.png",
-          "summary": "미스터마인드가 전국 AI 돌봄 로봇 이용 어르신을 대상으로 크리스마스 카드 전달 이벤트를 진행했다. 현장 돌봄 매니저들이 가정을 방문해 손편지와 간식을 전달하고 겨울철 건강과 안전 상태를 점검했다. 미스터마인드는 24시간 AI 돌봄과 대면 정서 지원을 결합해 취약계층 ... The post 미스터마인드, AI 돌봄에 손편지 더했다…독거 어르신 대상 대면 돌봄 확대 appeared first on 벤처스퀘어.",
+          "title": "개인 AI가 묻고 기업 AI가 답한다…채널코퍼레이션, ‘모모’로 개인용 AI 시장 진출",
+          "link": "https://www.venturesquare.net/1141189/",
+          "pubDate": "2026-12-30T14:48:19.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/C-2-789x444.png",
+          "summary": "채널코퍼레이션이 개인용 AI 에이전트 ‘모모’를 내년 1월 정식 출시하고 개인용 AI 시장에 진출한다. 월평균 130만 건의 상담을 자체 해결하는 기업용 AI ‘알프’와 연계해 AI 에이전트끼리 문의와 예약, 구매 후 상담 등을 처리하는 A2A 생태계를 구축한다. 카페... The post 개인 AI가 묻고 기업 AI가 답한다…채널코퍼레이션, ‘모모’로 개인용 AI 시장 진출 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AI돌봄로봇",
-            "노인복지",
-            "독거노인"
+            "A2A",
+            "AI비서",
+            "AI에이전트"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "아누아, 피부 장벽 지질 형성 돕는 ‘배리어 리부트’ 출시…더마 시장 확장",
-          "link": "https://www.venturesquare.net/1141126/",
-          "pubDate": "2026-12-30T13:21:14.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ANUA-2-783x522.jpg",
-          "summary": "더파운더즈의 글로벌 뷰티 브랜드 아누아가 피부 장벽 관리에 특화한 ‘배리어 리부트’ 3종을 출시하며 더마 스킨케어 사업을 확대한다. 피부 장벽의 3대 지질 형성을 돕는 독자 성분과 멀티 라멜라 기술을 적용했다. 글로벌 피부과 전문의들의 자문을 거쳐 모이스처라이저와 크림... The post 아누아, 피부 장벽 지질 형성 돕는 ‘배리어 리부트’ 출시…더마 시장 확장 appeared first on 벤처스퀘어.",
+          "title": "바이셀스탠다드, 60만 개 자산 데이터에 AI 접목…CES 2027서 자산 토큰화 기술 공개",
+          "link": "https://www.venturesquare.net/1141176/",
+          "pubDate": "2026-12-30T14:46:29.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/CES-2027-2-789x444.jpg",
+          "summary": "바이셀스탠다드가 CES 2027에서 60만 개의 자산 데이터와 AI 기술을 결합한 ‘피스 글로벌’ 프로토타입을 공개한다. 자산 정보 검증부터 참고용 가치 추정, 토큰 구조 설계까지 지원하는 서비스다. 국내에서는 토큰증권 발행을 준비하고 해외에서는 자산 발굴과 토큰화 협... The post 바이셀스탠다드, 60만 개 자산 데이터에 AI 접목…CES 2027서 자산 토큰화 기술 공개 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "K뷰티",
-            "ML3프리커서",
-            "더마스킨케어"
+            "CES2027",
+            "PIECE",
+            "RWA"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "크립토랩, 기업용 양자내성암호 전환 서비스 출시…암호 진단부터 교체·검증까지",
-          "link": "https://www.venturesquare.net/1141114/",
-          "pubDate": "2026-12-30T13:12:51.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/PQC-789x444.png",
-          "summary": "크립토랩이 기업의 양자컴퓨팅 시대 보안 대응을 지원하는 ‘PQC 전환 서비스’를 출시했다. 외부 웹사이트와 서버 무료진단부터 5개 영역의 정밀진단, 암호체계 전환과 재진단까지 단계별로 지원한다. 한국형 양자내성암호 알고리즘 4종 중 2종을 공동 개발한 연구진과 보안 전... The post 크립토랩, 기업용 양자내성암호 전환 서비스 출시…암호 진단부터 교체·검증까지 appeared first on 벤처스퀘어.",
+          "title": "간판·책 속 글꼴, 사진 한 장으로 찾는다…산돌, AI 폰트 검색 앱 출시",
+          "link": "https://www.venturesquare.net/1141177/",
+          "pubDate": "2026-12-30T14:44:00.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image002-29-764x522.jpg",
+          "summary": "산돌이 자체 AI 기술을 적용한 ‘산돌구름’ 모바일 앱을 iOS와 안드로이드에 동시 출시했다. 2300여 종의 폰트 데이터를 학습한 AI가 이미지 속 글자를 분석해 유사한 폰트 10종을 추천하고 원본 이미지와 함께 저장할 수 있도록 지원한다. 산돌은 향후 레퍼런스 공유... The post 간판·책 속 글꼴, 사진 한 장으로 찾는다…산돌, AI 폰트 검색 앱 출시 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "KpqC",
-            "PQC",
-            "데이터보안"
+            "AI폰트검색",
+            "글꼴",
+            "디자인레퍼런스"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "래블업, 119억 매개변수 디퓨전 언어 모델 ‘미르’ 공개…코드 완성 속도 3.4배 향상",
-          "link": "https://www.venturesquare.net/1141111/",
-          "pubDate": "2026-12-30T13:05:12.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MIR-2.jpg",
-          "summary": "래블업이 국내 기업 최초로 프롬 스크래치 방식의 디퓨전 언어 모델 ‘미르’를 공개했다. 약 119억 개의 매개변수를 갖춘 미르는 여러 토큰을 동시에 생성하고 검증하는 기술을 적용했다. 자체 성능 평가에서 동일 모델의 순차 생성 방식 대비 코드 완성 속도는 3.4배, 대... The post 래블업, 119억 매개변수 디퓨전 언어 모델 ‘미르’ 공개…코드 완성 속도 3.4배 향상 appeared first on 벤처스퀘어.",
+          "title": "초음파로 시술 후에도 조절하는 봉합사…튜너블바이오시스템즈, 프리시드 투자 유치",
+          "link": "https://www.venturesquare.net/1141169/",
+          "pubDate": "2026-12-30T14:40:14.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/T-6-789x184.jpg",
+          "summary": "미국 칼텍 스핀오프 의료기기 스타트업 튜너블바이오시스템즈가 카카오벤처스 주도로 프리시드 투자를 유치했다. 초음파 반응형 형상기억 고분자를 활용해 시술 이후에도 길이와 장력을 조절할 수 있는 스마트 봉합사를 개발하고 있다. 안면 리프팅용 흡수성 봉합사의 미국 FDA 인허... The post 초음파로 시술 후에도 조절하는 봉합사…튜너블바이오시스템즈, 프리시드 투자 유치 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "Ai인프라",
-            "AI추론",
-            "dLLM"
+            "김건호",
+            "딥테크",
+            "메디컬에스테틱"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다",
-          "link": "https://www.venturesquare.net/1141104/",
-          "pubDate": "2026-12-30T13:02:03.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/EL-789x512.jpg",
-          "summary": "엘리스그룹이 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터를 구축했다. GPU H200 32장과 국산 NPU 144장을 활용해 AI 모델 학습부터 제조 현장의 실시간 추론까지 지원한다. 내년 2월부터 시중 클라우드 구독 비용 대비 50% 이상 ... The post 엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다 appeared first on 벤처스퀘어.",
+          "title": "백신 연구 기술을 화장품에…백스다임, 피부과학 브랜드 ‘더마다임’ 론칭",
+          "link": "https://www.venturesquare.net/1141161/",
+          "pubDate": "2026-12-30T14:37:31.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/VAX-348x522.jpg",
+          "summary": "바이오소재 개발 기업 백스다임이 백신 연구 과정에서 축적한 단백질 공학 기술을 활용해 피부과학 브랜드 ‘더마다임’을 론칭했다. 섬유아세포 성장인자와 페리틴을 결합한 융합단백질 원료 ‘VX-FGF’를 자체 개발하고 첫 제품으로 탄력 세럼을 출시했다. 특허 플랫폼을 활용한... The post 백신 연구 기술을 화장품에…백스다임, 피부과학 브랜드 ‘더마다임’ 론칭 appeared first on 벤처스퀘어.",
           "keywords": [
             "뉴스 모음",
             "뉴스&트렌드",
             "뉴스콘텐츠",
-            "AI데이터센터",
-            "Ai인프라",
-            "AI클라우드"
+            "DERMADIGM",
+            "FGF",
+            "K뷰티"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:29.830Z",
+      "fetchedAt": "2026-12-30T20:33:18.453Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -799,90 +797,90 @@
       "subcategory": "국내 스타트업",
       "items": [
         {
-          "title": "국가가 키운 중국 휴머노이드, 상용화 문턱서 기업 재편 예고",
-          "link": "https://platum.kr/archives/302474?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b5%25ad%25ea%25b0%2580%25ea%25b0%2580-%25ed%2582%25a4%25ec%259a%25b4-%25ec%25a4%2591%25ea%25b5%25ad-%25ed%259c%25b4%25eb%25a8%25b8%25eb%2585%25b8%25ec%259d%25b4%25eb%2593%259c-%25ec%2583%2581%25ec%259a%25a9%25ed%2599%2594-%25eb%25ac%25b8%25ed%2584%25b1%25ec%2584%259c-%25ea%25b8%25b0%25ec%2597%2585-%25ec%259e%25ac",
-          "pubDate": "2026-12-29T09:32:09.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-418-5-1024x681.jpg",
-          "summary": "올해 상반기 출하량이 1년 전의 5배를 넘긴 중국 휴머노이드 로봇 업계에서 앞으로 2~3년 안에 첫 번째 기업 재편이 이뤄질 것이라는 전망이 나왔다. 로봇 값과 임대료는 빠르게 떨어지는데 현장에서 굴리는 비용은 사람을 쓰는 것보다 많이 들어, 판매가 늘어도 이익이 남지 않는 기업이 많다는 것이 전망의 근거다. 중국정보통신연구원(CAICT)은 10월 발간한 ‘체화지능 발전 보고서(2026년)’에서 지금의 업계를 기대가 실제 ... 더 읽기",
+          "title": "4조4000억 중소기업 R&D, 돈 버는 과제는 11%…정부, 사업화 중심으로 개편",
+          "link": "https://platum.kr/archives/302601?utm_source=rss&utm_medium=rss&utm_campaign=4%25ec%25a1%25b04000%25ec%2596%25b5-%25ec%25a4%2591%25ec%2586%258c%25ea%25b8%25b0%25ec%2597%2585-rd-%25eb%258f%2588-%25eb%25b2%2584%25eb%258a%2594-%25ea%25b3%25bc%25ec%25a0%259c%25eb%258a%2594-11%25ec%25a0%2595%25eb%25b6%2580-%25ec%2582%25ac%25ec%2597%2585%25ed%2599%2594-%25ec%25a4%2591%25ec%258b%25ac",
+          "pubDate": "2026-12-30T09:42:06.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-429-1024x576.png",
+          "summary": "정부가 한 해 4조4000억원을 중소기업 연구개발(R&D)에 지원하지만, 매출이나 기술이전으로 이어져 기술료가 발생한 과제는 11%에 그치는 것으로 나타났다. 정부는 얼마를 지원했는지보다 사업화 성과를 확인하는 방식으로 제도를 바꿔 이 비중을 2030년까지 30%로 높이기로 했다. 중소벤처기업부는 30일 과학기술관계장관회의에서 관계부처 합동으로 ‘중소기업 기술혁신 지원제도(KOSBIR) 개편방안’을 발표했다. KOSBIR는 최근 3년간 평균 R&D 예산이 300억원 이상인 정부 부처와 공공기관이 예산의 일정 ... 더 읽기",
           "keywords": [
-            "글로벌",
-            "China",
-            "로봇",
-            "중국",
-            "휴머노이드"
+            "경제",
+            "R&D",
+            "연구개발",
+            "중소기업 기술혁신 지원제도",
+            "중소벤처기업부"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "맞춤 단독여행 플랫폼 요모, 누적 거래액 40억원 넘어",
-          "link": "https://platum.kr/archives/302471?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%259e%25ec%25b6%25a4-%25eb%258b%25a8%25eb%258f%2585%25ec%2597%25ac%25ed%2596%2589-%25ed%2594%258c%25eb%259e%25ab%25ed%258f%25bc-%25ec%259a%2594%25eb%25aa%25a8-%25eb%2588%2584%25ec%25a0%2581-%25ea%25b1%25b0%25eb%259e%2598%25ec%2595%25a1-40%25ec%2596%25b5%25ec%259b%2590-%25eb%2584%2598%25ec%2596%25b4",
-          "pubDate": "2026-12-29T09:05:03.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/YOMO-1024x682.jpg",
-          "summary": "가족이나 친구 등 일행끼리만 떠나는 맞춤여행을 중개하는 플랫폼 요모(YOMO)의 누적 거래액이 예약 기준으로 40억원을 넘었다. 2024년 4월 서비스를 시작한 지 2년 8개월 만이다. 누적 거래액은 2024년 말 6억2000만원에서 지난해 말 20억3000만원으로 늘었고, 올해 12월 28일에는 40억3000만원을 기록했다. 올해 예약 거래액만 약 20억원으로 지난해보다 40%가량 증가했다. 특히 7월 이후 거래액이 지난해 하반기의 2.1배로 늘어 하반기에 증가 ... 더 읽기",
+          "title": "흩어진 태양광 묶는 브이피피랩, 20억원 추가 투자 확보",
+          "link": "https://platum.kr/archives/302598?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%259d%25a9%25ec%2596%25b4%25ec%25a7%2584-%25ed%2583%259c%25ec%2596%2591%25ea%25b4%2591-%25eb%25ac%25b6%25eb%258a%2594-%25eb%25b8%258c%25ec%259d%25b4%25ed%2594%25bc%25ed%2594%25bc%25eb%259e%25a9-20%25ec%2596%25b5%25ec%259b%2590-%25ec%25b6%2594%25ea%25b0%2580-%25ed%2588%25ac%25ec%259e%2590-%25ed%2599%2595%25eb%25b3%25b4",
+          "pubDate": "2026-12-30T08:16:43.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/vpp-1024x399.jpg",
+          "summary": "여러 곳에 흩어진 재생에너지 발전소를 묶어 하나의 발전소처럼 운영하는 브이피피랩이 스마일게이트인베스트먼트에서 20억원을 투자받았다. 총 100억원 규모로 추진하는 시리즈B 투자의 일부로, 나머지는 다른 투자자들과 협의하고 있다. 목표한 금액을 모두 채우면 누적 투자금은 약 200억원이 된다. 2021년 제주에서 설립된 브이피피랩은 가상발전소 플랫폼 ‘플로우-V(flow-V)’를 운영한다. 가상발전소는 규모가 작은 태양광과 풍력 발전소 여러 곳의 전력을 모아 전력시장에 판매하는 방식이다. ... 더 읽기",
+          "keywords": [
+            "투자",
+            "브이피피랩",
+            "스마일게이트인베스트먼트",
+            "펀딩"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "수술 뒤 초음파로 당기는 의료용 실, 튜너블바이오시스템즈 투자 유치",
+          "link": "https://platum.kr/archives/302589?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2588%2598%25ec%2588%25a0-%25eb%2592%25a4-%25ec%25b4%2588%25ec%259d%258c%25ed%258c%258c%25eb%25a1%259c-%25eb%258b%25b9%25ea%25b8%25b0%25eb%258a%2594-%25ec%259d%2598%25eb%25a3%258c%25ec%259a%25a9-%25ec%258b%25a4-%25ed%258a%259c%25eb%2584%2588%25eb%25b8%2594%25eb%25b0%2594%25ec%259d%25b4%25ec%2598%25a4%25ec%258b%259c",
+          "pubDate": "2026-12-30T06:01:11.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-429-4-1024x239.jpg",
+          "summary": "몸속에 넣은 의료용 실의 길이와 당기는 힘을 수술이 끝난 뒤에도 조절하는 기술을 개발하는 튜너블바이오시스템즈(Tunable Biosystems)가 프리시드 투자를 유치했다. 카카오벤처스가 투자를 주도하고 500글로벌, 마크앤컴퍼니, 테일벤처스, 헤리티지그룹, 게이츠 인베스트먼트 펀드가 함께 참여했다. 투자 금액은 공개하지 않았다. 수술이나 시술에 쓰는 봉합사는 상처를 꿰매거나 조직을 고정하는 실이다. 한 번 몸속에 넣으면 당기는 힘을 바꾸기 어려워, 실로 피부를 당겨 올리는 ... 더 읽기",
+          "keywords": [
+            "투자",
+            "500글로벌",
+            "게이츠 인베스트먼트 펀드",
+            "마크앤컴퍼니",
+            "카카오벤처스",
+            "테일벤처스"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "AI 투자 ‘핀트’ 이용자 140만 명, 고객 자산 3년 새 4배로",
+          "link": "https://platum.kr/archives/302580?utm_source=rss&utm_medium=rss&utm_campaign=ai-%25ed%2588%25ac%25ec%259e%2590-%25ed%2595%2580%25ed%258a%25b8-%25ec%259d%25b4%25ec%259a%25a9%25ec%259e%2590-140%25eb%25a7%258c-%25eb%25aa%2585-%25ea%25b3%25a0%25ea%25b0%259d-%25ec%259e%2590%25ec%2582%25b0-3%25eb%2585%2584-%25ec%2583%2588-4%25eb%25b0%25b0%25eb%25a1%259c",
+          "pubDate": "2026-12-30T05:37:34.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/fint.jpg",
+          "summary": "알고리즘이 투자자의 성향에 맞춰 자산을 대신 굴리는 로보어드바이저 서비스 ‘핀트’의 누적 이용자가 약 140만 명으로 집계됐다. 운영사 디셈버앤컴퍼니는 올해 12월 기준 고객이 맡긴 자산이 2023년 말의 네 배를 넘어섰다고 30일 밝혔다. 2019년 4월 출시된 핀트는 고객에게 투자 판단을 위임받아 운용하는 투자일임 서비스다. 11월 말 기준 국내 로보어드바이저 투자일임 시장에서 계약 건수의 71%를 차지했다. 코스콤이 운영하는 ... 더 읽기",
           "keywords": [
             "스타트업",
-            "맞춤여행",
-            "성과",
-            "요모",
-            "요모랩스"
+            "디셈버앤컴퍼니",
+            "로보어드바이저",
+            "핀트"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "에누마 코리아, 학습패드 ‘토도원’ 매출 3배로 늘어…학교용 서비스는 올해 신규 도입 1천 곳 넘겨",
-          "link": "https://platum.kr/archives/302456?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%2590%25eb%2588%2584%25eb%25a7%2588-%25ec%25bd%2594%25eb%25a6%25ac%25ec%2595%2584-%25ed%2595%2599%25ec%258a%25b5%25ed%258c%25a8%25eb%2593%259c-%25ed%2586%25a0%25eb%258f%2584%25ec%259b%2590-%25eb%25a7%25a4%25ec%25b6%259c-3%25eb%25b0%25b0%25eb%25a1%259c-%25eb%258a%2598%25ec%2596%25b4",
-          "pubDate": "2026-12-29T06:57:58.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/fdfgdfgdf-575x1024.jpg",
-          "summary": "에듀테크 기업 에누마 코리아의 가정용 학습패드 ‘토도원’ 매출이 올해 전년 같은 기간의 3배 이상으로 늘었다. 학교와 교육청에 공급하는 ‘토도 클래스룸’은 올해 새로 도입한 기관이 1천 곳을 넘었고, 개발도상국 등에 보급하는 디지털 기초학습 솔루션 ‘에누마스쿨’은 올해 학습자가 10만 명을 넘어섰다. 에누마 코리아가 12월 27일 기준으로 집계한 올해 사업 현황에 따르면 가장 크게 성장한 영역은 국내 가정용 ... 더 읽기",
+          "title": "팀스파르타, 일본 기업 AI 교육 수주 1년 새 8.6배로",
+          "link": "https://platum.kr/archives/302565?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%258c%2580%25ec%258a%25a4%25ed%258c%258c%25eb%25a5%25b4%25ed%2583%2580-%25ec%259d%25bc%25eb%25b3%25b8-%25ea%25b8%25b0%25ec%2597%2585-ai-%25ea%25b5%2590%25ec%259c%25a1-%25ec%2588%2598%25ec%25a3%25bc-1%25eb%2585%2584-%25ec%2583%2588-8-6%25eb%25b0%25b0%25eb%25a1%259c",
+          "pubDate": "2026-12-30T04:36:34.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image001-819x1024.jpg",
+          "summary": "AI를 업무에 도입하고도 일하는 방식까지는 바꾸지 못한 일본 기업들이 직원 교육에 나서면서, 국내 스타트업 팀스파르타의 일본 사업이 빠르게 커지고 있다. AI 교육 기업 팀스파르타는 올해 3분기 일본 기업에서 수주한 AI 교육 금액이 지난해 같은 기간의 약 8.6배로 늘었다고 30일 밝혔다. 같은 기간 고객사는 2.2배로, 누적 교육생은 약 15배로 증가했다. 일본 총무성이 지난 7월 발표한 ‘2026년판 ... 더 읽기",
           "keywords": [
             "스타트업",
-            "에누마",
-            "토도 클래스룸",
-            "토도원"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "올마이투어 올해 거래액 1000억원 돌파, 65%는 해외 채널에서 발생",
-          "link": "https://platum.kr/archives/302444?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%25ac%25eb%25a7%2588%25ec%259d%25b4%25ed%2588%25ac%25ec%2596%25b4-%25ec%2598%25ac%25ed%2595%25b4-%25ea%25b1%25b0%25eb%259e%2598%25ec%2595%25a1-1000%25ec%2596%25b5%25ec%259b%2590-%25eb%258f%258c%25ed%258c%258c-65%25eb%258a%2594-%25ed%2595%25b4%25ec%2599%25b8-%25ec%25b1%2584%25eb%2584%2590%25ec%2597%2590",
-          "pubDate": "2026-12-29T06:15:15.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-417-1024x683.png",
-          "summary": "숙박 B2B 유통 기업 올마이투어의 올해 1~11월 누적 거래액이 구매일 기준 약 1104억원으로 집계됐다. 지난해 같은 기간보다 72% 늘어난 규모로, 회사가 연간 목표로 잡은 1000억원을 12월 실적을 더하기 전에 넘어섰다. 거래액 증가는 B2B 부문이 이끌었다. 올마이투어는 호텔 객실을 확보해 여행사와 온라인 여행 플랫폼(OTA)에 도매로 공급하는 ‘베드뱅크’ 사업을 하고 있으며, 1~11월 B2B 부문 누적 거래액은 구매일 ... 더 읽기",
-          "keywords": [
-            "스타트업",
-            "성과",
-            "숙박 B2B",
-            "실적",
-            "올마이투어"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "직장인 AI 역량, 이해는 높고 협업·자동화는 낮아",
-          "link": "https://platum.kr/archives/302441?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a7%2581%25ec%259e%25a5%25ec%259d%25b8-ai-%25ec%2597%25ad%25eb%259f%2589-%25ec%259d%25b4%25ed%2595%25b4%25eb%258a%2594-%25eb%2586%2592%25ea%25b3%25a0-%25ed%2598%2591%25ec%2597%2585%25c2%25b7%25ec%259e%2590%25eb%258f%2599%25ed%2599%2594%25eb%258a%2594-%25eb%2582%25ae%25ec%2595%2584",
-          "pubDate": "2026-12-29T06:06:35.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-417-859x1024.jpg",
-          "summary": "직장인들은 인공지능(AI)의 개념을 비교적 잘 이해하고 여러 도구도 쓰고 있지만, 업무를 자동화하거나 팀 단위로 함께 활용하는 데는 어려움을 느끼는 것으로 나타났다. 크라우드웍스의 자회사로 기업 대상 AI 교육을 하는 크라우드아카데미가 직장인 300명의 AI 역량을 8개 항목으로 나눠 진단한 결과, ‘AI 개념 이해’가 5점 만점에 3.38점으로 가장 높았다. 반면 팀에서 AI를 활용하고 협업하는 역량은 2.28점으로 가장 낮았으며, ... 더 읽기",
-          "keywords": [
-            "트렌드",
-            "AI",
-            "크라우드아카데미",
-            "크라우드웍스"
+            "교육",
+            "일본",
+            "팀스파르타"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:30.103Z",
+      "fetchedAt": "2026-12-30T20:33:18.680Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -890,6 +888,20 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+          "pubDate": "2026-12-30T15:00:00.000Z",
+          "image": null,
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "keywords": [
+            "Startups",
+            "Startup Battlefield 200"
+          ],
+          "isForeign": true,
+          "titleKo": "Disrupt Startup Battlefield의 핀테크, 프롭테크, 스마트 시티 분야 상위 21개 스타트업",
+          "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 콘테스트에는 수천 명의 지원자가 몰립니다. 다음은 핀테크, 프롭테크, 스마트 시티 부문에서 Startup Battlefield 200에 선정된 21개 스타트업의 전체 목록과 각 스타트업의 특별한 점에 대한 설명입니다."
+        },
         {
           "title": "We dug, we pestered, we published: our favorite scoops of 2026",
           "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -956,23 +968,9 @@
           "isForeign": true,
           "titleKo": "2027년에는 AI 사용 비용이 저렴해지고 구축 비용이 높아질 것입니다.",
           "summaryKo": "AI 투자자 및 창업자들은 2027년에 인텔리전스 비용이 저렴해지고, 인프라가 통합되며, 프론티어 랩의 가격 결정력이 압박을 받을 것으로 예측합니다. 이는 AI 기업들의 경쟁 방식과 투자자들이 다음 투자처를 어디에 두는지에 변화를 가져올 것입니다."
-        },
-        {
-          "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-          "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-          "pubDate": "2026-12-29T15:00:00.000Z",
-          "image": null,
-          "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-          "keywords": [
-            "Startups",
-            "Startup Battlefield 200"
-          ],
-          "isForeign": true,
-          "titleKo": "Disrupt Startup Battlefield의 31개 주요 기업, 인적 자원 및 채용 스타트업",
-          "summaryKo": "TechCrunch의 연례 피치 콘테스트에서 우승자로 선정되는 스타트업은 단 한 곳이지만, Startup Battlefield 200의 나머지 경쟁자들도 주목할 만합니다. 다음은 31개의 주요 기업 및 HR 선정 기업과 이들 기업을 특별하게 만드는 요소에 대한 설명입니다."
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:32.483Z",
+      "fetchedAt": "2026-12-30T20:33:20.858Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1071,7 +1069,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:34.901Z",
+      "fetchedAt": "2026-12-30T20:33:22.545Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1114,23 +1112,6 @@
           "summaryKo": null
         },
         {
-          "title": "중기부, '2027년 지역상권육성 사업' 모집공고 - 글로벌뉴스통신GNA",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlYkltdkNseGJfa19BTXdyMDNPYXp2dFZ6aEEtNWJQQy0yVG5SeWdHdHBLekZJWnE4b0FyMzlZUi1XaUFRUmpQWVFTbFAyVUlKaWt5LXZYYkhaUm1yVHBzV1VZZU1WN0toS0ViWWF6d3g4VVRF?oc=5",
-          "pubDate": "2026-12-30T06:48:02.000Z",
-          "image": null,
-          "summary": "중기부, '2027년 지역상권육성 사업' 모집공고 글로벌뉴스통신GNA",
-          "keywords": [
-            "중기부",
-            "2027년",
-            "지역상권육성",
-            "사업",
-            "모집공고"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
           "title": "'청년도전성장 지원사업' 지방정부 모집…최대 350만원 지원 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQU2pER2xvNzlPcENmSUtUbVUtUjJlM2RzSmh4R1NyNmQ4S2NhWF9POXBsWTZFcjMxakFtanNGczBuV1hDVjZkZ2xBZjFYemlaVTUwcy14QTZ1R1nSAWBBVV95cUxOYUZjaDhUbC1aYl9Mdlk4c2NXQkpiWXNxaXU5X1V4dTJ3eGdyamI2VkxkcEZoSVVrYzBiOXlWdWVnNmJ1blZuelRLTmlvSUtULWY5TldTMlVDLXlxQVJTWVg?oc=5",
           "pubDate": "2026-12-29T03:00:07.000Z",
@@ -1148,94 +1129,111 @@
           "summaryKo": null
         },
         {
-          "title": "창업 지원 사업 통합 공고, 무엇을 보고 고르면 되나 - 스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVFE4d3pnWjVHbnhUQ1JqZWg1STduNnRDdTlEam1kNzgweWdjOUlRaEJ1Qm9WWkRGM21qdkFDWlBkanpQenFrOHp0bHEtQ0lQUEVScHByQXhrd0oyNUtDQkNqZzJlQUFmMFlYU0dLdk5xUQ?oc=5",
-          "pubDate": "2026-12-30T00:42:52.000Z",
+          "title": "중기부, '2027년 지역상권육성 사업' 모집공고 - 글로벌뉴스통신GNA",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlYkltdkNseGJfa19BTXdyMDNPYXp2dFZ6aEEtNWJQQy0yVG5SeWdHdHBLekZJWnE4b0FyMzlZUi1XaUFRUmpQWVFTbFAyVUlKaWt5LXZYYkhaUm1yVHBzV1VZZU1WN0toS0ViWWF6d3g4VVRF?oc=5",
+          "pubDate": "2026-12-30T06:48:02.000Z",
           "image": null,
-          "summary": "창업 지원 사업 통합 공고, 무엇을 보고 고르면 되나 스페셜타임스",
+          "summary": "중기부, '2027년 지역상권육성 사업' 모집공고 글로벌뉴스통신GNA",
           "keywords": [
-            "창업",
-            "지원",
+            "중기부",
+            "2027년",
+            "지역상권육성",
             "사업",
-            "통합",
-            "공고"
+            "모집공고"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 - 씨원뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xSk41MVZsS3dsWldJd1RwYk9XTHo0WHNtZmo3SW00TmpZc3FHSzRDOUNKTjZtMWJ5RUxSeHIwRUluS2Q0dEFadG5KdTVmeUZTallGSGgzRFc2QlFwS2lBYWI4OG90OUk?oc=5",
+          "pubDate": "2026-12-28T08:22:00.000Z",
+          "image": null,
+          "summary": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 씨원뉴스",
+          "keywords": [
+            "창업지원",
+            "521개",
+            "사업",
+            "공고",
+            "창업자"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-30T13:42:35.351Z",
+      "fetchedAt": "2026-12-30T20:33:23.032Z",
       "error": null
     }
   },
   "trendingDomestic": [
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 5,
-      "rank": 1,
-      "change": "same"
-    },
-    {
-      "key": "중국",
-      "label": "중국",
-      "count": 2,
-      "rank": 2,
-      "change": "up"
-    },
-    {
       "key": "경제",
       "label": "경제",
-      "count": 5,
-      "rank": 3,
+      "count": 6,
+      "rank": 1,
       "change": "up"
+    },
+    {
+      "key": "딥테크",
+      "label": "딥테크",
+      "count": 2,
+      "rank": 2,
+      "change": "new"
+    },
+    {
+      "key": "토큰",
+      "label": "토큰",
+      "count": 2,
+      "rank": 3,
+      "change": "new"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
       "rank": 4,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
       "rank": 5,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
       "rank": 6,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
       "rank": 7,
-      "change": "up"
+      "change": "same"
     },
     {
-      "key": "스타트업",
-      "label": "스타트업",
-      "count": 3,
+      "key": "ai",
+      "label": "AI",
+      "count": 4,
       "rank": 8,
-      "change": "new"
+      "change": "down"
     },
     {
       "key": "2027년",
       "label": "2027년",
       "count": 2,
       "rank": 9,
-      "change": "new"
+      "change": "same"
     },
     {
-      "key": "ai인프라",
-      "label": "Ai인프라",
+      "key": "기술사업화",
+      "label": "기술사업화",
       "count": 2,
       "rank": 10,
       "change": "new"
@@ -1299,28 +1297,28 @@
       "labelKo": "작성자"
     },
     {
-      "key": "enforcement actions",
-      "label": "Enforcement Actions",
+      "key": "platforms",
+      "label": "Platforms",
       "count": 2,
       "rank": 8,
-      "change": "same",
-      "labelKo": "시정 조치"
-    },
-    {
-      "key": "industry",
-      "label": "Industry",
-      "count": 2,
-      "rank": 9,
-      "change": "same",
-      "labelKo": "업계"
+      "change": "new",
+      "labelKo": "플랫폼"
     },
     {
       "key": "safety and alignment",
       "label": "Safety and Alignment",
       "count": 2,
-      "rank": 10,
-      "change": "same",
+      "rank": 9,
+      "change": "up",
       "labelKo": "안전 및 정렬"
+    },
+    {
+      "key": "startup battlefield 200",
+      "label": "Startup Battlefield 200",
+      "count": 2,
+      "rank": 10,
+      "change": "new",
+      "labelKo": "스타트업 배틀필드 200"
     }
   ]
 }
