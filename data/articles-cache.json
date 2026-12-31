@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T11:56:35.373Z",
+  "collectedAt": "2026-12-31T19:37:42.117Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -107,7 +107,7 @@
         }
       ],
       "fetchedAt": "2026-12-31T11:56:27.809Z",
-      "error": null
+      "error": "fetch failed"
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
       "name": "미 연준 보도자료 RSS",
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전 직원에게 집행 조치 발령"
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:27.892Z",
+      "fetchedAt": "2026-12-31T19:37:28.147Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:29.290Z",
+      "fetchedAt": "2026-12-31T19:37:29.522Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:29.424Z",
+      "fetchedAt": "2026-12-31T19:37:29.694Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "Claude Desktop의 Sift 비콘에 내 대화 제목이 평문으로 담겼다",
-          "link": "https://news.hada.io/topic?id=40071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-31T11:31:31.000Z",
+          "title": "아이콘 속 1px 이미지로 작동하는 카드 스키머를 발견함",
+          "link": "https://news.hada.io/topic?id=40090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-31T18:42:34.000Z",
           "image": null,
-          "summary": "한 macOS 사용자의 Claude Desktop에서 사기 탐지 업체 Sift Science로 개인 대화 제목이 평문으로 전송된 기록이 발견됨 건강 관련 질문이 드러나는 대화 제목과 Claude 계정 UUID, 대화 URL, 기기와 브라우저 지문 약 75개 항목이 같은 요청에 담겼으며, 메시지 본문은 없었음 Sift 스크립트는 CNAME을 통해 외부 CDN을 가리키는 Anthropic 하위 도메인 s-cdn.anthropic.com에서 로드됨 Anthropic은 공개된 하위 처리업체 목록에 Sift의 역할을 사기 및 악용 탐지로 명시하고 있음 제보자는 Chromium 캐시 원본 파일 2개와 체크섬, 다른 …",
+          "summary": "웹사이트 아이콘 안에 카드 정보를 훔치는 스키머가 숨어 있던 사례가 보고됨 보이지 않는 1px 이미지의 onload 속성을 이용해 ‘폰트’를 JavaScript로 실행함 실제 Stripe 결제 폼을 숨기고 가짜 결제 폼을 대신 표시함 고객이 입력한 카드 정보를 모두 훔친 뒤 Stripe를 통해 결제까지 완료함 고객은 주문한 상품을 정상적으로 받기 때문에 카드 정보가 유출된 사실을 알아차리기 어려움 아이콘에 숨은 스키머의 작동 방식 우리가 아이콘 안에서 발견한 카드 스키머는 눈에 보이지 않는 1px 이미지를 이용함 이미지가 로드되면 onload …",
           "keywords": [
-            "Claude",
-            "Desktop의",
-            "Sift",
-            "비콘에",
-            "대화"
+            "아이콘",
+            "1px",
+            "이미지로",
+            "작동하는",
+            "카드"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: cargo-msrv-floor - 컴파일 없이 Rust 프로젝트의 MSRV 하한과 그 원인 찾기",
-          "link": "https://news.hada.io/topic?id=40069&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-31T10:47:19.000Z",
+          "title": "주요 AI 코딩 도구는 통계 수집을 꺼도 고정 식별자를 보낸다",
+          "link": "https://news.hada.io/topic?id=40089&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-31T18:39:34.000Z",
           "image": null,
-          "summary": "cargo-msrv-floor는 Rust 프로젝트의 MSRV 하한을 정적 분석으로 찾는 도구입니다. 설치 cargo install cargo-msrv-floor 실행 cargo msrv-floor 예시 결과 $ cargo msrv-floor floor: >= 1.80 (table: Rust 1.101.0) 1.80 std::sync::LazyLock src/lib.rs:1 (+2) 1.65 let-else src/lib.rs:6 1.56 edition 2021 Cargo.toml 실제 사례로는, MSRV로 1.57이 적혀 있는 axum-core 0.4.5가 실제로는 1.65 이상이 필요하다는 것을 찾아냈습니다. (다만 0.5.0부터는 고쳐졌습니다.) 최신 Rust로만 개발하면 rust-version에 적은 값이 틀려도 알 …",
+          "summary": "Codex CLI와 Claude Code는 사용 통계 수집을 꺼도 프롬프트 요청에 고정 식별자를 포함해 여러 요청을 같은 설치 환경이나 프로필과 연결할 수 있음 Codex CLI는 Git 저장소에서 실행하면 작업 디렉터리의 절대 경로와 원격 저장소 URL, 최신 커밋 해시까지 요청에 포함함 텔레메트리를 끈 Google Antigravity IDE에서는 민감 정보를 지웠다고 표시한 이벤트에도 기기 ID가 남았지만, Gemini CLI의 API 키 테스트에서는 설치 ID가 사라짐 Cursor의 두 버전은 Claude Code와 Codex의 사용 기록을 읽어 세션 ID와 프롬프트 길이 등을 수집 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "cargo",
-            "msrv",
-            "floor"
+            "주요",
+            "AI",
+            "코딩",
+            "도구는",
+            "통계"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "WhatsApp의 메타데이터 수집이 종단간 암호화의 취지를 훼손한다",
-          "link": "https://news.hada.io/topic?id=40068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-31T10:32:29.000Z",
+          "title": "미국이 예측시장에서 전쟁과 테러에 대한 베팅을 금지하는 첫 법률을 제정",
+          "link": "https://news.hada.io/topic?id=40088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-31T18:36:34.000Z",
           "image": null,
-          "summary": "Mac용 WhatsApp은 대화방별로 198개 항목을 기록할 수 있어 메시지 내용을 읽지 않고도 두 사람의 관계 변화를 파악할 수 있음 상대방의 프로필을 몇 번 열어봤는지, 두 사람 중 누가 채팅 개인정보 보호 강화 기능을 켰는지도 기록 가능 분석 보고서 7종에 같은 월별 대화방 ID를 쓸 수 있어 전화를 거절한 횟수와 상대방 차단 여부를 연결할 수 있음 종단간 암호화 자체가 깨진 흔적은 없으며, WhatsApp이 서버에서 이들 보고서를 실제로 결합하는지는 확인되지 않음 기자가 받은 제보 50건 중 한 건만 두 시간 통화로 이어졌다면, 대화 …",
+          "summary": "미국이 DEATH BETS Act를 제정해 상품선물거래위원회(CFTC)에 등록된 예측시장이 전쟁이나 테러를 언급하는 계약을 제공하지 못하도록 함 암살이나 미군 작전을 언급하는 계약뿐 아니라 개인의 사망 여부가 주된 정산 기준이 될 것으로 합리적으로 예상되는 계약도 금지 대상 미국의 쿠바 공격 직전 Polymarket에서 신규 계정 60여 개가 미국이 쿠바를 공격하는 쪽에 베팅했으며, 당시 시장이 반영한 공격 확률은 약 13%였음 CFTC 관할 밖에 있는 Polymarket의 해외 사업부는 비슷한 계약을 계속 제공할 수 있어 새 법으로도 이런 베팅을 …",
           "keywords": [
-            "WhatsApp의",
-            "메타데이터",
-            "수집이",
-            "종단간",
-            "암호화의"
+            "미국이",
+            "예측시장에서",
+            "전쟁과",
+            "테러에",
+            "베팅을"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Computer, please - SSH 키 하나로 쓰는 개인용 리눅스 컴퓨터",
-          "link": "https://news.hada.io/topic?id=40067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-31T09:31:33.000Z",
+          "title": "캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지",
+          "link": "https://news.hada.io/topic?id=40087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-31T17:42:28.000Z",
           "image": null,
-          "summary": "Computer, please는 SSH 키만 있으면 별도 가입 없이 ssh ssh.computerplease.dev 한 줄로 접속할 수 있는 리눅스 컴퓨터 사용자명 대신 SSH 키 지문으로 컴퓨터를 구분해 같은 키로 다시 접속하면 이전 파일이 그대로 남음 Cloudflare Durable Object 안에서 WebAssembly로 컴파일한 리눅스를 실행하고 SQLite에 디스크를 저장함 Alpine Linux와 Bash를 제공하며 가상 머신에서 인터넷에 접속할 수 있음 API 키 없이 코딩 에이전트를 쓸 수 있으며, 컴퓨터 한 대당 시간당 30회, 하루 150회까지 프롬프트를 보낼 수 있음 SSH 키가 곧 계 …",
+          "summary": "2027년 1월 1일부터 캘리포니아주에서 호스팅 플랫폼은 이미지, 동영상, 오디오 생성 AI가 결과물에 숨은 워터마크를 넣지 않는다는 사실을 알면 해당 도구를 배포할 수 없음 소스 코드나 모델 가중치를 내려받을 수 있는 GitHub와 Hugging Face 같은 플랫폼이 대상이며, 무료 모델과 오픈소스 모델도 포함됨 기존 월간 사용자 100만 명 초과 기준이 사라져 캘리포니아 주민에게 모델을 공개하는 개인 개발자도 기술적으로 가능한 범위에서 워터마크를 넣어야 함 워터마크에는 모델 제공자 이름과 생성 일시, 고유 식별자를 넣어야 하며 …",
           "keywords": [
-            "Computer",
-            "please",
-            "SSH",
-            "하나로",
-            "쓰는"
+            "캘리포니아",
+            "숨은",
+            "워터마크를",
+            "넣지",
+            "않는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱",
-          "link": "https://news.hada.io/topic?id=40066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-31T08:26:24.000Z",
+          "title": "프롬프트 두 번으로 성능 분석부터 최적화 PR까지",
+          "link": "https://news.hada.io/topic?id=40086&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-31T17:39:28.000Z",
           "image": null,
-          "summary": "안녕하세요, Agent Dog 개발자입니다. AI 코딩 도구를 여러 개 쓰면 남은 한도, 초기화 시각, 사용 비용을 도구마다 따로 확인해야 합니다. Agent Dog는 이 정보를 한 화면에 모아 보여주는 앱입니다. 동작 방식 코딩 도구가 내 컴퓨터에 남긴 기록을 읽어 토큰 사용량을 집계합니다. API 키나 프록시 설정은 필요 없습니다. 한도는 Codex의 경우 바로 표시됩니다. 다른 도구는 계정을 연결하면, 내 컴퓨터에 있는 해당 도구의 로그인으로 제공사에 직접 조회합니다. 주요 기능 한도 및 초기화 시각: Claude Code, Codex, Cursor, GitHub …",
+          "summary": "성능 엔지니어링의 중심이 수학과 분석 도구를 거쳐 AI 프롬프트와 에이전트로 옮겨가고 있음 첫 프롬프트로 지난 1시간의 CPU 프로파일에서 최적화 후보 10개를 찾아 예상 속도 향상 폭과 단점을 비교하고, 동료가 작업 중이거나 최근 고친 문제는 제외함 “2, 3, 7번을 평소대로 고쳐 줘”라고 하면 에이전트가 코드를 수정하고 테스트를 거쳐 결과가 좋으면 PR까지 작성함 OpenAI의 Performance Factory는 24시간 성능 저하를 찾아 수정안을 제안하지만, 아직 변경 사항은 사람이 승인해야 함 그럴듯한 답만으로는 AI의 분석이 정확하 …",
           "keywords": [
-            "Show",
-            "GN:",
-            "Agent",
-            "Dog",
-            "Claude"
+            "프롬프트",
+            "번으로",
+            "성능",
+            "분석부터",
+            "최적화"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:30.244Z",
+      "fetchedAt": "2026-12-31T19:37:30.693Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -529,7 +529,7 @@
           "summaryKo": "크리에이터가 장편 동영상을 YouTube에 업로드하면 해당 동영상은 영구적으로 보관됩니다. 신규 시청자나 기존 시청자는 동영상이 처음 게시된 날로부터 며칠, 몇 달, 몇 년, 심지어 몇십 년이 지난 후에도 시청 시간을 늘릴 수 있습니다. 그리고 크리에이터가 파트너 프로그램에 가입되어 있다면, 이 모든 조회수는 상당한 수준의 불로소득으로 전환됩니다. 하지만 크리에이터가 […] 동안 스트리밍할 때 Tubefilter를 방문하여 더 많은 멋진 스토리를 확인하세요."
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:30.353Z",
+      "fetchedAt": "2026-12-31T19:37:30.791Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -603,7 +603,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:30.444Z",
+      "fetchedAt": "2026-12-31T19:37:30.952Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -684,7 +684,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:30.497Z",
+      "fetchedAt": "2026-12-31T19:37:31.007Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -783,7 +783,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:33.184Z",
+      "fetchedAt": "2026-12-31T19:37:36.237Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -870,7 +870,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:33.493Z",
+      "fetchedAt": "2026-12-31T19:37:36.498Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -878,6 +878,20 @@
       "category": "창업·스타트업",
       "subcategory": "글로벌 스타트업",
       "items": [
+        {
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "pubDate": "2026-12-31T16:00:00.000Z",
+          "image": null,
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "keywords": [
+            "Startups",
+            "TC"
+          ],
+          "isForeign": true,
+          "titleKo": "2026년에 약 190개의 새로운 유니콘 기업이 탄생했습니다. 그 기업들을 소개해드립니다.",
+          "summaryKo": "2026년, AI는 투자자들의 열광을 불러일으켰고, 매달 더 많은 스타트업이 유니콘 기업 지위를 달성했습니다. 올해 유니콘 기업으로 등극한 스타트업의 전체 목록은 다음과 같습니다."
+        },
         {
           "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
           "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
@@ -940,27 +954,9 @@
           "isForeign": true,
           "titleKo": "Disrupt Startup Battlefield의 18개 주요 물류 및 산업 스타트업",
           "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 대회에는 수천 명의 지원자가 몰립니다. 다음은 물류 및 산업 분야의 Startup Battlefield 200에 선정된 18개 스타트업의 전체 목록과 이들 스타트업의 특별한 점에 대한 설명입니다."
-        },
-        {
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "pubDate": "2026-12-29T15:45:00.000Z",
-          "image": null,
-          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-          "keywords": [
-            "AI",
-            "Enterprise",
-            "Startups",
-            "AI compute",
-            "ai investment",
-            "data centers"
-          ],
-          "isForeign": true,
-          "titleKo": "2027년에는 AI 사용 비용이 저렴해지고 구축 비용이 높아질 것입니다.",
-          "summaryKo": "AI 투자자 및 창업자들은 2027년에 인텔리전스 비용이 저렴해지고, 인프라가 통합되며, 프론티어 랩의 가격 결정력이 압박을 받을 것으로 예측합니다. 이는 AI 기업들의 경쟁 방식과 투자자들이 다음 투자처를 어디에 두는지에 변화를 가져올 것입니다."
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:33.535Z",
+      "fetchedAt": "2026-12-31T19:37:38.660Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1059,7 +1055,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:34.853Z",
+      "fetchedAt": "2026-12-31T19:37:41.590Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1068,17 +1064,17 @@
       "subcategory": "지원사업",
       "items": [
         {
-          "title": "[정부지원사업] 산업통상부, 2027년 산업기술혁신사업 통합 시행계획 공고… 신청기간 추후 공지 - CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5aDQ2SEdGdDlBQV9nS3AtTmw5c0NDSXNRbkJpSnhLOFphTmZ3cGVLYzJCME0tQ28zMF8xMVdqSTZHOUcxM0FFYXUybU1ZOXJYbVk1enlmenlHM21Uckh5aW9RVzZnaDhRX3g5VFF6T3U5TU1IMXc?oc=5",
-          "pubDate": "2026-12-31T00:35:15.000Z",
+          "title": "[지원사업 공고] 12월 31일 새 정부 지원사업 공고 27건… 기술 9건·수출 6건 - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84clg1eXlJSTFyUDlUdnZaQ0E0ZEFfQmU5VS1VTWhwbXVQOTlodW9qcFk3OEVRMW9QN1FJVlVld3hRWU9VMVBMRnVYTGVieS14eG4wc0x1N0NQcHUzdU9rZnZR?oc=5",
+          "pubDate": "2026-12-31T11:32:28.000Z",
           "image": null,
-          "summary": "[정부지원사업] 산업통상부, 2027년 산업기술혁신사업 통합 시행계획 공고… 신청기간 추후 공지 CEO Economy",
+          "summary": "[지원사업 공고] 12월 31일 새 정부 지원사업 공고 27건… 기술 9건·수출 6건 CEO Economy",
           "keywords": [
-            "정부지원사업",
-            "산업통상부",
-            "2027년",
-            "산업기술혁신사업",
-            "통합"
+            "지원사업",
+            "공고",
+            "12월",
+            "31일",
+            "정부"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1102,23 +1098,6 @@
           "summaryKo": null
         },
         {
-          "title": "중기부, 2027년 지역상권 육성 사업 공고…5개 유형 지원 - 서남투데이",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSFJZSFZpX0tUWXl6QllteFFReFpJcGk3bXNKblQxUEhfNWlhR0hZZFhxNUF6QjRRMjVQOFQ5aUV5X1JsNENTR2Y2X1lYZjhaRVpHYnB5Q1VsZw?oc=5",
-          "pubDate": "2026-12-31T08:29:55.000Z",
-          "image": null,
-          "summary": "중기부, 2027년 지역상권 육성 사업 공고…5개 유형 지원 서남투데이",
-          "keywords": [
-            "중기부",
-            "2027년",
-            "지역상권",
-            "육성",
-            "사업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
           "title": "'청년도전성장 지원사업' 지방정부 모집…최대 350만원 지원 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQU2pER2xvNzlPcENmSUtUbVUtUjJlM2RzSmh4R1NyNmQ4S2NhWF9POXBsWTZFcjMxakFtanNGczBuV1hDVjZkZ2xBZjFYemlaVTUwcy14QTZ1R1nSAWBBVV95cUxOYUZjaDhUbC1aYl9Mdlk4c2NXQkpiWXNxaXU5X1V4dTJ3eGdyamI2VkxkcEZoSVVrYzBiOXlWdWVnNmJ1blZuelRLTmlvSUtULWY5TldTMlVDLXlxQVJTWVg?oc=5",
           "pubDate": "2026-12-29T03:00:07.000Z",
@@ -1130,6 +1109,23 @@
             "지방정부",
             "모집",
             "최대"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "중기부, 2027년 지역상권 육성 사업 공고…5개 유형 지원 - 서남투데이",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSFJZSFZpX0tUWXl6QllteFFReFpJcGk3bXNKblQxUEhfNWlhR0hZZFhxNUF6QjRRMjVQOFQ5aUV5X1JsNENTR2Y2X1lYZjhaRVpHYnB5Q1VsZw?oc=5",
+          "pubDate": "2026-12-31T08:29:55.000Z",
+          "image": null,
+          "summary": "중기부, 2027년 지역상권 육성 사업 공고…5개 유형 지원 서남투데이",
+          "keywords": [
+            "중기부",
+            "2027년",
+            "지역상권",
+            "육성",
+            "사업"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1153,7 +1149,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2026-12-31T11:56:35.366Z",
+      "fetchedAt": "2026-12-31T19:37:42.108Z",
       "error": null
     }
   },
@@ -1166,64 +1162,64 @@
       "change": "same"
     },
     {
+      "key": "ai",
+      "label": "AI",
+      "count": 4,
+      "rank": 2,
+      "change": "up"
+    },
+    {
       "key": "k뷰티",
       "label": "K뷰티",
       "count": 2,
-      "rank": 2,
-      "change": "new"
+      "rank": 3,
+      "change": "down"
     },
     {
       "key": "뉴스 모음",
       "label": "뉴스 모음",
       "count": 5,
-      "rank": 3,
-      "change": "same"
+      "rank": 4,
+      "change": "down"
     },
     {
       "key": "뉴스&트렌드",
       "label": "뉴스&트렌드",
       "count": 5,
-      "rank": 4,
-      "change": "same"
+      "rank": 5,
+      "change": "down"
     },
     {
       "key": "뉴스콘텐츠",
       "label": "뉴스콘텐츠",
       "count": 5,
-      "rank": 5,
-      "change": "same"
+      "rank": 6,
+      "change": "down"
     },
     {
       "key": "스타트업 가이드",
       "label": "스타트업 가이드",
       "count": 5,
-      "rank": 6,
-      "change": "same"
-    },
-    {
-      "key": "2027년",
-      "label": "2027년",
-      "count": 4,
       "rank": 7,
-      "change": "up"
-    },
-    {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 8,
-      "change": "up"
-    },
-    {
-      "key": "스타트업",
-      "label": "스타트업",
-      "count": 3,
-      "rank": 9,
       "change": "down"
     },
     {
       "key": "지원사업",
       "label": "지원사업",
+      "count": 4,
+      "rank": 8,
+      "change": "up"
+    },
+    {
+      "key": "2027년",
+      "label": "2027년",
+      "count": 3,
+      "rank": 9,
+      "change": "down"
+    },
+    {
+      "key": "스타트업",
+      "label": "스타트업",
       "count": 3,
       "rank": 10,
       "change": "down"
@@ -1263,20 +1259,20 @@
       "labelKo": "다음을 따르세요"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
-      "rank": 5,
-      "change": "same",
-      "labelKo": "AI"
-    },
-    {
       "key": "banking and consumer regulatory policy",
       "label": "Banking and Consumer Regulatory Policy",
       "count": 3,
-      "rank": 6,
-      "change": "same",
+      "rank": 5,
+      "change": "up",
       "labelKo": "은행 및 소비자 규제 정책"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
+      "rank": 6,
+      "change": "down",
+      "labelKo": "AI"
     },
     {
       "key": "charts",
