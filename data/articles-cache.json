@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T17:56:30.817Z",
+  "collectedAt": "2027-01-01T23:21:04.364Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -40,6 +40,19 @@
       "category": "경제·산업",
       "subcategory": "경제뉴스",
       "items": [
+        {
+          "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
+          "link": "https://www.mk.co.kr/news/economy/12247921",
+          "pubDate": "2027-01-01T22:59:42.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20261231.a78fe751a6424f4eaf57689c99d68150_R.jpg",
+          "summary": "예상 못한 노후 ‘숨겨진 비용’ 월급 등 근로소득 끊기는데 시간 늘며 여가비 등도 늘어 의료비·경조사비 또한 한몫 지출·소득 공백기 등 따져야은퇴를 앞둔 부부 상당수는 노후 적정 ..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들",
           "link": "https://www.mk.co.kr/news/business/12247889",
@@ -91,22 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[표] 외국환율고시표",
-          "link": "https://www.mk.co.kr/news/economy/12247809",
-          "pubDate": "2027-01-01T08:15:28.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202701/02/20270102_01110110000009_L00.jpg",
-          "summary": "",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:22.882Z",
+      "fetchedAt": "2027-01-01T23:20:56.834Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전 직원에게 집행 조치 발령"
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:22.945Z",
+      "fetchedAt": "2027-01-01T23:20:56.883Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -274,7 +274,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:23.962Z",
+      "fetchedAt": "2027-01-01T23:20:58.058Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:24.137Z",
+      "fetchedAt": "2027-01-01T23:20:58.189Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "노트북에 장기 SSH 개인 키를 두지 않는 법",
-          "link": "https://news.hada.io/topic?id=40151&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T17:39:48.000Z",
+          "title": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+          "link": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-01T21:40:54.000Z",
           "image": null,
-          "summary": "Pocket Signer는 아이폰을 개인용 SSH 인증기관(CA)으로 쓰는 오픈소스 SSH 에이전트와 iOS 앱 노트북이 메모리에 만든 임시 키 쌍의 공개 키에 대해 Face ID로 인증서 발급을 한 번 승인하면 기본 12시간 동안 아이폰과 통신하거나 추가로 승인할 필요 없이 SSH로 접속할 수 있음 노트북이 침해됐을 가능성에 대비해 아이폰이 서명할 원본 데이터를 직접 해석하고, 노트북이 보낸 설명과 구분해 표시함 지원 기기에서는 양자내성 서명인 ML-DSA-87과 기존 방식인 P-384에 쓰는 개인 키를 모두 아이폰의 Secure Enclave 안에서 생성하고 …",
+          "summary": "소비자용 Grok 5에 비공개 코드나 AI 연구 자료를 입력하기 전에 SpaceXSI 이용약관을 확인하라는 경고가 나옴 X 게시글에 따르면 SpaceXSI는 사용자가 입력한 내용을 사용료 없이 영구적으로 쓸 수 있는 권리를 얻음 약관에는 입력 내용을 “어떤 목적으로든” 사용할 수 있다고 명시돼 있다는 지적 Grok 5 출시 홍보에서는 개발자가 자체 AI나 초지능(SI)을 개발하는 데 활용할 수 있다는 점을 강조함 반면 입력 내용에 대한 사용권 조건은 출시 홍보에서 부각하지 않았다는 비판 개발자 대상 홍보와 입력 내용의 사용권 일론 머스크는 …",
           "keywords": [
-            "노트북에",
-            "장기",
-            "SSH",
-            "개인",
-            "키를"
+            "소비자용",
+            "Grok",
+            "약관이",
+            "입력",
+            "내용의"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)",
-          "link": "https://news.hada.io/topic?id=40150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T17:36:49.000Z",
+          "title": "Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료",
+          "link": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-01T21:37:54.000Z",
           "image": null,
-          "summary": "종교라는 말조차 꺼리는 실리콘밸리에서도 AI의 미래를 두고 전지전능한 신과 영원한 형벌, 죽은 자의 부활을 이야기함 구글 출신 엔지니어는 AI를 신으로 숭배하는 교회를 세우고, 가장 똑똑한 인간보다 10억 배 똑똑한 존재를 신 말고 뭐라 부르겠느냐고 되물음 합리성을 토론하는 LessWrong에서는 미래의 초지능이 자신의 탄생을 돕지 않은 사람을 영원히 벌한다는 사고실험이 토론 금지 대상이 됨 한 모르몬교 트랜스휴머니스트는 기술적 특이점과 기독교에서 말하는 죽은 자의 부활을 같은 사건으로 봄 신을 믿지 않는 사람도 죽음과 …",
+          "summary": "Travis CI를 한동안 사용해 왔는데 어제 서비스 종료 안내를 받음 Travis CI는 경쟁 환경이 크게 달라지면서 온라인 CI/CD 플랫폼 운영을 종료하기로 결정함 2027년 6월 30일까지는 정상적으로 서비스를 제공하며 이후에는 이용할 수 없음 …",
           "keywords": [
-            "실리콘밸리의",
+            "Tell",
+            "HN:",
+            "Travis",
+            "CI",
+            "온라인"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터",
+          "link": "https://news.hada.io/topic?id=40158&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-01T21:34:54.000Z",
+          "image": null,
+          "summary": "OoOpsie는 실제 기계어 프로그램을 명령어 단위로 시뮬레이션해 CPU가 코드에 적힌 순서와 다르게 명령어를 실행하는 과정을 브라우저에서 보여줌 Compare with로 서로 다른 CPU를 나란히 놓고 같은 코드에서 명령어 처리 방식과 실행 사이클 수가 어떻게 달라지는지 비교 가능 가상의 비순차 실행 CPU 65OoO2에서는 6502의 레지스터뿐 아니라 제로 페이지의 일부 바이트까지 리네이밍하는 과정을 볼 수 있음 마이크로옵 캐시를 끄고 모든 데이터를 L1 캐시에 둔 조건에서 Skylake 모델로 짧은 코드 블록 5,000개를 실행했을 때 약 90%가 …",
+          "keywords": [
+            "OoOpsie",
+            "CPU의",
+            "비순차",
+            "실행을",
+            "보여주는"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "AI 시대에 Show HN에서 느끼는 답답함",
+          "link": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-01T20:36:57.000Z",
+          "image": null,
+          "summary": "AI 시대에 Show HN에서 느끼는 답답함",
+          "keywords": [
             "AI",
-            "집착은",
-            "종교를",
-            "빼닮았다"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Show GN: TapirUpscale - AI 이미지 및 동영상 업스케일링 도구",
-          "link": "https://news.hada.io/topic?id=40149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T17:23:18.000Z",
-          "image": null,
-          "summary": "안녕하세요. 베트남에서 개발하고 있는 개발자입니다. 지난 두 달 가까이 AI 기반 이미지 및 동영상 업스케일링 도구인 TapirUpscale을 개발하고 있습니다. 현재 지원하는 기능은 다음과 같습니다. 이미지 및 동영상 2배, 4배 업스케일링 일반 영상, 애니메이션, 이미지에 적합한 다양한 AI 모델 동영상 전체를 처리하기 전에 모델별 결과 미리보기 및 비교 회원가입 없이 무료 사용 가능, 워터마크 없음 개발하면서 가장 어려웠던 부분 중 하나는 처리 속도와 결과물의 품질 사이에서 균형을 맞추는 것이었습니다. 특히 애니메이션이나 …",
-          "keywords": [
+            "시대에",
             "Show",
-            "GN:",
-            "TapirUpscale",
-            "AI",
-            "이미지"
+            "HN에서",
+            "느끼는"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Show GN: 레노버 노트북 키보드라이트 자동 끄기",
-          "link": "https://news.hada.io/topic?id=40148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T17:13:43.000Z",
+          "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
+          "link": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-01T20:33:57.000Z",
           "image": null,
-          "summary": "Lenovo Thinkpad 16을 쓰고 있습니다. PC 부팅시 자동으로 키 백라이트가 켜지는데 이걸 off할 방법이 근본적으로 없어서 매번 fn + 스페이스바를 하루에 한 번씩 누르고 시작했습니다. 컴퓨터 부팅 이후 Windows 로그인 이전에, 켜졌던 백라이트를 자동으로 끄는 간단한 프로그램을 만들었습니다. 다른 Lenovo 노트북들도 같은 문제를 갖고 있는 것으로 알고 있습니다. 다른 노트북에서도 작동할 것으로 기대되나, Thinkpad 16 외 실물 기기로는 아직 테스트해보지 않았습니다. 레노버 쓰시는 분들 혹 테스트해보시고 잘 되거나, 안되는 경우 기종을 댓글로 남겨주시면 감사하겠습니다. …",
+          "summary": "11개월 전에도 같은 질문을 올렸음",
           "keywords": [
-            "Show",
-            "GN:",
-            "레노버",
-            "노트북",
-            "키보드라이트"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "지독하고도 지독한 지루함 너머에 더없는 기쁨이 있다",
-          "link": "https://news.hada.io/topic?id=40147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T15:50:10.000Z",
-          "image": null,
-          "summary": "아무 할 일이 없어 지루할 때와 달리 단조로운 일에 온 신경을 쏟아야 할 때는 자기 감정을 들여다볼 틈조차 없음 외부 자극이 사라지면 평소 피하던 고통이 밀려오지만, 그 감정을 충분히 겪고 나면 가만히 있는 것 자체가 즐거워질 수 있음 제약 공장에서 밤새 지침서 535쪽을 읽던 중에는 한 절을 마칠 때마다 회색 벽을 2분간 바라보는 것이 보상이 됐음 수액 봉지를 거듭 검사하는 일도 그 수액으로 생명을 이어 가는 환자를 떠올리면 의미가 달라질 수 있음 끝내 일에서 의미를 찾지 못하더라도 무엇에 주의를 기울일지 스스로 선택 …",
-          "keywords": [
-            "지독하고도",
-            "지독한",
-            "지루함",
-            "너머에",
-            "더없는"
+            "Ask",
+            "HN:",
+            "AI가",
+            "개발자를",
+            "대체하면"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:24.982Z",
+      "fetchedAt": "2027-01-01T23:20:58.622Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -529,7 +529,7 @@
           "summaryKo": "크리에이터가 장편 동영상을 YouTube에 업로드하면 해당 동영상은 영구적으로 보관됩니다. 신규 시청자나 기존 시청자는 동영상이 처음 게시된 날로부터 며칠, 몇 달, 몇 년, 심지어 몇십 년이 지난 후에도 시청 시간을 늘릴 수 있습니다. 그리고 크리에이터가 파트너 프로그램에 가입되어 있다면, 이 모든 조회수는 상당한 수준의 불로소득으로 전환됩니다. 하지만 크리에이터가 […] 동안 스트리밍할 때 Tubefilter를 방문하여 더 많은 멋진 스토리를 확인하세요."
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:25.115Z",
+      "fetchedAt": "2027-01-01T23:20:58.705Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -603,7 +603,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:25.287Z",
+      "fetchedAt": "2027-01-01T23:20:58.831Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -684,7 +684,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:25.341Z",
+      "fetchedAt": "2027-01-01T23:20:58.862Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -692,6 +692,24 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "[VS 기획] 지분투자형 R&D부터 규제실증까지…2027년 달라지는 스타트업 지원정책",
+          "link": "https://www.venturesquare.net/1141402/",
+          "pubDate": "2027-01-01T23:00:03.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/01_딥테크_지분투자형_RD-789x444.png",
+          "summary": "2027년 정미년, 딥테크 육성, 비수도권 창업생태계 활성화, 규제 대응 부담 완화에 초점을 맞춘 스타트업 지원정책이 추진된다. 민간투자 연계형 지분투자 R&D가 신설되고 비수도권 창업도시는 4곳에서 10곳으로 확대될 예정이다. 공동 규제실증, AI 개인정보 활... The post [VS 기획] 지분투자형 R&D부터 규제실증까지…2027년 달라지는 스타트업 지원정책 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "Special Post",
+            "스타트업 가이드",
+            "스타트업 트렌드",
+            "IPO",
+            "공공연구기관",
+            "규제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "다불러, 기업 전산에서 화물차·퀵서비스 배차하는 API 출시…전국 기사 20만 명 연결",
           "link": "https://www.venturesquare.net/1141377/",
@@ -763,27 +781,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "콘콘, 캐릭터 IP 사업 확장에 올해 매출 80% 성장 전망…일본·대만 진출 성과",
-          "link": "https://www.venturesquare.net/1141291/",
-          "pubDate": "2026-12-31T04:04:22.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/image-64-789x493.jpeg",
-          "summary": "콘콘이 굿즈 제작 플랫폼과 캐릭터 IP 매니지먼트 사업의 동반 성장에 힘입어 올해 매출이 전년 대비 약 80% 증가할 것으로 전망했다. 올리브영과 GS25 등으로 유통망을 확대하고 일본과 대만에서 캐릭터 팝업을 운영하며 해외 시장에 진출했다. 내년에는 생산성과 데이터 ... The post 콘콘, 캐릭터 IP 사업 확장에 올해 매출 80% 성장 전망…일본·대만 진출 성과 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "뉴스 모음",
-            "뉴스&트렌드",
-            "뉴스콘텐츠",
-            "IP비즈니스",
-            "굿즈제작",
-            "글로벌진출"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:28.377Z",
+      "fetchedAt": "2027-01-01T23:21:01.327Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -873,7 +873,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:28.644Z",
+      "fetchedAt": "2027-01-01T23:21:01.558Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -959,7 +959,7 @@
           "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 대회에는 수천 명의 지원자가 몰립니다. 다음은 물류 및 산업 분야의 Startup Battlefield 200에 선정된 18개 스타트업의 전체 목록과 이들 스타트업의 특별한 점에 대한 설명입니다."
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:28.752Z",
+      "fetchedAt": "2027-01-01T23:21:01.750Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -967,6 +967,24 @@
       "category": "창업·스타트업",
       "subcategory": "창업 노하우",
       "items": [
+        {
+          "title": "[VS 기획] 지분투자형 R&D부터 규제실증까지…2027년 달라지는 스타트업 지원정책",
+          "link": "https://www.venturesquare.net/1141402/",
+          "pubDate": "2027-01-01T23:00:03.000Z",
+          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/01_딥테크_지분투자형_RD-789x444.png",
+          "summary": "2027년 정미년, 딥테크 육성, 비수도권 창업생태계 활성화, 규제 대응 부담 완화에 초점을 맞춘 스타트업 지원정책이 추진된다. 민간투자 연계형 지분투자 R&D가 신설되고 비수도권 창업도시는 4곳에서 10곳으로 확대될 예정이다. 공동 규제실증, AI 개인정보 활... The post [VS 기획] 지분투자형 R&D부터 규제실증까지…2027년 달라지는 스타트업 지원정책 appeared first on 벤처스퀘어.",
+          "keywords": [
+            "Special Post",
+            "스타트업 가이드",
+            "스타트업 트렌드",
+            "IPO",
+            "공공연구기관",
+            "규제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "[김지현의 Scale-Up Note] 이겨놓고 싸워라…손자병법이 2027년에 건네는 한 줄",
           "link": "https://www.venturesquare.net/1141358/",
@@ -1038,27 +1056,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "연어 대신 김에서 PDRN 추출…해양바이오 스타트업 더마레, 프리A 투자 유치",
-          "link": "https://www.venturesquare.net/1141335/",
-          "pubDate": "2026-12-31T05:32:34.000Z",
-          "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/GVC-dermare_press_release_20261231-783x522.png",
-          "summary": "해조류에서 비동물성 PDRN을 개발하는 해양바이오 스타트업 더마레가 그랜드벤처스와 시리즈벤처스, 기술보증기금으로부터 프리A 투자를 유치했다. 김을 활용한 원료 개발과 독자적인 분자량 제어·정제 기술을 통해 공급 안정성과 품질 경쟁력을 확보했다. 이번 투자를 기반으로 생... The post 연어 대신 김에서 PDRN 추출…해양바이오 스타트업 더마레, 프리A 투자 유치 appeared first on 벤처스퀘어.",
-          "keywords": [
-            "스타트업 가이드",
-            "K뷰티",
-            "PDRN",
-            "그랜드벤처스",
-            "기술보증기금",
-            "더마레"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:30.341Z",
+      "fetchedAt": "2027-01-01T23:21:03.924Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1101,40 +1101,6 @@
           "summaryKo": null
         },
         {
-          "title": "미래 환경기업 육성 지원 사업 참여 기업 모집 - 전파신문",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iZ3FDY2hTZGgxb0JhdDRlbHNZdjByUzI2a0oyYUFLaWhqeUVqVjB6cWxRU2ZKWEt4ZDlBRGFrc21Qc29aZDZCVWxKTk1WbDdCSUpkYWJPbmdRSnB2ZjdYOUZETEtzbWlHcXc?oc=5",
-          "pubDate": "2026-12-31T23:56:00.000Z",
-          "image": null,
-          "summary": "미래 환경기업 육성 지원 사업 참여 기업 모집 전파신문",
-          "keywords": [
-            "미래",
-            "환경기업",
-            "육성",
-            "지원",
-            "사업"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "보건산업진흥원, 해외 의학회 연계 의료기기 교육훈련 8개 과제 공모 - 메디포뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dXJkQmNLSG1qMVVPVzBsdXBhU0hqWHZFSjk2MTNudkFheFhGMjY1R2FDcmNDY0w5ME5CVkJuTHA3NXJnZFBFalVfWmRWb2tTbTFSd2JYRFltNUpIM01Bb3loSm8?oc=5",
-          "pubDate": "2027-01-01T10:50:54.000Z",
-          "image": null,
-          "summary": "보건산업진흥원, 해외 의학회 연계 의료기기 교육훈련 8개 과제 공모 메디포뉴스",
-          "keywords": [
-            "보건산업진흥원",
-            "해외",
-            "의학회",
-            "연계",
-            "의료기기"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
           "title": "중기부, \"2027년 소상공인 지원사업·융자 통합 공고\" 정책자금 공급 확대 - 글로벌뉴스통신GNA",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XS1d6cEtURnhoWFhCZUtXblFfa1hGckVOZjFmM1QyeHk0SHYwa2dUUnlmbWdSUGtIYnBFSEhHZDVrVWxNbVlaTzJPYjNjeWZfRHMwUkMtZ3VULTNsbm5DNmNNRXc5bkprN1hDN3RTaG53Z3Z1?oc=5",
           "pubDate": "2026-12-28T07:27:27.000Z",
@@ -1150,9 +1116,43 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
+        },
+        {
+          "title": "중기부, '레전드 50+' 기업에 8개 지원사업 통합 공고…전용 126억원 - 동행일보",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFWXVOTkJiUTBpTFRUN2VhN3JRSVRubmM0eTB2RHpMMWZoUW9FWmNsTzdlcERLdHZ2UEpOS0FVUnUxaVJwOWJYcTdpQkVoemJsa3pkMGdOMi1HcXhtUEg0bkxVZjM3NUhD?oc=5",
+          "pubDate": "2026-12-30T07:21:00.000Z",
+          "image": null,
+          "summary": "중기부, '레전드 50+' 기업에 8개 지원사업 통합 공고…전용 126억원 동행일보",
+          "keywords": [
+            "중기부",
+            "레전드",
+            "50+",
+            "기업에",
+            "8개"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 - 씨원뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xSk41MVZsS3dsWldJd1RwYk9XTHo0WHNtZmo3SW00TmpZc3FHSzRDOUNKTjZtMWJ5RUxSeHIwRUluS2Q0dEFadG5KdTVmeUZTallGSGgzRFc2QlFwS2lBYWI4OG90OUk?oc=5",
+          "pubDate": "2026-12-28T08:22:00.000Z",
+          "image": null,
+          "summary": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 씨원뉴스",
+          "keywords": [
+            "창업지원",
+            "521개",
+            "사업",
+            "공고",
+            "창업자"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T17:56:30.807Z",
+      "fetchedAt": "2027-01-01T23:21:04.356Z",
       "error": null
     }
   },
@@ -1165,65 +1165,65 @@
       "change": "same"
     },
     {
-      "key": "ai",
-      "label": "AI",
-      "count": 3,
+      "key": "스타트업 가이드",
+      "label": "스타트업 가이드",
+      "count": 6,
       "rank": 2,
+      "change": "up"
+    },
+    {
+      "key": "special post",
+      "label": "Special Post",
+      "count": 5,
+      "rank": 3,
       "change": "up"
     },
     {
       "key": "2027년",
       "label": "2027년",
       "count": 2,
-      "rank": 3,
-      "change": "down"
-    },
-    {
-      "key": "k뷰티",
-      "label": "K뷰티",
-      "count": 2,
       "rank": 4,
       "change": "down"
     },
     {
-      "key": "뉴스 모음",
-      "label": "뉴스 모음",
-      "count": 5,
+      "key": "ai",
+      "label": "AI",
+      "count": 2,
       "rank": 5,
       "change": "down"
     },
     {
-      "key": "뉴스&트렌드",
-      "label": "뉴스&트렌드",
-      "count": 5,
+      "key": "ipo",
+      "label": "IPO",
+      "count": 2,
       "rank": 6,
-      "change": "down"
+      "change": "new"
     },
     {
-      "key": "뉴스콘텐츠",
-      "label": "뉴스콘텐츠",
-      "count": 5,
+      "key": "공공연구기관",
+      "label": "공공연구기관",
+      "count": 2,
       "rank": 7,
-      "change": "down"
+      "change": "new"
     },
     {
-      "key": "스타트업 가이드",
-      "label": "스타트업 가이드",
-      "count": 5,
+      "key": "규제",
+      "label": "규제",
+      "count": 2,
       "rank": 8,
-      "change": "down"
+      "change": "new"
     },
     {
-      "key": "special post",
-      "label": "Special Post",
-      "count": 3,
+      "key": "스타트업 트렌드",
+      "label": "스타트업 트렌드",
+      "count": 2,
       "rank": 9,
-      "change": "up"
+      "change": "new"
     },
     {
-      "key": "지원사업",
-      "label": "지원사업",
-      "count": 3,
+      "key": "창업자",
+      "label": "창업자",
+      "count": 2,
       "rank": 10,
       "change": "new"
     }
