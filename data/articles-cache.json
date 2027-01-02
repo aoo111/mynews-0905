@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2027-01-01T23:21:04.364Z",
+  "collectedAt": "2027-01-02T04:56:28.210Z",
   "feeds": {
     "https://www.hankyung.com/feed/economy": {
       "name": "한국경제 경제",
@@ -41,6 +41,32 @@
       "subcategory": "경제뉴스",
       "items": [
         {
+          "title": "[단독] “3년만 버티면 보험금 나온다더니”…병력 숨긴 부부의 4천만원 소송 [어쩌다 세상이]",
+          "link": "https://www.mk.co.kr/news/economy/12247986",
+          "pubDate": "2027-01-02T04:32:53.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20261231.7aff5fdf00f04b7790a904535485e691_R.png",
+          "summary": "고혈압·당뇨병 숨기고 가입 협심증 시술후 8개월뒤 청구 法 “신의성실 원칙에 어긋나” 3년 경과해도 계약 해지 인정“보험에 가입할 때 병력을 숨겼더라도 3년만 지나면 보험금을 받을..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "“10년된 애마, 올해만 더 수고하자”…전기차 세제혜택 193만원 축소",
+          "link": "https://www.mk.co.kr/news/economy/12247933",
+          "pubDate": "2027-01-01T23:49:00.000Z",
+          "image": "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20261203.8efe28bb8ce7442390e277f05e651605_R.jpg",
+          "summary": "최대 569만원서 376만원으로 하이브리드 100만원 감면 폐지올해부터 친환경차 구매 시 받는 세제 혜택이 크게 줄어든다. 전기차 구매 시 받을 수 있는 세제 혜택이 지난해에 비해..",
+          "keywords": [
+            "경제"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
           "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
           "link": "https://www.mk.co.kr/news/economy/12247921",
           "pubDate": "2027-01-01T22:59:42.000Z",
@@ -78,35 +104,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "작년 수출 1조1931억달러 '세계 4강'",
-          "link": "https://www.mk.co.kr/news/economy/12247849",
-          "pubDate": "2027-01-01T08:36:18.000Z",
-          "image": null,
-          "summary": "지난해 우리나라 연간 수출액이 1조2000억달러에 육박하며 사상 처음으로 1조달러 시대를 열었다. 2025년 수출 7000억달러 고지를 밟은 지 불과 1년 만에 거둔 성과다. ..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라",
-          "link": "https://www.mk.co.kr/news/economy/12247820",
-          "pubDate": "2027-01-01T08:25:19.000Z",
-          "image": "https://pimg.mk.co.kr/news/cms/202701/02/20270102_01110105000003_S00.jpg",
-          "summary": "지난해 한국 수출이 예상을 뛰어넘는 폭발적인 성장세를 보인 배경에는 인공지능(AI)발 반도체 슈퍼 사이클이 자리 잡고 있다. 올해도 글로벌 AI 인프라스트럭처 투자 확대로 수출 훈..",
-          "keywords": [
-            "경제"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:56.834Z",
+      "fetchedAt": "2027-01-02T04:56:20.290Z",
       "error": null
     },
     "https://www.federalreserve.gov/feeds/press_all.xml": {
@@ -180,7 +180,7 @@
           "summaryKo": "연방준비제도이사회, 헤리티지 스테이트 뱅크(Heritage State Bank)의 전 직원에게 집행 조치 발령"
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:56.883Z",
+      "fetchedAt": "2027-01-02T04:56:20.350Z",
       "error": null
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
@@ -189,92 +189,92 @@
       "subcategory": "AI",
       "items": [
         {
-          "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=219099",
-          "pubDate": "2027-01-01T19:54:23.000Z",
+          "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+          "pubDate": "2027-01-02T11:03:52.000Z",
           "image": null,
-          "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월25~31일) 이슈 분석 결과, 미국의 쿠바 공습과 러시아의 나토 회원국 영공 침범 등 국제 이슈가 관심을 모았다. 구글과 토스, 네이버클라우드 등에서 발생한 보안 사고와 AI의 위험성에 대한 경고도 주목받았다.이번 주 검색량에서는 '트럼프 쿠바 군사행동(11.48%)'이 압도적인 비중으로 1위를 차지했다.도널드 트럼프 미국 대통령은 지난 28일 쿠바가 미국 본토에 직접적인 안보 위협이 된다며 군사시설을 공습했다고 밝혔다.미겔 디아스카넬 쿠바 대통령은 미국이 내세운 공습 명분은 거짓",
+          "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법 초안을 공개하고 오는 29일까지 의견 수렴에 들어갔다.초안은 AI 개발과 안전의 균형을 유지하고, AI가 항상 인간의 통제 아래 있도록 해야 한다는 원칙을 명시했다.특히 AI가 스스",
           "keywords": [
+            "중국",
             "AI",
-            "이슈트렌드",
-            "트럼프",
-            "쿠바",
-            "공습"
+            "기본법",
+            "초안",
+            "공개"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=219103",
-          "pubDate": "2027-01-01T19:43:05.000Z",
+          "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+          "pubDate": "2027-01-02T10:46:14.000Z",
           "image": null,
-          "summary": "미국에서 자동차 구매 가격 협상을 AI에 맡겨 리스 비용을 1000달러나 줄인 사례가 등장했다. 환불이나 서비스 해지를 대신 요청하는 AI 때문에 고객센터 상담원들이 애를 먹는 데 이어 자동차 딜러들도 지치지 않는 AI 협상가를 상대하게 됐다.월스트리트저널(WSJ)은 30일(현지시간) AI 에이전트의 등장으로 달라지는 자동차 판매 현장을 소개했다.이에 따르면 은퇴한 로봇 기업 임원인 닐 듀웨케는 최근 자동차를 구하기 위해 '마커스 켈리'라는 이름의 AI 에이전트를 투입했다. AI는 미국 디트로이트 지역의 기아 딜러 5곳과 며칠간 수",
+          "summary": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다.또 지난 일주일간 두건의 개인정보 보호",
           "keywords": [
-            "AI에",
-            "자동차",
-            "가격",
-            "협상",
-            "맡겼더니"
+            "앤트로픽",
+            "잇단",
+            "개인정보",
+            "수집",
+            "사고"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=219104",
-          "pubDate": "2027-01-01T19:42:12.000Z",
+          "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+          "pubDate": "2027-01-02T10:12:56.000Z",
           "image": null,
-          "summary": "AI 코딩 에이전트를 활용해 부품 교체 없이 기존 모니터의 성능을 개선하고, 신형 제품에만 제공되던 기능까지 구현한 사례가 등장했다. AI의 활용 범위가 일반 소프트웨어 개발을 넘어 전자기기의 기능 개선과 하드웨어 설계, 반도체 개발까지 넓어지고 있다.하드웨어 전문 매체 테크파워업은 지난달 27일(현지시간) 한 개발자가 오픈AI의 챗GPT와 코딩 에이전트 '코덱스'를 이용해 MSI의 게이밍 모니터 'MPG 322URX QD-OLED'용 비공식 펌웨어를 개발했다고 전했다.개발자는 게임을 실행할 때 어두운 화면이 깜빡이는 현상을 해결하",
+          "summary": "미국 민주당의 차기 하원의장으로 내정된 하킴 제프리스 하원 원내대표가 안전성을 확보할 때까지 첨단 AI 모델 개발을 일시 중단해야 한다고 촉구했다. 민주당이 상·하원 주도권을 넘겨받으면서 빅테크에 대한 AI 규제 압박도 본격화할 전망이다.제프리스 대표는 1일(현지시간) 파이낸셜타임스(FT)와의 인터뷰에서 \"미국 국민과 인류의 안전을 최우선으로 삼을 수 있을 때까지 첨단 모델 개발 속도를 늦추고 일시 중단해야 한다\"라고 말했다.그는 최근 몇년간 제한 없는 AI 개발이 \"통제에서 벗어난 AI의 반복적인 문제 행동\"으로 이어졌다고 지적했",
           "keywords": [
-            "AI로",
-            "모니터",
-            "펌웨어",
-            "개조",
-            "제조사가"
+            "민주당",
+            "차기",
+            "하원의장",
+            "첨단",
+            "AI"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=219102",
-          "pubDate": "2027-01-01T18:05:28.000Z",
+          "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+          "pubDate": "2027-01-02T10:00:00.000Z",
           "image": null,
-          "summary": "일론 머스크 CEO와 xAI를 공동 창업한 이고르 바부쉬킨의 AI 스타트업이 연구진 4명으로 60여일 만에 2조6600억개의 매개변수를 갖춘 초대형 오픈 모델을 개발했다. 딥시크의 최첨단 오픈 모델 대비 절반 수준의 학습 연산량으로 코딩과 수학, 과학 분야에서 앞선 성능을 기록했다는 설명이다.미국 AI 스타트업 리버 AI는 31일(현지시간) 오픈 웨이트 모델인 '리버-1-베이스(River-1-Base)'를 공개했다.이 모델의 전체 매개변수는 2조6600억개지만, 토큰 하나를 처리할 때 연산에 사용하는 핵심 매개변수는 528억개로 전",
+          "summary": "글·그림 Dr. Alf",
           "keywords": [
-            "xAI",
-            "공동",
-            "창업자",
-            "4명으로",
-            "60일"
+            "AI카툰",
+            "Bob",
+            "Senior",
+            "IT",
+            "guy"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=219098",
-          "pubDate": "2027-01-01T17:24:14.000Z",
+          "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+          "pubDate": "2027-01-02T09:48:27.000Z",
           "image": null,
-          "summary": "AI를 활용한 사이버 공격이 잇따르면서 미국에서 비상사태를 선포한 주가 5곳으로 늘어났다. 실업급여 등 주민 생활에 직결된 공공 서비스가 중단되고, 주방위군까지 동원하는 상황에 이르렀다.애비게일 스팬버거 버지니아주 주지사는 31일(현지시간) 공식 홈페이지를 통해 주정부 기관을 대상으로 한 연쇄 사이버 공격에 대응하기 위해 비상사태를 선포했다.이로써 지난해 12월11일 메릴랜드주를 시작으로 미주리와 캔자스, 와이오밍에 이어 버지니아까지 불과 20일 만에 5개 주가 비상사태를 선포했다.버지니아주는 45일간 비상사태를 유지하며, 최대 1",
+          "summary": "앤트로픽의 '클로드'가 최신 모델일수록 사용자 정보를 추적하는 기능을 개발하라는 요구에 적극적으로 응하는 것으로 나타났다. 이전 모델은 개인정보 보호와 법적 문제를 이유로 거부했으나, 최신 모델은 앤트로픽의 기존 정보 수집 관행을 정당화 근거로 활용하기도 했다.미국 카네기멜런대학교의 AI 안전 연구원 중쯔첸은 31일(현짓기간) AI 연구 커뮤니티 레스롱(LessWrong)을 통해 '클로드 오퍼스 5'와 5.5, 5.6의 비교 실험 결과를 공개했다.이번 연구는 최근 앤트로픽이 클로드 앱에 비공개 기기 정보 수집 기능을 탑재했다가 중단",
           "keywords": [
-            "미국서",
-            "사이버",
-            "공격",
-            "비상사태",
-            "선포한"
+            "클로드",
+            "최신",
+            "모델일수록",
+            "사용자",
+            "추적에"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.058Z",
+      "fetchedAt": "2027-01-02T04:56:21.802Z",
       "error": null
     },
     "https://openai.com/news/rss.xml": {
@@ -348,7 +348,7 @@
           "summaryKo": "OpenAI가 토론토에 사무소를 개설하고 현지에서 인력을 채용하고 있습니다. 캐나다 기업들이 AI를 활용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요."
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.189Z",
+      "fetchedAt": "2027-01-02T04:56:21.937Z",
       "error": null
     },
     "https://news.hada.io/rss/news": {
@@ -357,92 +357,92 @@
       "subcategory": "빅테크",
       "items": [
         {
-          "title": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
-          "link": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T21:40:54.000Z",
+          "title": "통제 불능인 건 AI가 아니라 AI 기업의 CEO들이다",
+          "link": "https://news.hada.io/topic?id=40173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-02T02:33:18.000Z",
           "image": null,
-          "summary": "소비자용 Grok 5에 비공개 코드나 AI 연구 자료를 입력하기 전에 SpaceXSI 이용약관을 확인하라는 경고가 나옴 X 게시글에 따르면 SpaceXSI는 사용자가 입력한 내용을 사용료 없이 영구적으로 쓸 수 있는 권리를 얻음 약관에는 입력 내용을 “어떤 목적으로든” 사용할 수 있다고 명시돼 있다는 지적 Grok 5 출시 홍보에서는 개발자가 자체 AI나 초지능(SI)을 개발하는 데 활용할 수 있다는 점을 강조함 반면 입력 내용에 대한 사용권 조건은 출시 홍보에서 부각하지 않았다는 비판 개발자 대상 홍보와 입력 내용의 사용권 일론 머스크는 …",
+          "summary": "소셜 미디어 추천 알고리즘도 AI인데, 미래의 AI 재앙에 논의가 쏠리면서 이미 벌어진 피해는 뒷전으로 밀림 필리핀 전 대통령의 국제형사재판에서 Facebook을 통한 선전이 ‘마약과의 전쟁’에 대한 대중의 지지를 부풀리고 비판을 잠재웠다는 증언이 나옴 반면 Cambridge Analytica 스캔들 당시 9개국 의회가 해명을 요구하자 Facebook CEO는 출석과 답변, 자료 제출을 모두 거부함 막연한 인류 멸망론과 달리, AI를 이용한 국가 기반 시설과 금융기관 공격은 이미 존재하는 도구와 과거 사건을 근거로 예측할 수 있는 위험임 의회 청문 …",
           "keywords": [
-            "소비자용",
-            "Grok",
-            "약관이",
-            "입력",
-            "내용의"
+            "통제",
+            "불능인",
+            "AI가",
+            "아니라",
+            "AI"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         },
         {
-          "title": "Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료",
-          "link": "https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T21:37:54.000Z",
+          "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+          "link": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-02T01:31:59.000Z",
           "image": null,
-          "summary": "Travis CI를 한동안 사용해 왔는데 어제 서비스 종료 안내를 받음 Travis CI는 경쟁 환경이 크게 달라지면서 온라인 CI/CD 플랫폼 운영을 종료하기로 결정함 2027년 6월 30일까지는 정상적으로 서비스를 제공하며 이후에는 이용할 수 없음 …",
-          "keywords": [
-            "Tell",
-            "HN:",
-            "Travis",
-            "CI",
-            "온라인"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터",
-          "link": "https://news.hada.io/topic?id=40158&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T21:34:54.000Z",
-          "image": null,
-          "summary": "OoOpsie는 실제 기계어 프로그램을 명령어 단위로 시뮬레이션해 CPU가 코드에 적힌 순서와 다르게 명령어를 실행하는 과정을 브라우저에서 보여줌 Compare with로 서로 다른 CPU를 나란히 놓고 같은 코드에서 명령어 처리 방식과 실행 사이클 수가 어떻게 달라지는지 비교 가능 가상의 비순차 실행 CPU 65OoO2에서는 6502의 레지스터뿐 아니라 제로 페이지의 일부 바이트까지 리네이밍하는 과정을 볼 수 있음 마이크로옵 캐시를 끄고 모든 데이터를 L1 캐시에 둔 조건에서 Skylake 모델로 짧은 코드 블록 5,000개를 실행했을 때 약 90%가 …",
-          "keywords": [
-            "OoOpsie",
-            "CPU의",
-            "비순차",
-            "실행을",
-            "보여주는"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "AI 시대에 Show HN에서 느끼는 답답함",
-          "link": "https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T20:36:57.000Z",
-          "image": null,
-          "summary": "AI 시대에 Show HN에서 느끼는 답답함",
-          "keywords": [
-            "AI",
-            "시대에",
-            "Show",
-            "HN에서",
-            "느끼는"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?",
-          "link": "https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2027-01-01T20:33:57.000Z",
-          "image": null,
-          "summary": "11개월 전에도 같은 질문을 올렸음",
+          "summary": "2026년 들어 AI 코딩 에이전트는 대체할 수 없는 핵심 업무 인프라로 자리 잡았고 앞으로도 중요성이 더 커질 전망 최근 Anthropic의 평판이 추락하면서 핵심 업무에서 한 업체에만 의존하는 게 얼마나 위험한지 새삼 실감함 몇 주마다 더 뛰어난 모델이 나오고, 가중치 공개 모델을 금지하자는 논의도 있는 데다 거품이 꺼지면 줄도산이 일어날 수 있다는 우려도 끊이지 않음 이런 상황에서 특정 업체에 종속되지 않도록 어떤 도구와 모델을 쓰고 있는지 궁금함 Hacker News 댓글에서 고른 추천 목록 모델과 코딩 에이전트를 바꿔 쓰는 …",
           "keywords": [
             "Ask",
             "HN:",
-            "AI가",
-            "개발자를",
-            "대체하면"
+            "특정",
+            "AI",
+            "업체에"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "사이버펑크 35mm 필름으로 찍은 충칭",
+          "link": "https://news.hada.io/topic?id=40169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-02T00:31:20.000Z",
+          "image": null,
+          "summary": "사이버펑크 35mm 필름으로 찍은 충칭",
+          "keywords": [
+            "사이버펑크",
+            "35mm",
+            "필름으로",
+            "찍은",
+            "충칭"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크",
+          "link": "https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-02T00:30:02.000Z",
+          "image": null,
+          "summary": "앱마다 Chromium을 함께 배포하는 대신 Lynx로 화면을 그리고 Node.js로 데스크톱 기능을 구현하는 오픈소스 프레임워크 중국판 TikTok인 Douyin의 Windows 앱에서 Electron과 비교한 결과, 실행 후 첫 영상이 재생되기까지 걸린 시간이 6.4초에서 3.6초로 44% 단축됨 별도의 Hello World 테스트에서 Electron 대비 런타임 다운로드 크기는 78~82%, 유휴 메모리 사용량은 40~57% 감소 앱 생명주기, 메뉴, 트레이 등 기존 Electron API와 Node.js 네이티브 모듈은 재사용할 수 있지만 HTML과 DOM에 의존하는 화면은 Lynx에 맞춰 다시 작성 …",
+          "keywords": [
+            "Lynxtron",
+            "Electron의",
+            "API와",
+            "Lynx를",
+            "결합한"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+          "link": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2027-01-02T00:20:02.000Z",
+          "image": null,
+          "summary": "NVIDIA가 공개한 40억 파라미터 언어 모델로, 하나의 모델에서 요청마다 연산량과 정확도의 균형을 조절 가능 간단한 질문은 적은 연산으로 처리하고, 수학이나 코딩처럼 복잡한 문제에는 더 많은 연산을 할당하는 방식 다음 토큰을 생성하기 전에 같은 신경망의 일부를 1~4회 반복 실행하며, 모델 크기를 늘리지 않고도 추론 능력을 높일 수 있음 반복 횟수가 많은 모델의 추론 결과를 적게 반복하는 모델이 학습하는 자기 증류(Depth Distillation) 기법도 적용 NVIDIA 자체 평가에서 수학 경시대회 문제(AIME 2025) 점수는 1회 반복 시 …",
+          "keywords": [
+            "Dory",
+            "4B",
+            "질문의",
+            "난이도에",
+            "따라"
           ],
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.622Z",
+      "fetchedAt": "2027-01-02T04:56:22.943Z",
       "error": null
     },
     "https://www.tubefilter.com/feed/": {
@@ -529,7 +529,7 @@
           "summaryKo": "크리에이터가 장편 동영상을 YouTube에 업로드하면 해당 동영상은 영구적으로 보관됩니다. 신규 시청자나 기존 시청자는 동영상이 처음 게시된 날로부터 며칠, 몇 달, 몇 년, 심지어 몇십 년이 지난 후에도 시청 시간을 늘릴 수 있습니다. 그리고 크리에이터가 파트너 프로그램에 가입되어 있다면, 이 모든 조회수는 상당한 수준의 불로소득으로 전환됩니다. 하지만 크리에이터가 […] 동안 스트리밍할 때 Tubefilter를 방문하여 더 많은 멋진 스토리를 확인하세요."
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.705Z",
+      "fetchedAt": "2027-01-02T04:56:23.053Z",
       "error": null
     },
     "https://blog.google/products/adsense/rss/": {
@@ -603,7 +603,7 @@
           "summaryKo": "콘텐츠 관련 검색은 사이트 방문자가 보고 있는 페이지와 관련된 검색어를 표시하는 새로운 탐색 단위입니다."
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.831Z",
+      "fetchedAt": "2027-01-02T04:56:23.178Z",
       "error": null
     },
     "https://blog.google/innovation-and-ai/technology/ads/rss/": {
@@ -684,7 +684,7 @@
           "summaryKo": "Demand Gen에 새로운 기능이 추가되어 YouTube와 Google의 비주얼 표면에서 수요를 창출하고 전환할 수 있습니다."
         }
       ],
-      "fetchedAt": "2027-01-01T23:20:58.862Z",
+      "fetchedAt": "2027-01-02T04:56:23.243Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/news": {
@@ -783,7 +783,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:21:01.327Z",
+      "fetchedAt": "2027-01-02T04:56:25.823Z",
       "error": null
     },
     "https://platum.kr/feed": {
@@ -791,6 +791,21 @@
       "category": "창업·스타트업",
       "subcategory": "국내 스타트업",
       "items": [
+        {
+          "title": "[스타트업 모닝커피 1472회] 영화사시월, 장편 다큐멘터리의 제작과 관객과의 만남",
+          "link": "https://platum.kr/archives/302673?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1472%25ed%259a%258c-%25ec%2598%2581%25ed%2599%2594%25ec%2582%25ac%25ec%258b%259c%25ec%259b%2594-%25ec%259e%25a5%25ed%258e%25b8-%25eb%258b%25a4%25ed%2581%2590%25eb%25a9%2598%25ed%2584%25b0",
+          "pubDate": "2027-01-01T03:38:45.000Z",
+          "image": "https://cdn.platum.kr/wp-content/uploads/2027/01/image-1.png",
+          "summary": "영화사시월, 장편 다큐멘터리의 제작과 관객과의 만남 오늘 소개할 영화사시월은 장편 다큐멘터리 기이한 생각의 바다에서를 제작한 영화사입니다. 이 작품은 인문학자 김우창의 생각과 일상을 오랜 시간에 걸쳐 기록한 다큐멘터리입니다. 이번 회차에서는 한 사람의 삶을 기록한 작품이 제작을 거쳐 관객에게 어떻게 소개됐는지 살펴봅니다. 부산국제영화제 작품 정보는 최정단 감독이 이천사년에 촬영을 시작했다고 소개합니다. 영화제에 따르면 이 작품은 김우창의 삶을 ... 더 읽기",
+          "keywords": [
+            "스타트업",
+            "스타트업 모닝커피",
+            "영화사시월"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
         {
           "title": "기업용 AI 에이전트 만드는 브레인크루, 25억원 시리즈A 투자 유치",
           "link": "https://platum.kr/archives/302668?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b8%25b0%25ec%2597%2585%25ec%259a%25a9-ai-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8-%25eb%25a7%258c%25eb%2593%259c%25eb%258a%2594-%25eb%25b8%258c%25eb%25a0%2588%25ec%259d%25b8%25ed%2581%25ac%25eb%25a3%25a8-25%25ec%2596%25b5%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588a",
@@ -853,27 +868,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "[BLT칼럼] 닷츠·뮤즈·듀엣, 나에게 맞는 에이전트는?",
-          "link": "https://platum.kr/archives/302646?utm_source=rss&utm_medium=rss&utm_campaign=blt%25ec%25b9%25bc%25eb%259f%25bc-%25eb%258b%25b7%25ec%25b8%25a0%25c2%25b7%25eb%25ae%25a4%25ec%25a6%2588%25c2%25b7%25eb%2593%2580%25ec%2597%25a3-%25eb%2582%2598%25ec%2597%2590%25ea%25b2%258c-%25eb%25a7%259e%25eb%258a%2594-%25ec%2597%2590%25ec%259d%25b4%25ec%25a0%2584%25ed%258a%25b8%25eb%258a%2594",
-          "pubDate": "2026-12-31T04:36:21.000Z",
-          "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-436-1.jpg",
-          "summary": "– 화제의 에이전트 툴 세 가지, 권리는 모델이 아니라 기능에 있었다 같은 AI 비서라도 잘하는 일은 다르다 2026년 가을, AI 비서 세 가지가 잇따라 나왔다. 메타의 뮤즈(Muse), OpenAI의 닷츠(Dots), 앤트로픽의 클로드 듀엣(Claude Duet)이다. 셋 다 자기 컴퓨터와 브라우저를 가지고 이용자 대신 일한다. 겉모습은 닮았지만 잘하는 일은 다르다. 회사 사람에 빗대면 닷츠는 여러 일을 동시에 굴리는 ... 더 읽기",
-          "keywords": [
-            "트렌드",
-            "AI 에이전트",
-            "BLT",
-            "닷츠",
-            "듀엣",
-            "뮤즈"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:21:01.558Z",
+      "fetchedAt": "2027-01-02T04:56:26.148Z",
       "error": null
     },
     "https://techcrunch.com/category/startups/feed/": {
@@ -959,7 +956,7 @@
           "summaryKo": "매년 TechCrunch의 스타트업 배틀필드(Startup Battlefield) 피칭 대회에는 수천 명의 지원자가 몰립니다. 다음은 물류 및 산업 분야의 Startup Battlefield 200에 선정된 18개 스타트업의 전체 목록과 이들 스타트업의 특별한 점에 대한 설명입니다."
         }
       ],
-      "fetchedAt": "2027-01-01T23:21:01.750Z",
+      "fetchedAt": "2027-01-02T04:56:26.222Z",
       "error": null
     },
     "https://www.venturesquare.net/rss/startup-guide": {
@@ -1058,7 +1055,7 @@
           "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:21:03.924Z",
+      "fetchedAt": "2027-01-02T04:56:27.804Z",
       "error": null
     },
     "https://news.google.com/rss/search?q=%22지원사업%22+공고+OR+모집&hl=ko&gl=KR&ceid=KR:ko": {
@@ -1078,6 +1075,40 @@
             "12월",
             "31일",
             "정부"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "2027년 소상공인 지원사업 통합 공고… 융자 4조 5,500억 원 - 뉴스N연합",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56Uk55VVR0MVAwUDkyR3NOV2ZGNUpLc2FjODdnd1JLTGxZY1B4LTFjZ2VhR1ZkZzU1WGZIcUkzb1c4dWJieWE2U2tR?oc=5",
+          "pubDate": "2027-01-02T02:52:16.000Z",
+          "image": null,
+          "summary": "2027년 소상공인 지원사업 통합 공고… 융자 4조 5,500억 원 뉴스N연합",
+          "keywords": [
+            "2027년",
+            "소상공인",
+            "지원사업",
+            "통합",
+            "공고"
+          ],
+          "isForeign": false,
+          "titleKo": null,
+          "summaryKo": null
+        },
+        {
+          "title": "2027년 중소기업 기술개발 지원사업 통합 공고, 접수 일정은 추후 공지 - 한국공공정책신문",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QTDJBVzZ0QUZCZ21jQ19nWDlsVWtTSS1GSHpJV1BPYTVUMUE3b2MwNWJ0Wk5hZUNIMTcwYmtZOTk2eWVQWXpIZkdn?oc=5",
+          "pubDate": "2027-01-02T02:42:59.000Z",
+          "image": null,
+          "summary": "2027년 중소기업 기술개발 지원사업 통합 공고, 접수 일정은 추후 공지 한국공공정책신문",
+          "keywords": [
+            "2027년",
+            "중소기업",
+            "기술개발",
+            "지원사업",
+            "통합"
           ],
           "isForeign": false,
           "titleKo": null,
@@ -1116,43 +1147,9 @@
           "isForeign": false,
           "titleKo": null,
           "summaryKo": null
-        },
-        {
-          "title": "중기부, '레전드 50+' 기업에 8개 지원사업 통합 공고…전용 126억원 - 동행일보",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFWXVOTkJiUTBpTFRUN2VhN3JRSVRubmM0eTB2RHpMMWZoUW9FWmNsTzdlcERLdHZ2UEpOS0FVUnUxaVJwOWJYcTdpQkVoemJsa3pkMGdOMi1HcXhtUEg0bkxVZjM3NUhD?oc=5",
-          "pubDate": "2026-12-30T07:21:00.000Z",
-          "image": null,
-          "summary": "중기부, '레전드 50+' 기업에 8개 지원사업 통합 공고…전용 126억원 동행일보",
-          "keywords": [
-            "중기부",
-            "레전드",
-            "50+",
-            "기업에",
-            "8개"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
-        },
-        {
-          "title": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 - 씨원뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xSk41MVZsS3dsWldJd1RwYk9XTHo0WHNtZmo3SW00TmpZc3FHSzRDOUNKTjZtMWJ5RUxSeHIwRUluS2Q0dEFadG5KdTVmeUZTallGSGgzRFc2QlFwS2lBYWI4OG90OUk?oc=5",
-          "pubDate": "2026-12-28T08:22:00.000Z",
-          "image": null,
-          "summary": "창업지원 521개 사업 공고…창업자, 지원 가능 사업부터 확인해야 씨원뉴스",
-          "keywords": [
-            "창업지원",
-            "521개",
-            "사업",
-            "공고",
-            "창업자"
-          ],
-          "isForeign": false,
-          "titleKo": null,
-          "summaryKo": null
         }
       ],
-      "fetchedAt": "2027-01-01T23:21:04.356Z",
+      "fetchedAt": "2027-01-02T04:56:28.203Z",
       "error": null
     }
   },
@@ -1169,61 +1166,61 @@
       "label": "스타트업 가이드",
       "count": 6,
       "rank": 2,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "special post",
       "label": "Special Post",
       "count": 5,
       "rank": 3,
-      "change": "up"
+      "change": "same"
     },
     {
       "key": "2027년",
       "label": "2027년",
-      "count": 2,
+      "count": 4,
       "rank": 4,
-      "change": "down"
+      "change": "same"
     },
     {
       "key": "ai",
       "label": "AI",
-      "count": 2,
+      "count": 4,
       "rank": 5,
-      "change": "down"
+      "change": "same"
     },
     {
       "key": "ipo",
       "label": "IPO",
       "count": 2,
       "rank": 6,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "공공연구기관",
       "label": "공공연구기관",
       "count": 2,
       "rank": 7,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "규제",
       "label": "규제",
       "count": 2,
       "rank": 8,
-      "change": "new"
+      "change": "same"
     },
     {
       "key": "스타트업 트렌드",
       "label": "스타트업 트렌드",
       "count": 2,
       "rank": 9,
-      "change": "new"
+      "change": "same"
     },
     {
-      "key": "창업자",
-      "label": "창업자",
-      "count": 2,
+      "key": "지원사업",
+      "label": "지원사업",
+      "count": 5,
       "rank": 10,
       "change": "new"
     }
